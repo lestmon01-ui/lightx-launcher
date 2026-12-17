@@ -174,7 +174,7 @@ const gridLines = computed(() => {
       <!-- Joystick: Ring + Knauf -->
       <template v-if="d.b.action.type === 'joystick'">
         <circle :cx="d.c.cx" :cy="d.c.cy" :r="d.c.r" fill="#111613" fill-opacity="0.55" stroke="#cddad1" stroke-width="3" />
-        <circle :cx="d.c.cx" :cy="d.c.cy" :r="d.c.r * 0.4" fill="#1d2520" stroke="#71a330" stroke-width="3" />
+        <circle :cx="d.c.cx" :cy="d.c.cy" :r="d.c.r * 0.4" fill="#181c2b" stroke="#2cc8f2" stroke-width="3" />
         <text
           v-if="d.b.action.mode === 'camera'"
           :x="d.c.cx"
@@ -189,7 +189,7 @@ const gridLines = computed(() => {
       </template>
       <!-- Hotbar-Fläche: 9 Plätze -->
       <template v-else-if="d.b.action.type === 'special' && d.b.action.special === 'hotbarSwipe'">
-        <rect :x="d.r.x" :y="d.r.y" :width="d.r.w" :height="d.r.h" fill="#71a330" fill-opacity="0.25" stroke="#88bb45" stroke-width="2" stroke-dasharray="8 5" />
+        <rect :x="d.r.x" :y="d.r.y" :width="d.r.w" :height="d.r.h" fill="#2cc8f2" fill-opacity="0.25" stroke="#9465ff" stroke-width="2" stroke-dasharray="8 5" />
         <line
           v-for="i in 8"
           :key="i"
@@ -229,13 +229,13 @@ const gridLines = computed(() => {
       </template>
       <!-- Auswahl: Rahmen + Griff zum Vergrößern -->
       <template v-if="editable && selected === d.b.id">
-        <rect :x="d.r.x - 3" :y="d.r.y - 3" :width="d.r.w + 6" :height="d.r.h + 6" fill="none" stroke="#71a330" stroke-width="2.5" stroke-dasharray="7 4" />
+        <rect :x="d.r.x - 3" :y="d.r.y - 3" :width="d.r.w + 6" :height="d.r.h + 6" fill="none" stroke="#2cc8f2" stroke-width="2.5" stroke-dasharray="7 4" />
         <rect
           :x="d.r.x + d.r.w - 9"
           :y="d.r.y + d.r.h - 9"
           width="18"
           height="18"
-          fill="#71a330"
+          fill="#2cc8f2"
           stroke="#fff"
           stroke-width="2"
           class="cursor-nwse-resize"

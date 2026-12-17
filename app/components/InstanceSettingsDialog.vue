@@ -531,7 +531,7 @@ const loaderLine = computed(() => {
         <button class="btn btn-primary shrink-0" :disabled="running" @click="changingVersion = true">{{ t('common.actions.edit') }}</button>
       </div>
 
-      <h3 class="section-heading mt-6">Cubiq</h3>
+      <h3 class="section-heading mt-6">LightX</h3>
       <SettingRow
         v-if="inst.loader.kind === 'vanilla'"
         :title="t('instanceSettings.installation.boostTitle')"
@@ -539,8 +539,8 @@ const loaderLine = computed(() => {
       >
         <ToggleSwitch v-model="boost" :label="t('instanceSettings.installation.boostTitle')" />
       </SettingRow>
-      <SettingRow title="Cubiq Client" :description="t('instanceSettings.installation.clientDescription')">
-        <ToggleSwitch v-model="cubiqClient" label="Cubiq Client" />
+      <SettingRow title="LightX Client" :description="t('instanceSettings.installation.clientDescription')">
+        <ToggleSwitch v-model="cubiqClient" label="LightX Client" />
       </SettingRow>
       <SettingRow v-if="cubiqClient" :title="t('instanceSettings.installation.fpsModeTitle')" :description="t('instanceSettings.installation.fpsModeDescription')">
         <select v-model="fpsMode" class="field w-44 py-1.5" :aria-label="t('instanceSettings.installation.fpsModeTitle')" @change="saveFpsMode">

@@ -5,49 +5,55 @@
 @import "./winter.css";
 
 /*
- * Cubiq-Design: dunkle Flächen mit einem Hauch Grün und klaren Höhenstufen, das Grün aus dem
- * Logo (#71a330) als einziger Akzent und ein helleres Lime für alles, was gerade läuft (Spiel
- * gestartet, Download aktiv). Formen kommen vom Würfel-Logo: weiche Rechtecke („Squircles“),
- * feine 1–2-px-Kanten und – sparsam – der isometrische Würfel als Zeichen (Abschnitte, Leer-
- * Zustände, feines Raster). Weitere Designs überschreiben nur diese Variablen.
+ * LightX design: "spectrum glass on obsidian". Near-black obsidian surfaces with cool slate text,
+ * glassy layered cards with fine rim light, and electric cyan → violet spectrum gradients as accents
+ * (logo prism-X). A brighter cyan marks whatever is running (game started, download active).
+ * Shapes stay soft squircles with fine 1–2 px edges. Other designs only override these variables.
  */
 @theme {
   /*
-   * Grün-graue Skala. 950–700 sind Flächen und Kanten (Grund → Dock/Karten → Dialoge/Menüs →
-   * Bedienelemente → kräftige Kanten), 600–50 sind Schrift: auch die leiseste Stufe (600)
-   * hält auf Karten mindestens 4,5:1 Kontrast.
+   * Obsidian-slate scale. 950–700 are surfaces and edges (ground → dock/cards → dialogs/menus →
+   * controls → strong edges), 600–50 are text: even the quietest step (600) keeps at least 4.5:1
+   * contrast on cards.
    */
-  --color-base-950: #0c100e;
-  --color-base-900: #111613;
-  --color-base-850: #161c18;
-  --color-base-800: #1d2520;
-  --color-base-700: #29332c;
-  --color-base-600: #73877a;
-  --color-base-500: #889a8e;
-  --color-base-400: #9fada4;
-  --color-base-300: #b4c9bb;
-  --color-base-200: #cddad1;
-  --color-base-100: #e0e8e3;
-  --color-base-50: #f2f5f3;
-  /* Kanten: fein (Karten, Leisten, Dock) und deutlich (Hover, gewählte Rahmen). */
-  --color-line: #212b24;
-  --color-line-strong: #39423c;
-  /* Fensterrahmen um die Leinwand (Dock, obere Leiste): eine Stufe tiefer als der Grund der Seiten. */
-  --color-frame: #080b09;
+  --color-base-950: #06070c;
+  --color-base-900: #0b0d16;
+  --color-base-850: #11141f;
+  --color-base-800: #181c2b;
+  --color-base-700: #242a3f;
+  --color-base-600: #7c84a0;
+  --color-base-500: #8e96b2;
+  --color-base-400: #a5acc6;
+  --color-base-300: #bdc3d8;
+  --color-base-200: #d4d8e8;
+  --color-base-100: #e8ebf5;
+  --color-base-50: #f7f8fd;
+  /* Edges: fine (cards, bars, dock) and distinct (hover, selected outlines). */
+  --color-line: #1b2033;
+  --color-line-strong: #303856;
+  /* Window frame around the canvas (dock, top bar): one step below the page ground. */
+  --color-frame: #04050a;
 
-  --color-primary-200: #cde8a6;
-  --color-primary-300: #a9d46b;
-  --color-primary-400: #88bb45;
-  --color-primary-500: #71a330;
-  --color-primary-600: #5c8726;
-  --color-primary-900: #1a2810;
-  /* Text auf Flächen in der Akzentfarbe (Knöpfe, Zähler): dunkel auf hellen Akzenten, hell auf dunklen. */
-  --color-on-primary: #0b1405;
+  /* Electric cyan primary (the light end of the spectrum). */
+  --color-primary-200: #c4f4ff;
+  --color-primary-300: #94e8ff;
+  --color-primary-400: #55d8ff;
+  --color-primary-500: #2cc8f2;
+  --color-primary-600: #169ec9;
+  --color-primary-900: #0b2b3a;
+  /* Text on accent surfaces (buttons, counters): dark on bright cyan/violet gradients. */
+  --color-on-primary: #050814;
 
-  --color-live-200: #e4f8c4;
-  --color-live-300: #d0f29b;
-  --color-live-400: #b4e46a;
-  --color-live-900: #22300f;
+  --color-live-200: #c9f7ff;
+  --color-live-300: #9bedff;
+  --color-live-400: #66ddff;
+  --color-live-900: #0b2a38;
+
+  /* Spectrum pair used for gradients and glows (cyan → violet). */
+  --color-accent-violet: #8b5cf6;
+  --color-accent-violet-soft: #b79bff;
+  --gradient-spectrum: linear-gradient(100deg, #27d9ff 0%, #5fa2ff 45%, #9465ff 100%);
+  --gradient-spectrum-soft: linear-gradient(100deg, color-mix(in srgb, #27d9ff 22%, var(--color-base-850)), color-mix(in srgb, #9465ff 24%, var(--color-base-850)));
 
   /* Hinweise, Warnungen und „ausstehend“: warmes Bernstein, klar getrennt vom Grün für „läuft“. */
   --color-caution-200: #fde7b8;
@@ -130,19 +136,22 @@
   /* Höhe der Tab-Leiste unten (ohne Gestenleiste) – Sheets und Toasts halten Abstand. */
   --mobile-tabbar: 4.5rem;
   /* Weicher Schein hinter Inhalten der Akzentfarbe (Szene, Knöpfe). */
-  --glow-primary: color-mix(in srgb, var(--color-primary-500) 35%, transparent);
+  --glow-primary: color-mix(in srgb, var(--color-primary-500) 38%, transparent);
+  --glow-violet: color-mix(in srgb, var(--color-accent-violet) 42%, transparent);
+  /* Glass sheen layered over cards and floating panels. */
+  --glass-sheen: linear-gradient(155deg, rgb(255 255 255 / 0.07) 0%, rgb(255 255 255 / 0.022) 36%, rgb(255 255 255 / 0) 68%);
   /*
-   * Höhenstufen: Schatten in tiefem Grün-Schwarz statt reinem Schwarz, dazu eine feine helle Oberkante
-   * („Licht von oben“) auf gehobenen Flächen.
+   * Elevation: shadows in deep violet-black instead of pure black, plus a fine light top edge
+   * ("light from above") on raised surfaces.
    */
-  --shadow-rgb: 2 6 4;
-  --edge-light: inset 0 1px 0 rgb(255 255 255 / 0.045);
+  --shadow-rgb: 2 3 12;
+  --edge-light: inset 0 1px 0 rgb(255 255 255 / 0.075);
   --elev-1: 0 1px 2px rgb(var(--shadow-rgb) / 0.4);
-  --elev-2: 0 14px 32px -14px rgb(var(--shadow-rgb) / 0.75);
-  --elev-3: 0 28px 64px -22px rgb(var(--shadow-rgb) / 0.85), 0 2px 8px rgb(var(--shadow-rgb) / 0.35);
-  /* Gewählt/aktiv: Fläche mit einem Hauch Grün und grüner Kante (Reiter, Segmente, Auswahlkarten). */
-  --pick-bg: color-mix(in srgb, var(--color-primary-500) 15%, var(--color-base-850));
-  --pick-edge: color-mix(in srgb, var(--color-primary-400) 55%, transparent);
+  --elev-2: 0 14px 34px -14px rgb(var(--shadow-rgb) / 0.8);
+  --elev-3: 0 28px 64px -22px rgb(var(--shadow-rgb) / 0.9), 0 2px 8px rgb(var(--shadow-rgb) / 0.4);
+  /* Selected/active: a tinted glass surface with a cyan-violet edge (tabs, segments, choice cards). */
+  --pick-bg: linear-gradient(120deg, color-mix(in srgb, #27d9ff 15%, var(--color-base-850)), color-mix(in srgb, #9465ff 16%, var(--color-base-850)));
+  --pick-edge: color-mix(in srgb, var(--color-primary-400) 50%, var(--color-accent-violet) 50%);
   /* Feines isometrisches Raster (Linienfarbe), z. B. auf der Bühne und in Leer-Zuständen. */
   --iso-line: color-mix(in srgb, var(--color-primary-500) 12%, transparent);
   /* Dasselbe Raster als Bild in neutraler Farbe – für große Flächen (`background: var(--iso-pattern) 0 0 / 52px 30px`). */
@@ -155,54 +164,55 @@
  */
 :root[data-theme="oled"] {
   --color-base-950: #000000;
-  --color-base-900: #050706;
-  --color-base-850: #0a0d0b;
-  --color-base-800: #121714;
-  --color-base-700: #1f2721;
-  --color-line: #161d19;
-  --color-line-strong: #27332b;
+  --color-base-900: #05060b;
+  --color-base-850: #090b12;
+  --color-base-800: #10131e;
+  --color-base-700: #1b2033;
+  --color-line: #141828;
+  --color-line-strong: #262d47;
   --color-frame: #000000;
 }
 :root[data-theme="light"] {
   color-scheme: light;
-  --color-base-950: #eef2ef;
+  --color-base-950: #eef1f8;
   --color-base-900: #ffffff;
-  --color-base-850: #f5f8f6;
-  --color-base-800: #e5ebe6;
-  --color-base-700: #d2dbd4;
-  --color-base-600: #58685e;
-  --color-base-500: #4e5c52;
-  --color-base-400: #444f48;
-  --color-base-300: #363f39;
-  --color-base-200: #253129;
-  --color-base-100: #19201b;
-  --color-base-50: #0d110f;
-  --color-line: #d9e3dd;
-  --color-line-strong: #bacdc1;
-  --color-frame: #dfe7e2;
-  --shadow-rgb: 30 46 36;
-  --edge-light: inset 0 1px 0 rgb(255 255 255 / 0.8);
-  --elev-2: 0 14px 30px -16px rgb(var(--shadow-rgb) / 0.3);
-  --elev-3: 0 28px 60px -24px rgb(var(--shadow-rgb) / 0.38), 0 2px 8px rgb(var(--shadow-rgb) / 0.1);
-  --pick-bg: color-mix(in srgb, var(--color-primary-500) 12%, var(--color-base-900));
-  --pick-edge: color-mix(in srgb, var(--color-primary-600) 60%, transparent);
-  --iso-line: color-mix(in srgb, var(--color-primary-600) 14%, transparent);
-  --iso-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='30' viewBox='0 0 52 30'%3E%3Cpath d='M0 0L52 30M0 30L52 0M0 0V30M26 0V30M52 0V30' stroke='%230d110f' stroke-opacity='.06' stroke-width='1' fill='none'/%3E%3C/svg%3E");
-  --color-primary-300: #46711a;
-  --color-primary-200: #3b5e15;
-  --color-primary-900: #e6f2d6;
-  --color-live-300: #4f7a12;
-  --color-live-200: #3d5f0d;
-  --color-live-900: #edf7dc;
+  --color-base-850: #f5f7fc;
+  --color-base-800: #e4e8f3;
+  --color-base-700: #cfd5e6;
+  --color-base-600: #5a6280;
+  --color-base-500: #4e5675;
+  --color-base-400: #434b69;
+  --color-base-300: #333b57;
+  --color-base-200: #252c45;
+  --color-base-100: #171d30;
+  --color-base-50: #0b0f1c;
+  --color-line: #d7dcea;
+  --color-line-strong: #b9c2db;
+  --color-frame: #e2e6f2;
+  --color-primary-300: #0d6a92;
+  --color-primary-200: #0a5475;
+  --color-primary-900: #dff3fc;
+  --color-live-300: #0b6a8a;
+  --color-live-200: #095673;
+  --color-live-900: #e0f5fd;
   --color-caution-300: #8a5a00;
   --color-caution-200: #6e4800;
   --color-caution-900: #fdf1d8;
   --color-danger-300: #b42318;
   --color-danger-200: #8f1c13;
   --color-danger-900: #fde4e1;
+  --shadow-rgb: 20 22 44;
+  --edge-light: inset 0 1px 0 rgb(255 255 255 / 0.85);
+  --glass-sheen: linear-gradient(155deg, rgb(255 255 255 / 0.65) 0%, rgb(255 255 255 / 0.2) 36%, rgb(255 255 255 / 0) 68%);
+  --elev-2: 0 14px 30px -16px rgb(var(--shadow-rgb) / 0.3);
+  --elev-3: 0 28px 60px -24px rgb(var(--shadow-rgb) / 0.38), 0 2px 8px rgb(var(--shadow-rgb) / 0.1);
+  --pick-bg: linear-gradient(120deg, color-mix(in srgb, #27d9ff 13%, var(--color-base-900)), color-mix(in srgb, #9465ff 12%, var(--color-base-900)));
+  --pick-edge: color-mix(in srgb, var(--color-primary-600) 55%, var(--color-accent-violet) 45%);
+  --iso-line: color-mix(in srgb, var(--color-primary-600) 14%, transparent);
+  --iso-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='30' viewBox='0 0 52 30'%3E%3Cpath d='M0 0L52 30M0 30L52 0M0 0V30M26 0V30M52 0V30' stroke='%230d110f' stroke-opacity='.06' stroke-width='1' fill='none'/%3E%3C/svg%3E");
 }
 
-/* Akzentfarben: ersetzen die Primärskala (Aktionen, aktive Punkte). Ab Werk Cubiq-Grün. */
+/* Accent colours: replace the primary scale (actions, active markers). Default is electric cyan. */
 :root[data-accent="amber"] {
   --color-primary-200: #ffe2b0;
   --color-primary-300: #ffd48a;
@@ -441,20 +451,22 @@ textarea {
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-[background-color,color,box-shadow,transform] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50 disabled:active:scale-100;
   }
-  /* Hauptaktion: Cubiq-Grün mit feiner Lichtkante oben und Schattenkante unten – wie eine Würfelfläche. */
+  /* Primary action: spectrum gradient (cyan → violet) with a fine light edge above and shade below. */
   .btn-primary {
     @apply bg-primary-500 hover:bg-primary-400 active:bg-primary-600;
+    background-image: var(--gradient-spectrum);
     color: var(--color-on-primary);
     font-weight: 600;
     box-shadow:
-      inset 0 1px 0 rgb(255 255 255 / 0.22),
-      inset 0 -1px 0 rgb(0 0 0 / 0.16);
+      inset 0 1px 0 rgb(255 255 255 / 0.35),
+      inset 0 -1px 0 rgb(0 0 0 / 0.18);
   }
   .btn-primary:not(:disabled):hover {
     box-shadow:
-      inset 0 1px 0 rgb(255 255 255 / 0.26),
-      inset 0 -1px 0 rgb(0 0 0 / 0.16),
-      0 8px 22px -10px var(--glow-primary);
+      inset 0 1px 0 rgb(255 255 255 / 0.42),
+      inset 0 -1px 0 rgb(0 0 0 / 0.18),
+      0 8px 24px -10px var(--glow-primary),
+      0 8px 28px -12px var(--glow-violet);
   }
   /* Neben-Aktionen: dunkle Fläche mit klarer 1-px-Kante. */
   .btn-ghost {
@@ -483,7 +495,8 @@ textarea {
 
   /* --- Flächen --------------------------------------------------------------- */
   .card {
-    @apply rounded-xl border border-line bg-base-900;
+    @apply rounded-2xl border border-line bg-base-900;
+    background-image: var(--glass-sheen);
     box-shadow: var(--edge-light);
   }
   /*
@@ -524,6 +537,7 @@ textarea {
   /* Schwebende Fläche (Dock, Bühne, Dialoge): eine Stufe über dem Grund, mit Schatten. */
   .panel {
     @apply rounded-2xl border border-line bg-base-900;
+    background-image: var(--glass-sheen);
     box-shadow: var(--edge-light), var(--elev-2);
   }
 
@@ -537,7 +551,8 @@ textarea {
     box-shadow: inset 0 0 0 1px var(--color-line);
   }
   .menu {
-    @apply absolute z-40 min-w-48 rounded-xl border border-line-strong bg-base-850 p-1.5;
+    @apply absolute z-40 min-w-48 rounded-2xl border border-line-strong bg-base-850 p-1.5;
+    background-image: var(--glass-sheen);
     box-shadow: var(--edge-light), var(--elev-3);
     animation: menu-in 0.14s ease-out;
     transform-origin: top;
@@ -621,7 +636,7 @@ textarea {
   }
 
   /* --- Auswahl: Segmente und Reiter ----------------------------------------------- */
-  /* Gewählt heißt überall: Fläche mit einem Hauch mehr Grün und grüner Kante. */
+  /* Selected means everywhere: tinted glass surface with a cyan-violet edge. */
   .seg {
     @apply px-3 py-1.5 text-base-400 transition-colors hover:text-base-50;
   }

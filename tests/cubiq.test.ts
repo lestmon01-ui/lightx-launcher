@@ -307,11 +307,11 @@ describe('Cubiq-Synchronisation', () => {
   it('zeigt einen dezenten Hinweis – nur wenn aktiv', () => {
     expect(cubiqSyncLabel(null)).toBeNull()
     expect(cubiqSyncLabel({ ...status, active: false, lastSyncAt: '2026-09-25T10:00:00Z' })).toBeNull()
-    expect(cubiqSyncLabel({ ...status, syncing: true })).toBe('Synchronisiere mit deinem Cubiq-Konto …')
+    expect(cubiqSyncLabel({ ...status, syncing: true })).toBe('Synchronisiere mit deinem LightX-Konto …')
     expect(cubiqSyncLabel({ ...status, problem: 'offline' })).toContain('nicht erreichbar')
-    expect(cubiqSyncLabel(status)).toBe('Wird gleich mit deinem Cubiq-Konto synchronisiert')
+    expect(cubiqSyncLabel(status)).toBe('Wird gleich mit deinem LightX-Konto synchronisiert')
     const twoMinutesAgo = new Date(Date.now() - 2 * 60_000).toISOString()
-    expect(cubiqSyncLabel({ ...status, lastSyncAt: twoMinutesAgo })).toBe('Mit Cubiq-Konto synchronisiert · vor 2 Minuten')
+    expect(cubiqSyncLabel({ ...status, lastSyncAt: twoMinutesAgo })).toBe('Mit LightX-Konto synchronisiert · vor 2 Minuten')
   })
 })
 

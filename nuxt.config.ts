@@ -37,7 +37,7 @@ export default defineNuxtConfig({
   app: {
     pageTransition: { name: "page", mode: "out-in" },
     head: {
-      title: 'Cubiq Launcher',
+      title: 'LightX Launcher',
       htmlAttrs: { lang: 'en' },
       // Handy: bis unter Notch/Gestenleiste zeichnen (Ränder über env(safe-area-inset-*)),
       // die Tastatur verkleinert die Seite – das Eingabefeld im Chat bleibt sichtbar.

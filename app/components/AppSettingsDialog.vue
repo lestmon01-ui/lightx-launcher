@@ -190,7 +190,7 @@ const themes = computed<{ key: Theme; look: SchemeLook; split?: SchemeLook }[]>(
   ]
 })
 const accents: { key: Accent; color: string }[] = [
-  { key: 'cubiq', color: '#71a330' },
+  { key: 'cubiq', color: '#2cc8f2' },
   { key: 'emerald', color: '#17a34a' },
   { key: 'ice', color: '#2b97d6' },
   { key: 'lapis', color: '#3563e9' },
@@ -374,7 +374,7 @@ async function allowFirewall() {
 <template>
   <SettingsShell v-model="active" :title="t('settings.title')" :sections="sections" :status="statusView" @close="close">
     <template #nav-footer>
-      <p v-if="info" class="flex items-center gap-1.5">Cubiq Launcher v{{ info.version }}<HalloweenPumpkin v-if="events.halloween" id="launcher-settings" :size="12" /></p>
+      <p v-if="info" class="flex items-center gap-1.5">LightX Launcher v{{ info.version }}<HalloweenPumpkin v-if="events.halloween" id="launcher-settings" :size="12" /></p>
       <p v-if="info">{{ info.os }}</p>
       <p v-if="clientModLine">{{ clientModLine }}</p>
       <p v-if="updatesLine">{{ updatesLine }}</p>
@@ -925,24 +925,25 @@ async function allowFirewall() {
   color: var(--color-on-primary);
   box-shadow: 0 2px 8px rgb(0 0 0 / 0.35);
 }
-/* Die Cubiq-Vorschau zeigt immer Cubiqs eigene Farben (grün getönte Flächen, Grün) – auch während das Polarlicht aktiv ist. */
+/* The LightX preview always shows its own spectrum-on-obsidian colours, even while Northern Lights is active. */
 .look-cubiq {
   position: absolute;
   inset: 0;
-  --color-base-950: #0c100e;
-  --color-base-900: #111613;
-  --color-primary-400: #88bb45;
-  --color-primary-500: #71a330;
-  background: #0c100e;
+  --color-base-950: #06070c;
+  --color-base-900: #0b0d16;
+  --color-primary-400: #55d8ff;
+  --color-primary-500: #2cc8f2;
+  --color-accent-violet: #8b5cf6;
+  background: #06070c;
 }
 :root[data-theme="oled"] .look-cubiq {
   --color-base-950: #000000;
-  --color-base-900: #050706;
+  --color-base-900: #05060b;
   background: #000000;
 }
 :root[data-theme="light"] .look-cubiq {
-  --color-base-950: #eef2ef;
+  --color-base-950: #eef1f8;
   --color-base-900: #ffffff;
-  background: #eef2ef;
+  background: #eef1f8;
 }
 </style>

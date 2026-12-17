@@ -22,7 +22,7 @@ function back() {
       </button>
       <NuxtLink v-else to="/" class="flex h-11 items-center gap-2 px-2 text-base-200" :aria-label="t('nav.home')">
         <img src="/logo.png" alt="" class="pointer-events-none size-7" draggable="false" />
-        <span class="display text-[15px] leading-none text-base-50">Cubiq <span class="font-medium text-base-400">Launcher</span></span>
+        <span class="display text-[15px] leading-none text-base-50">LightX <span class="font-medium text-base-400">Launcher</span></span>
       </NuxtLink>
 
       <div class="min-w-0 flex-1" />

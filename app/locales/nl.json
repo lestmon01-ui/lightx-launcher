@@ -173,20 +173,20 @@
       "socialToasts": "Meldingen: duur 3 tot 10 seconden, hoek boven/onder links/rechts."
     },
     "cubiq": {
-      "offline": "De Cubiq-server is op dit moment niet bereikbaar.",
-      "disabled": "Cubiq-diensten zijn uitgeschakeld (Instellingen → Privacy).",
+      "offline": "De LightX-server is op dit moment niet bereikbaar.",
+      "disabled": "LightX-diensten zijn uitgeschakeld (Instellingen → Privacy).",
       "noAccount": "Log eerst in met je Minecraft-account onder “Accounts”.",
-      "badResponse": "De Cubiq-API gaf een onverwacht antwoord.",
-      "banned": "Je account is verbannen van Cubiq-diensten.",
+      "badResponse": "De LightX-API gaf een onverwacht antwoord.",
+      "banned": "Je account is verbannen van LightX-diensten.",
       "rateLimited": "Te veel verzoeken – probeer het over {seconds} s opnieuw.",
       "notJoined": "Mojang heeft het inloggen niet bevestigd – probeer het later opnieuw.",
       "challengeExpired": "Inloggen duurde te lang – probeer het opnieuw.",
-      "sessionExpired": "Je Cubiq-sessie is verlopen – probeer het opnieuw.",
+      "sessionExpired": "Je LightX-sessie is verlopen – probeer het opnieuw.",
       "forbidden": "Je hebt geen toestemming om dat te doen.",
-      "loginRejected": "Het inloggen bij Cubiq is geweigerd – probeer het later opnieuw.",
-      "badChallenge": "De Cubiq-API stuurde een ongeldige inlog-challenge.",
-      "badToken": "De Cubiq-API stuurde een ongeldige token.",
-      "wrongAccount": "De Cubiq-login hoort bij een ander account.",
+      "loginRejected": "Het inloggen bij LightX is geweigerd – probeer het later opnieuw.",
+      "badChallenge": "De LightX-API stuurde een ongeldige inlog-challenge.",
+      "badToken": "De LightX-API stuurde een ongeldige token.",
+      "wrongAccount": "De LightX-login hoort bij een ander account.",
       "mojangRejected": "Mojang heeft het inloggen geweigerd – log opnieuw in bij je account onder “Accounts”.",
       "mojangRateLimited": "Mojang beperkt het inloggen op dit moment – probeer het over een minuut opnieuw.",
       "mojangFailed": "Inloggen bij Mojang is mislukt – probeer het later opnieuw.",
@@ -198,7 +198,7 @@
       "invalid_code": "Deze code is ongeldig.",
       "code_expired": "Deze code is verlopen.",
       "code_used_up": "Deze code is al te vaak ingewisseld.",
-      "player_not_found": "Speler niet gevonden – die moet de Cubiq Launcher minstens één keer hebben gebruikt.",
+      "player_not_found": "Speler niet gevonden – die moet de LightX Launcher minstens één keer hebben gebruikt.",
       "cannot_target_self": "Dat ben jij.",
       "blocked": "Je hebt deze speler geblokkeerd – deblokkeer hem eerst.",
       "already_friends": "Jullie zijn al vrienden.",
@@ -219,7 +219,7 @@
       "duplicate_cape": "Je hebt deze cape al geüpload.",
       "payload_too_large": "Het bestand is te groot.",
       "unsupported_media_type": "Dit bestandsformaat wordt niet ondersteund.",
-      "user_not_found": "Deze speler heeft nooit Cubiq-diensten gebruikt.",
+      "user_not_found": "Deze speler heeft nooit LightX-diensten gebruikt.",
       "builtin_cape": "Standaardcapes kunnen niet worden verwijderd.",
       "cape_is_free": "Gratis capes hebben geen code nodig.",
       "grant_not_found": "Deze speler heeft de cape niet.",
@@ -227,7 +227,7 @@
       "not_banned": "Deze speler is niet verbannen.",
       "invalid_request": "Het verzoek was ongeldig.",
       "not_found": "Niet gevonden.",
-      "rejected": "De Cubiq-API heeft het verzoek geweigerd.",
+      "rejected": "De LightX-API heeft het verzoek geweigerd.",
       "frame_time_required": "Geanimeerde capes hebben een snelheid nodig.",
       "cape_not_approved": "Je kunt de cape delen zodra het team hem heeft goedgekeurd.",
       "cape_not_shareable": "Alleen je eigen geüploade capes kunnen worden gedeeld.",
@@ -263,7 +263,7 @@
       "invalid_image": "De afbeelding is beschadigd.",
       "too_many_pending_attachments": "Er wachten te veel afbeeldingen om verstuurd te worden – verstuur eerst de vorige.",
       "storage_quota": "Je opslag voor chatafbeeldingen is vol – verwijder een paar oude afbeeldingen.",
-      "storage_full": "De Cubiq-server accepteert nu geen afbeeldingen – probeer het later opnieuw.",
+      "storage_full": "De LightX-server accepteert nu geen afbeeldingen – probeer het later opnieuw.",
       "already_reported": "Je hebt dit al gemeld – we kijken ernaar.",
       "too_many_open_reports": "Je hebt al veel open meldingen – wacht op de beoordeling.",
       "not_reportable": "Dit kan niet worden gemeld.",
@@ -282,7 +282,7 @@
       "room_full": "Deze wereld is vol.",
       "cannot_join_own_world": "Dit is je eigen wereld.",
       "not_accepted": "De host heeft je (nog) niet binnengelaten.",
-      "hosting_unavailable": "Werelden hosten is nu niet beschikbaar op de Cubiq-server.",
+      "hosting_unavailable": "Werelden hosten is nu niet beschikbaar op de LightX-server.",
       "world_too_many_requests": "Er wachten te veel aanvragen voor deze wereld – probeer het later opnieuw.",
       "sanctioned": "Dit is voor je account geblokkeerd vanwege een straf.",
       "sanction_not_found": "Deze straf bestaat niet (meer).",
@@ -307,7 +307,7 @@
       "application_closed": "Deze sollicitatie is al afgesloten.",
       "application_not_found": "Deze sollicitatie bestaat niet (meer).",
       "event_inactive": "Dit evenement staat nu niet voor je aan.",
-      "push_unavailable": "De Cubiq-server kan op dit moment geen pushmeldingen versturen.",
+      "push_unavailable": "De LightX-server kan op dit moment geen pushmeldingen versturen.",
       "too_many_devices": "Er krijgen al 10 apparaten meldingen voor je account – verwijder er eerst een.",
       "endpoint_not_allowed": "Het adres van je push-app wordt niet geaccepteerd – kies in de push-app een openbare server.",
       "invalid_keys": "De sleutels voor meldingen zijn ongeldig – zet meldingen opnieuw aan.",
@@ -316,7 +316,7 @@
       "project_not_found": "Dit project bestaat niet op Modrinth of CurseForge.",
       "not_a_modpack": "Dit project is geen modpack.",
       "already_featured": "Dit modpack is al uitgelicht.",
-      "curseforge_unavailable": "CurseForge is nu niet beschikbaar op de Cubiq-server.",
+      "curseforge_unavailable": "CurseForge is nu niet beschikbaar op de LightX-server.",
       "upstream_failed": "Modrinth of CurseForge reageert nu niet – probeer het later opnieuw.",
       "invalid_window": "De periode klopt niet: het einde moet na het begin liggen.",
       "invalid_order": "De volgorde klopt niet – herlaad de lijst.",
@@ -355,10 +355,10 @@
       "notConfigured": "Inloggen met Microsoft is in deze build niet ingesteld (CUBIQ_MSA_CLIENT_ID ontbreekt)."
     },
     "clientModUpdate": {
-      "invalidVersion": "Ongeldige Cubiq Client-versie",
-      "manifestUnreadable": "Het Cubiq Client-manifest kan niet worden gelezen",
-      "manifestWithoutVersion": "Het Cubiq Client-manifest heeft geen geldige versie",
-      "missingChecksum": "Cubiq Client-build zonder checksum",
+      "invalidVersion": "Ongeldige LightX Client-versie",
+      "manifestUnreadable": "Het LightX Client-manifest kan niet worden gelezen",
+      "manifestWithoutVersion": "Het LightX Client-manifest heeft geen geldige versie",
+      "missingChecksum": "LightX Client-build zonder checksum",
       "signatureBadFormat": "Ongeldige handtekening (formaat)",
       "signatureBadKey": "Ongeldige handtekening (sleutel)",
       "signatureMismatch": "Ongeldige handtekening (verificatie)",
@@ -696,7 +696,7 @@
       "invalidProject": "Ongeldig project in de preset.",
       "tooManyItems": "Een preset kan hoogstens {max} items hebben.",
       "notFound": "Deze preset bestaat niet meer.",
-      "builtinReadOnly": "Cubiq-presets kunnen niet worden gewijzigd of verwijderd.",
+      "builtinReadOnly": "LightX-presets kunnen niet worden gewijzigd of verwijderd.",
       "tooMany": "Meer dan {max} eigen presets worden niet ondersteund.",
       "invalidOrder": "De volgorde past niet bij de presetlijst.",
       "invalidFile": "Dit is geen geldig presetbestand.",
@@ -722,13 +722,13 @@
       "clipboardFailed": "De clip kon niet naar het klembord worden gekopieerd."
     },
     "cubiqCapeImport": {
-      "unsupported": "‘{name}’ is geen ondersteunde afbeelding (PNG, APNG, JPEG, WebP, GIF of Cubiq Studio-JSON).",
+      "unsupported": "‘{name}’ is geen ondersteunde afbeelding (PNG, APNG, JPEG, WebP, GIF of LightX Studio-JSON).",
       "imageTooLarge": "‘{name}’ is te groot. Afbeeldingen mogen maximaal 4096×4096 pixels zijn, GIF/APNG maximaal 2048×2048; kant-en-klare capestroken (tot 1024×512 per frame, 32 frames) tot 1024×16384.",
       "broken": "“{name}” kon niet worden gelezen.",
       "tooManyFiles": "Kies maximaal {max} bestanden tegelijk.",
       "fileTooLarge": "“{name}” is te groot (max. 20 MB per bestand).",
       "totalTooLarge": "Samen zijn de bestanden te groot (max. 64 MB).",
-      "studioInvalid": "“{name}” is geen cape-export uit Cubiq Studio.",
+      "studioInvalid": "“{name}” is geen cape-export uit LightX Studio.",
       "gifTooLong": "“{name}” heeft te veel frames (max. {max})."
     },
     "files": {
@@ -777,9 +777,9 @@
     "hosting": {
       "invalidRoom": "Ongeldige wereld.",
       "invalidCode": "Een deelnamecode heeft 6 tekens, bijv. K7Q-M2X.",
-      "needsClient": "Deze instantie start zonder Cubiq Client – alleen een spel met Cubiq Client kan deelnemen aan gedeelde werelden.",
+      "needsClient": "Deze instantie start zonder LightX Client – alleen een spel met LightX Client kan deelnemen aan gedeelde werelden.",
       "gameNotLinked": "Dit spel is niet verbonden met de launcher – sluit het en start het opnieuw vanuit de launcher.",
-      "clientTooOld": "De Cubiq Client van deze instantie is te oud voor gedeelde werelden – start hem één keer normaal zodat hij bijwerkt.",
+      "clientTooOld": "De LightX Client van deze instantie is te oud voor gedeelde werelden – start hem één keer normaal zodat hij bijwerkt.",
       "wrongInstance": "Deze wereld draait op Minecraft {version} ({loader}) – kies een passende instantie.",
       "trustRequired": "Deze mods komen direct van de host en zijn niet gecontroleerd. Een mod is uitvoerbare code – installeer ze alleen als je de host vertrouwt. Vink eerst \"Ik vertrouw deze host\" aan.",
       "hostFilesTooLarge": "De bestanden van de host zijn te groot (max. 512 MB).",
@@ -827,7 +827,7 @@
     "shareLink": {
       "limit": "Je hebt al 50 gedeelde afbeeldingen – verwijder eerst een oude onder “Mijn gedeelde afbeeldingen”.",
       "dailyLimit": "Je hebt vandaag al 20 afbeeldingen gedeeld – probeer het morgen opnieuw.",
-      "storageFull": "De Cubiq-server heeft nu geen ruimte – probeer het later opnieuw.",
+      "storageFull": "De LightX-server heeft nu geen ruimte – probeer het later opnieuw.",
       "notFound": "Deze gedeelde afbeelding bestaat niet (meer).",
       "invalidId": "Ongeldige link."
     },
@@ -842,7 +842,7 @@
       "invalidCode": "Dat is geen geldige modpack-code (zoals CBQ-XXXX-XXXX).",
       "limit": "Je deelt al 10 modpacks – verwijder er eerst een bij „Mijn modpacks”.",
       "dailyLimit": "Je hebt vandaag al 30 modpacks geüpload – probeer het morgen opnieuw.",
-      "storageFull": "De Cubiq-server heeft nu geen ruimte – probeer het later opnieuw.",
+      "storageFull": "De LightX-server heeft nu geen ruimte – probeer het later opnieuw.",
       "unchanged": "Er is niets veranderd sinds de vorige versie.",
       "invalidPack": "De server heeft het modpack geweigerd – het is geen geldig Modrinth-pack.",
       "invalidPackReason": "De server heeft het modpack geweigerd: {reason}",
@@ -859,7 +859,7 @@
       "startFailed": "Minecraft Bedrock kon niet worden gestart."
     },
     "bisect": {
-      "tooFewMods": "Voor het zoeken zijn minstens twee ingeschakelde mods nodig (naast de Cubiq Client en bibliotheken).",
+      "tooFewMods": "Voor het zoeken zijn minstens twee ingeschakelde mods nodig (naast de LightX Client en bibliotheken).",
       "notRunning": "Voor deze instantie loopt geen zoektocht.",
       "staleRound": "Deze ronde is al beantwoord – laad opnieuw.",
       "applyFailed": "{count} mods konden niet worden omgezet. Draait het spel nog?",
@@ -909,9 +909,9 @@
       "installerFailed": "De installer van de modloader is mislukt. Controleer je internetverbinding en probeer het opnieuw."
     },
     "serverRules": {
-      "manifestUnreadable": "Het manifest van Cubiq Server Rules is onleesbaar.",
-      "unavailable": "Cubiq Server Rules is niet beschikbaar voor deze server (Minecraft {version}) – vink de optie uit.",
-      "channelUnavailable": "Cubiq Server Rules kon nu niet worden geladen – probeer het later opnieuw of vink de optie uit."
+      "manifestUnreadable": "Het manifest van LightX Server Rules is onleesbaar.",
+      "unavailable": "LightX Server Rules is niet beschikbaar voor deze server (Minecraft {version}) – vink de optie uit.",
+      "channelUnavailable": "LightX Server Rules kon nu niet worden geladen – probeer het later opnieuw of vink de optie uit."
     },
     "localServer": {
       "notFound": "Deze server bestaat niet (meer).",
@@ -922,7 +922,7 @@
       "notRunning": "De server draait niet.",
       "stopTimeout": "De server stopte niet op tijd.",
       "stillRunning": "Stop eerst de server.",
-      "relayOff": "Zet eerst „Via Cubiq Relay” aan."
+      "relayOff": "Zet eerst „Via LightX Relay” aan."
     },
     "game": {
       "engineFailed": "De game-engine kon niet worden gestart.",
@@ -954,7 +954,7 @@
       "invalidCode": "Dat is geen geldige koppelcode (vorm: XXX-XXX).",
       "invalidCommand": "Deze opdracht is ongeldig.",
       "deviceInvalid": "Dit apparaat is niet (meer) aangemeld voor de afstandsbediening – koppel opnieuw.",
-      "wrongAccount": "De pc is aangemeld met een ander Cubiq-account – gebruik op beide apparaten hetzelfde account.",
+      "wrongAccount": "De pc is aangemeld met een ander LightX-account – gebruik op beide apparaten hetzelfde account.",
       "codeExpired": "Deze koppelcode bestaat niet (meer) – laat op de pc een nieuwe zien.",
       "pairingLimit": "Er zijn al 10 telefoons aan deze pc gekoppeld – verwijder er eerst een.",
       "peerNotFound": "Dit apparaat is niet (meer) gekoppeld.",
@@ -1195,7 +1195,7 @@
       "noInstance": "Nog geen instanties",
       "installed": "{version} geïnstalleerd",
       "updateTo": "Bijwerken naar {version}",
-      "modsBlocked": "Bij deze vanilla-instantie staat Cubiq-optimalisatie uit en worden geen mods geladen – zet het aan in de instantie-instellingen of kies een instantie met een modloader.",
+      "modsBlocked": "Bij deze vanilla-instantie staat LightX-optimalisatie uit en worden geen mods geladen – zet het aan in de instantie-instellingen of kies een instantie met een modloader.",
       "noVersion": "Geen versie voor {version} ({loader}).",
       "switchVersion": "Versie wijzigen",
       "otherVersion": "Andere versie kiezen"
@@ -1317,8 +1317,8 @@
       "updates": "Updates eerst",
       "kind": "Op type"
     },
-    "boostOff": "Cubiq-optimalisatie staat uit – deze instantie start als puur vanilla en laadt geen mods.",
-    "boostOn": "Cubiq-optimalisatie: de instantie start met Fabric, de Cubiq Client en prestatiemods.",
+    "boostOff": "LightX-optimalisatie staat uit – deze instantie start als puur vanilla en laadt geen mods.",
+    "boostOn": "LightX-optimalisatie: de instantie start met Fabric, de LightX Client en prestatiemods.",
     "selection": {
       "selectAll": "Alles selecteren",
       "selected": "{n} geselecteerd | {n} geselecteerd",
@@ -1420,7 +1420,7 @@
       "unreachable": "Onbereikbaar",
       "join": "Joinen",
       "fastConnect": "Vooraf opgezocht · {family} · {ms} ms",
-      "fastConnectHint": "Snel verbinden: de launcher heeft deze server al opgezocht en de snelste verbinding gemeten (bekende adressen: {n}). Cubiq Client gebruikt dit wanneer je joint."
+      "fastConnectHint": "Snel verbinden: de launcher heeft deze server al opgezocht en de snelste verbinding gemeten (bekende adressen: {n}). LightX Client gebruikt dit wanneer je joint."
     },
     "ping": {
       "test": "Pingtest",
@@ -1582,8 +1582,8 @@
       "latestStable": "Nieuwste stabiele",
       "currently": "(momenteel {version})",
       "changeHint": "Werelden en instellingen blijven behouden bij het wisselen; mods van Modrinth of CurseForge kunnen daarna naar compatibele versies worden bijgewerkt. Werelden worden bij de eerste start omgezet – dupliceer voor de zekerheid eerst de instantie.",
-      "boostTitle": "Cubiq-optimalisatie",
-      "boostDescription": "Draait de instantie onder de motorkap met Fabric, de Cubiq Client en prestatiemods zoals Sodium – een stuk meer FPS. Uit = puur vanilla.",
+      "boostTitle": "LightX-optimalisatie",
+      "boostDescription": "Draait de instantie onder de motorkap met Fabric, de LightX Client en prestatiemods zoals Sodium – een stuk meer FPS. Uit = puur vanilla.",
       "clientDescription": "HUD met FPS, CPS, toetsaanslagen en ping, zoom (V) en fullbright. Open het menu in het spel met Rechter Shift.",
       "maintenance": "Onderhoud",
       "repairTitle": "Repareren",
@@ -1598,7 +1598,7 @@
       "tuningOn": "Aan",
       "tuningOff": "Uit",
       "fpsModeTitle": "Grafische modus",
-      "fpsModeDescription": "Hoe de Cubiq Client video-instellingen en prestatiemods instelt. Mooi houdt het uiterlijk en gebruikt alleen prestatieschakelaars; Max FPS zet wolken, vloeiende belichting en mooi gebladerte uit. Geldt vanaf de volgende start; je eigen wijzigingen blijven.",
+      "fpsModeDescription": "Hoe de LightX Client video-instellingen en prestatiemods instelt. Mooi houdt het uiterlijk en gebruikt alleen prestatieschakelaars; Max FPS zet wolken, vloeiende belichting en mooi gebladerte uit. Geldt vanaf de volgende start; je eigen wijzigingen blijven.",
       "fpsModePretty": "Mooi",
       "fpsModeMax": "Max FPS",
       "fpsModeUnset": "In het spel kiezen"
@@ -1701,7 +1701,7 @@
     "tabs": {
       "pixel": "Pixel-editor",
       "mc": "Items en blokken",
-      "cubiq": "Cubiq-pictogrammen",
+      "cubiq": "LightX-pictogrammen",
       "upload": "Eigen afbeelding"
     },
     "preview": {
@@ -1742,7 +1742,7 @@
       "exported": "PNG opgeslagen.",
       "palette": {
         "custom": "Eigen kleur",
-        "cubiq": "Cubiq-kleuren",
+        "cubiq": "LightX-kleuren",
         "mc": "Minecraft-kleuren",
         "recent": "Recent gebruikt"
       },
@@ -1767,7 +1767,7 @@
       "more": "Meer tonen ({n})"
     },
     "cubiq": {
-      "search": "Cubiq-pictogrammen zoeken …",
+      "search": "LightX-pictogrammen zoeken …",
       "names": {
         "rocket": "Raket",
         "castle": "Kasteel",
@@ -1822,7 +1822,7 @@
       "palette": {
         "auto16": "Automatisch (16 kleuren)",
         "auto8": "Automatisch (8 kleuren)",
-        "cubiq": "Cubiq-kleuren",
+        "cubiq": "LightX-kleuren",
         "mc": "Minecraft-kleuren"
       },
       "apply": "Als motief gebruiken"
@@ -2171,7 +2171,7 @@
       "lowerMemory": "RAM instellen op {to}",
       "useJava": "Java {major} gebruiken",
       "autoJava": "Java automatisch kiezen",
-      "updateCubiqClient": "Cubiq Client bijwerken"
+      "updateCubiqClient": "LightX Client bijwerken"
     },
     "confirm": {
       "disable": "{name} wordt uitgeschakeld (het bestand krijgt de extensie .disabled). Je kunt dit altijd hier of in het tabblad Content terugdraaien.",
@@ -2180,7 +2180,7 @@
       "memory": "Het geheugen van deze instantie gaat van {from} naar {to}.",
       "java": "Java {major} wordt zo nodig gedownload en voor deze instantie ingesteld.",
       "autoJava": "Het eigen Java-pad van deze instantie wordt verwijderd – de launcher kiest dan zelf de juiste Java-versie.",
-      "updateCubiqClient": "De launcher haalt de nieuwste Cubiq Client uit het updatekanaal en zet hem in deze instantie.",
+      "updateCubiqClient": "De launcher haalt de nieuwste LightX Client uit het updatekanaal en zet hem in deze instantie.",
       "fixConflict": "De launcher zoekt een passende versie van {name} en wisselt die om.",
       "repair": "De launcher controleert alle spelbestanden en downloadt beschadigde opnieuw."
     },
@@ -2190,8 +2190,8 @@
       "memory": "Geheugen ingesteld op {to}",
       "java": "Java {major} is nu ingesteld voor deze instantie",
       "autoJava": "Java wordt nu automatisch gekozen",
-      "cubiqClient": "Cubiq Client {version} is geïnstalleerd – start opnieuw.",
-      "cubiqClientNone": "Er is nog geen nieuwere Cubiq Client. Schakel Essential voorlopig uit."
+      "cubiqClient": "LightX Client {version} is geïnstalleerd – start opnieuw.",
+      "cubiqClientNone": "Er is nog geen nieuwere LightX Client. Schakel Essential voorlopig uit."
     },
     "progress": {
       "java": "Java {major} instellen …"
@@ -2203,8 +2203,8 @@
           "text": "Deze combinatie van mods staat erom bekend te crashen."
         },
         "cubiqclient_essential": {
-          "title": "Cubiq Client {version} botst met Essential",
-          "text": "Cubiq Client {version} en Essential (met MixinExtras 0.5) passen hetzelfde deel van het spel aan – de singleplayer-server – en het spel crasht bij het openen van een wereld. Cubiq Client {fixed} lost dit op: werk hem bij of schakel Essential voorlopig uit."
+          "title": "LightX Client {version} botst met Essential",
+          "text": "LightX Client {version} en Essential (met MixinExtras 0.5) passen hetzelfde deel van het spel aan – de singleplayer-server – en het spel crasht bij het openen van een wereld. LightX Client {fixed} lost dit op: werk hem bij of schakel Essential voorlopig uit."
         },
         "sodium_optifine": {
           "title": "{name} en OptiFine werken niet samen",
@@ -2441,9 +2441,9 @@
       "never": "Nooit gekopieerd: inloggegevens, caches, logs en bestanden van de launcher zelf."
     },
     "notes": {
-      "clientModsSkipped": "De ingebouwde mods van de client zijn niet vrij en blijven achter – Cubiq Client neemt hun plaats in. Je werelden, packs, instellingen en eigen mods gaan mee.",
+      "clientModsSkipped": "De ingebouwde mods van de client zijn niet vrij en blijven achter – LightX Client neemt hun plaats in. Je werelden, packs, instellingen en eigen mods gaan mee.",
       "sharedGameDir": "Dit profiel deelt zijn spelmap met andere profielen – alle werelden, packs en instellingen daarin gaan mee.",
-      "loaderMapped": "Deze modloader bestaat niet in Cubiq, dus de instantie gebruikt Fabric. Sommige mods hebben misschien een vervanger nodig.",
+      "loaderMapped": "Deze modloader bestaat niet in LightX, dus de instantie gebruikt Fabric. Sommige mods hebben misschien een vervanger nodig.",
       "curseForgeDownloads": "Bestanden die de maker alleen binnen CurseForge aanbiedt, moet je daarna zelf downloaden."
     }
   },
@@ -2467,8 +2467,8 @@
   "settings": {
     "title": "Instellingen",
     "footer": {
-      "clientModUpdate": "Cubiq Client: update naar {version} gedownload",
-      "clientModCurrent": "Cubiq Client: versie {version} (up-to-date)",
+      "clientModUpdate": "LightX Client: update naar {version} gedownload",
+      "clientModCurrent": "LightX Client: versie {version} (up-to-date)",
       "updatesPackage": "Updates komen via je pakketbeheerder",
       "updatesFlatpak": "Updates komen via Flatpak",
       "updatesPortable": "Draagbare versie – updates staan op de downloadpagina"
@@ -2476,16 +2476,16 @@
     "appearance": {
       "look": {
         "title": "Ontwerp",
-        "text": "Verandert het hele uiterlijk: achtergrondscène, kleuren en kleine details. Kleurthema en accentkleur blijven zoals je ze hebt ingesteld, en de Cubiq Client neemt het ontwerp mee in het spel.",
+        "text": "Verandert het hele uiterlijk: achtergrondscène, kleuren en kleine details. Kleurthema en accentkleur blijven zoals je ze hebt ingesteld, en de LightX Client neemt het ontwerp mee in het spel.",
         "choose": "Ontwerp {name} gebruiken",
         "options": {
           "cubiq": {
-            "name": "Cubiq",
-            "text": "Donkere vlakken met een vleugje groen en accenten in Cubiq-groen"
+            "name": "LightX",
+            "text": "Bijna zwart obsidiaanglas met elektrisch cyaan en violette lichtstralen"
           },
           "winter": {
             "name": "Noorderlicht",
-            "text": "Noorderlicht in Cubiq-groen boven zwevende sneeuweilanden"
+            "text": "Noorderlicht in prismalicht boven zwevende sneeuweilanden"
           }
         }
       },
@@ -2501,7 +2501,7 @@
         "lapis": "Lapis",
         "amethyst": "Amethist",
         "ice": "IJs",
-        "cubiq": "Cubiq-groen",
+        "cubiq": "Spectrum",
         "amber": "Amber",
         "orange": "Oranje"
       },
@@ -2524,7 +2524,7 @@
         "reduced": "Animaties beperken"
       },
       "startIntroTitle": "Startanimatie",
-      "startIntroDescription": "Bij het openen van de launcher verschijnt kort het Cubiq-logo. Klik of druk op een toets om het over te slaan.",
+      "startIntroDescription": "Bij het openen van de launcher verschijnt kort het LightX-logo. Klik of druk op een toets om het over te slaan.",
       "startIntroReplay": "Nu afspelen"
     },
     "features": {
@@ -2568,9 +2568,9 @@
       "logUploadTitle": "Logs delen toestaan",
       "logUploadDescription": "“Log delen” uploadt het spellog naar mclo.gs – inloggegevens en gebruikersnaam worden eerst weggelaten. Als dit uit staat, werkt de knop niet.",
       "discordTitle": "Discord-status tonen",
-      "discordDescription": "Je Discord-profiel toont ‘Speelt Cubiq Launcher’ – tijdens het spelen ook de Minecraft-versie, modloader en speeltijd. Nooit serveradressen, instantie- of spelersnamen. De launcher praat alleen met de Discord-app op deze pc.",
+      "discordDescription": "Je Discord-profiel toont ‘Speelt LightX Launcher’ – tijdens het spelen ook de Minecraft-versie, modloader en speeltijd. Nooit serveradressen, instantie- of spelersnamen. De launcher praat alleen met de Discord-app op deze pc.",
       "telemetryTitle": "Telemetrie",
-      "telemetryDescription": "Cubiq Launcher verzamelt geen gebruiks- of crashgegevens. Er valt niets in te schakelen."
+      "telemetryDescription": "LightX Launcher verzamelt geen gebruiks- of crashgegevens. Er valt niets in te schakelen."
     },
     "defaults": {
       "title": "Standaarden voor alle instanties",
@@ -2731,8 +2731,8 @@
       "folderReset": "Standaard gebruiken",
       "limitTitle": "Opslaglimiet",
       "limitDescription": "Boven deze grootte gaan de oudste clips naar de prullenbak.",
-      "keysTitle": "Toetsen in het spel (Cubiq Client)",
-      "keysText": "F9 slaat een clip op, F10 start en stopt een opname. Wijzig ze in de Minecraft-besturing onder \"Cubiq Client\".",
+      "keysTitle": "Toetsen in het spel (LightX Client)",
+      "keysText": "F9 slaat een clip op, F10 start en stopt een opname. Wijzig ze in de Minecraft-besturing onder \"LightX Client\".",
       "privacy": "Niets verlaat je pc: geen upload, geen account; de recorder draait alleen als er een spel van deze launcher open is."
     },
     "notifications": {
@@ -2770,7 +2770,7 @@
         "achievements": "Ontgrendelde prestaties"
       },
       "preview": "Testmelding tonen",
-      "previewTitle": "Cubiq Launcher",
+      "previewTitle": "LightX Launcher",
       "previewBody": "Zo zien meldingen eruit."
     },
     "bigPicture": {
@@ -2794,7 +2794,7 @@
       "enabled": "Meldingen op deze telefoon",
       "enabledHint": "Zolang de app open is, zie je alles direct in de app.",
       "allow": "Meldingen toestaan",
-      "permissionHint": "Verschijnt er geen vraag, sta dan meldingen voor Cubiq Launcher toe in de systeeminstellingen.",
+      "permissionHint": "Verschijnt er geen vraag, sta dan meldingen voor LightX Launcher toe in de systeeminstellingen.",
       "ntfyFdroid": "ntfy downloaden via F-Droid",
       "ntfyPlay": "ntfy downloaden via Google Play",
       "afterInstall": "Open deze pagina na de installatie opnieuw – de app maakt dan zelf verbinding met ntfy.",
@@ -2804,10 +2804,10 @@
       "useDistributor": "{name} gebruiken",
       "state": {
         "off": "Meldingen staan uit op deze telefoon.",
-        "signedOut": "Log in met je Minecraft-account en zet de Cubiq-diensten aan om meldingen te krijgen.",
-        "permission": "Cubiq Launcher mag nog geen meldingen tonen.",
+        "signedOut": "Log in met je Minecraft-account en zet de LightX-diensten aan om meldingen te krijgen.",
+        "permission": "LightX Launcher mag nog geen meldingen tonen.",
         "noDistributor": "Zonder Google-diensten bezorgt Android pushmeldingen via een UnifiedPush-app zoals ntfy. Installeer er een – dat duurt een minuut en helpt ook andere apps.",
-        "chooseDistributor": "Je hebt meerdere push-apps. Kies welke de Cubiq-meldingen moet bezorgen:",
+        "chooseDistributor": "Je hebt meerdere push-apps. Kies welke de LightX-meldingen moet bezorgen:",
         "waiting": "Wachten op de push-app …",
         "waitingFor": "Wachten op {name} …",
         "registered": "Actief – bezorgd via {name}.",
@@ -2832,7 +2832,7 @@
       "previewTitle": "Berichttekst tonen",
       "previewHint": "Chatmeldingen tonen het begin van het bericht en de groepsnaam. Uit: alleen de afzender en „Nieuw bericht”.",
       "whilePlayingTitle": "Ook tijdens het spelen op de pc",
-      "whilePlayingHint": "Uit: geen meldingen op de telefoon terwijl je met de Cubiq Client op je pc speelt – daar toont het spel ze.",
+      "whilePlayingHint": "Uit: geen meldingen op de telefoon terwijl je met de LightX Client op je pc speelt – daar toont het spel ze.",
       "devicesTitle": "Apparaten met meldingen",
       "thisDevice": "Deze telefoon",
       "kindUnifiedpush": "Push via {host}",
@@ -2944,7 +2944,7 @@
     "previewLabel": "Preview en concept",
     "previewHint": "Sleep om te draaien · Scroll om te zoomen",
     "unapplied": "Niet toegepast",
-    "endCubiqPreview": "Cubiq-preview beëindigen",
+    "endCubiqPreview": "LightX-preview beëindigen",
     "endHeadPreview": "Preview van hoofdcosmetica beëindigen",
     "animation": {
       "walk": "Lopen",
@@ -3010,7 +3010,7 @@
       "showBody": "Hele lichaam tonen",
       "resetCamera": "Camera resetten"
     },
-    "cubiqCape": "Cubiq-cape",
+    "cubiqCape": "LightX-cape",
     "headCosmetic": "Hoofdcosmetica",
     "import": {
       "fromFiles": "Bestanden kiezen",
@@ -3092,7 +3092,7 @@
     "defaultsFrom": "Uit Minecraft {version}",
     "defaultsMissing": "Installeer een willekeurige Minecraft-versie om uit alle standaardskins te kiezen.",
     "packsSource": "Gratis skins van minecraft.net",
-    "redeemNeedsCubiq": "Codes inwisselen vereist de Cubiq-diensten – zet ze aan bij Instellingen → Privacy."
+    "redeemNeedsCubiq": "Codes inwisselen vereist de LightX-diensten – zet ze aan bij Instellingen → Privacy."
   },
   "validation": {
     "invalidCharacters": "Bevat ongeldige tekens",
@@ -3357,10 +3357,10 @@
     "restartToUpdate": "Herstarten om bij te werken",
     "installing": "Bijwerken …",
     "retry": "Update opnieuw proberen",
-    "downloading": "Cubiq Launcher {version} downloaden … {percent}%",
+    "downloading": "LightX Launcher {version} downloaden … {percent}%",
     "failed": "Update mislukt: {reason}",
-    "ready": "Cubiq Launcher {version} is klaar.",
-    "readyRunning": "Cubiq Launcher {version} is klaar. Actieve games blijven draaien.",
+    "ready": "LightX Launcher {version} is klaar.",
+    "readyRunning": "LightX Launcher {version} is klaar. Actieve games blijven draaien.",
     "downloadInstaller": "Installatieprogramma downloaden",
     "splash": "Bijwerken – zo meteen herstarten …",
     "availableExternal": "Update {version} beschikbaar",
@@ -3387,7 +3387,7 @@
       "noAccounts": "Geen accounts – demomodus",
       "sameAccount": "Met dit account wordt al gespeeld. Servers accepteren hetzelfde account meestal niet twee keer.",
       "worldHint": "Beide spellen gebruiken dezelfde opslagmap. Open dezelfde singleplayerwereld niet in allebei – dat kan de wereld beschadigen.",
-      "noLink": "Het tweede spel draait zonder Cubiq Link-functies (clips, online-status) – die blijven bij het eerste.",
+      "noLink": "Het tweede spel draait zonder LightX Link-functies (clips, online-status) – die blijven bij het eerste.",
       "start": "Starten",
       "unknownAccount": "Onbekend account"
     },
@@ -3474,8 +3474,8 @@
     "readPatchNotes": "Patchnotes lezen",
     "openInBrowser": "Openen in browser",
     "launcherReleased": "{title} is uit",
-    "sourceCubiq": "Cubiq-nieuws",
-    "cubiqTeam": "Cubiq-team",
+    "sourceCubiq": "LightX-nieuws",
+    "cubiqTeam": "LightX-team",
     "onlyEnglish": "Dit bericht is alleen in het Engels beschikbaar."
   },
   "game": {
@@ -3535,7 +3535,7 @@
     }
   },
   "cubiq": {
-    "invalidData": "De Cubiq-gegevens zijn ongeldig.",
+    "invalidData": "De LightX-gegevens zijn ongeldig.",
     "validation": {
       "playerName": "Minecraft-namen hebben 1–16 tekens (A–Z, 0–9, _).",
       "target": "Voer een Minecraft-naam in (1–16 tekens: A–Z, 0–9, _).",
@@ -3577,14 +3577,14 @@
   },
   "cubiqGate": {
     "consent": {
-      "title": "Cubiq-diensten zijn uitgeschakeld",
-      "friends": "Om je vriendenlijst te tonen, logt de launcher in bij de Cubiq-server. Dat gebeurt pas als je akkoord gaat.",
-      "capes": "Om Cubiq-capes te tonen, logt de launcher in bij de Cubiq-server. Dat gebeurt pas als je akkoord gaat.",
+      "title": "LightX-diensten zijn uitgeschakeld",
+      "friends": "Om je vriendenlijst te tonen, logt de launcher in bij de LightX-server. Dat gebeurt pas als je akkoord gaat.",
+      "capes": "Om LightX-capes te tonen, logt de launcher in bij de LightX-server. Dat gebeurt pas als je akkoord gaat.",
       "button": "Meer info & inschakelen",
-      "shares": "Om screenshots als link te delen, meldt de launcher zich aan bij de Cubiq-server. Dat gebeurt pas als je toestemming geeft.",
-      "achievements": "Om je prestaties te tonen, meldt de launcher zich aan bij de Cubiq-server. Dat gebeurt pas als je akkoord gaat.",
-      "cosmetics": "Om Cubiq-cosmetica te tonen, logt de launcher in bij de Cubiq-server. Dat gebeurt pas als je akkoord gaat.",
-      "remote": "Om je pc vanaf deze telefoon te bedienen, meldt de launcher zich aan bij de Cubiq-server. Dat gebeurt pas als je toestemming geeft."
+      "shares": "Om screenshots als link te delen, meldt de launcher zich aan bij de LightX-server. Dat gebeurt pas als je toestemming geeft.",
+      "achievements": "Om je prestaties te tonen, meldt de launcher zich aan bij de LightX-server. Dat gebeurt pas als je akkoord gaat.",
+      "cosmetics": "Om LightX-cosmetica te tonen, logt de launcher in bij de LightX-server. Dat gebeurt pas als je akkoord gaat.",
+      "remote": "Om je pc vanaf deze telefoon te bedienen, meldt de launcher zich aan bij de LightX-server. Dat gebeurt pas als je toestemming geeft."
     },
     "account": {
       "title": "Geen account ingelogd",
@@ -3592,18 +3592,18 @@
       "button": "Naar accounts"
     },
     "banned": {
-      "title": "Je account is verbannen van Cubiq-diensten",
+      "title": "Je account is verbannen van LightX-diensten",
       "text": "Daarom zijn capes en vrienden niet beschikbaar."
     },
     "unavailable": {
       "title": "Onlinefuncties niet beschikbaar",
-      "text": "Deze build van Cubiq Launcher is niet met een Cubiq-server verbonden, dus vrienden, chat, capes en andere onlinefuncties staan uit. Al het andere werkt gewoon."
+      "text": "Deze build van LightX Launcher is niet met een LightX-server verbonden, dus vrienden, chat, capes en andere onlinefuncties staan uit. Al het andere werkt gewoon."
     }
   },
   "cubiqConsent": {
-    "title": "Cubiq-diensten gebruiken?",
-    "intro": "Met Cubiq-diensten krijg je {capes}, een {friendsList} met onlinestatus en kun je vrienden naar hun server volgen. Daarvoor logt de launcher met je Minecraft-account in bij de Cubiq-server ({host}) – net zoals wanneer je een Minecraft-server joint. De server krijgt nooit je wachtwoord of je Minecraft-token.",
-    "capes": "Cubiq-capes",
+    "title": "LightX-diensten gebruiken?",
+    "intro": "Met LightX-diensten krijg je {capes}, een {friendsList} met onlinestatus en kun je vrienden naar hun server volgen. Daarvoor logt de launcher met je Minecraft-account in bij de LightX-server ({host}) – net zoals wanneer je een Minecraft-server joint. De server krijgt nooit je wachtwoord of je Minecraft-token.",
+    "capes": "LightX-capes",
     "friendsList": "vriendenlijst",
     "storedTitle": "Wat wordt opgeslagen",
     "stored": {
@@ -3612,42 +3612,42 @@
       "friends": "vrienden, verzoeken en blokkeringen",
       "chat": "chatberichten, afbeeldingen die je verstuurt en meldingen – versleuteld op de server bewaard tot ze worden verwijderd; gemelde inhoud wordt bewaard voor moderatie",
       "settings": "je privacy-instellingen en tijdstempels (inloggen, aanmaken)",
-      "sync": "als synchroniseren aan staat: je eigen skins (afbeeldingen en namen), je eigen presets en je thema, accentkleur en taal – zodat ze op al je pc’s gelijk zijn; de Cubiq Client synchroniseert zijn modules, HUD-indelingen en toetsen op dezelfde manier (schakelaar in het Cubiq-menu)",
+      "sync": "als synchroniseren aan staat: je eigen skins (afbeeldingen en namen), je eigen presets en je thema, accentkleur en taal – zodat ze op al je pc’s gelijk zijn; de LightX Client synchroniseert zijn modules, HUD-indelingen en toetsen op dezelfde manier (schakelaar in het LightX-menu)",
       "presence": "je onlinestatus (launcher open / in het spel, versie en, als je dat wilt, de server) – alleen in het geheugen bewaard, verloopt na 3 minuten",
       "shares": "screenshots die je als link deelt – openbaar voor iedereen met de link, na 30 dagen automatisch verwijderd"
     },
-    "footer": "Je kunt de diensten altijd uitschakelen onder {path} en daar al je Cubiq-gegevens verwijderen. Zonder jouw toestemming stuurt de launcher niets naar de Cubiq-server.",
+    "footer": "Je kunt de diensten altijd uitschakelen onder {path} en daar al je LightX-gegevens verwijderen. Zonder jouw toestemming stuurt de launcher niets naar de LightX-server.",
     "settingsPath": "Instellingen → Privacy",
     "readPolicy": "Privacybeleid lezen",
     "decline": "Nee, bedankt",
     "wait": "Even geduld …",
-    "accept": "Cubiq-diensten gebruiken",
-    "enabled": "Cubiq-diensten zijn ingeschakeld."
+    "accept": "LightX-diensten gebruiken",
+    "enabled": "LightX-diensten zijn ingeschakeld."
   },
   "cubiqPrivacy": {
-    "heading": "Cubiq-diensten",
-    "intro": "Capes, vrienden en onlinestatus via de Cubiq-server.",
+    "heading": "LightX-diensten",
+    "intro": "Capes, vrienden en onlinestatus via de LightX-server.",
     "whatStored": "Wat wordt opgeslagen?",
     "services": {
-      "title": "Cubiq-diensten gebruiken",
-      "description": "Uit = de launcher stuurt niets naar de Cubiq-server en logt je daar uit. Ook de Cubiq Client gebruikt de diensten dan niet in het spel."
+      "title": "LightX-diensten gebruiken",
+      "description": "Uit = de launcher stuurt niets naar de LightX-server en logt je daar uit. Ook de LightX Client gebruikt de diensten dan niet in het spel."
     },
     "sync": {
-      "title": "Synchroniseren met Cubiq-account",
-      "description": "Houdt je eigen skins („Mijn skins”), je eigen presets, thema, accentkleur en taal gelijk op elke pc waarop je dit Minecraft-account gebruikt. Java- en geheugeninstellingen blijven op deze pc. De Cubiq Client synchroniseert zijn eigen instellingen (modules, HUD, toetsen) met een eigen schakelaar in het Cubiq-menu."
+      "title": "Synchroniseren met LightX-account",
+      "description": "Houdt je eigen skins („Mijn skins”), je eigen presets, thema, accentkleur en taal gelijk op elke pc waarop je dit Minecraft-account gebruikt. Java- en geheugeninstellingen blijven op deze pc. De LightX Client synchroniseert zijn eigen instellingen (modules, HUD, toetsen) met een eigen schakelaar in het LightX-menu."
     },
-    "turnedOff": "Cubiq-diensten uitgeschakeld – de launcher stuurt niets meer naar de Cubiq-server.",
+    "turnedOff": "LightX-diensten uitgeschakeld – de launcher stuurt niets meer naar de LightX-server.",
     "noAccount": "Log in met een Minecraft-account om deze instellingen te wijzigen.",
-    "offline": "De Cubiq-server is op dit moment niet bereikbaar.",
+    "offline": "De LightX-server is op dit moment niet bereikbaar.",
     "loading": "Instellingen laden …",
     "perAccount": "Geldt voor {name} – elk account heeft eigen instellingen.",
     "badge": {
-      "title": "Cubiq-badge tonen",
-      "description": "Zolang je met Cubiq speelt, zien andere Cubiq-spelers in hetzelfde spel de badge naast je naam."
+      "title": "LightX-badge tonen",
+      "description": "Zolang je met LightX speelt, zien andere LightX-spelers in hetzelfde spel de badge naast je naam."
     },
     "cape": {
       "title": "Cape zichtbaar voor anderen",
-      "description": "Uit = alleen jij ziet je Cubiq-cape."
+      "description": "Uit = alleen jij ziet je LightX-cape."
     },
     "presence": {
       "title": "Onlinestatus",
@@ -3661,13 +3661,13 @@
       "description": "Vrienden zien op welke server je speelt en kunnen je volgen."
     },
     "delete": {
-      "title": "Alle Cubiq-gegevens verwijderen",
-      "description": "Verwijdert je Cubiq-account met capes, uploads, codes, vrienden, onlinestatus en gesynchroniseerde skins, presets en instellingen direct van de server. Daarna worden de Cubiq-diensten uitgeschakeld. De skins en presets op deze pc blijven bewaard.",
-      "button": "Alle Cubiq-gegevens verwijderen …",
+      "title": "Alle LightX-gegevens verwijderen",
+      "description": "Verwijdert je LightX-account met capes, uploads, codes, vrienden, onlinestatus en gesynchroniseerde skins, presets en instellingen direct van de server. Daarna worden de LightX-diensten uitgeschakeld. De skins en presets op deze pc blijven bewaard.",
+      "button": "Alle LightX-gegevens verwijderen …",
       "confirm": "Echt alles van {name} verwijderen? Ontgrendelde capes en vrienden zijn dan weg – dit kan niet ongedaan worden gemaakt.",
       "deleting": "Verwijderen …",
       "confirmButton": "Ja, definitief verwijderen",
-      "done": "Alle Cubiq-gegevens van dit account zijn verwijderd. Cubiq-diensten staan nu uit."
+      "done": "Alle LightX-gegevens van dit account zijn verwijderd. LightX-diensten staan nu uit."
     },
     "chat": {
       "heading": "Chat",
@@ -3681,30 +3681,30 @@
     }
   },
   "cubiqSync": {
-    "syncing": "Synchroniseren met je Cubiq-account …",
-    "offline": "Cubiq-account nu niet bereikbaar – wordt later gesynchroniseerd",
-    "synced": "Gesynchroniseerd met je Cubiq-account · {time}",
-    "pending": "Wordt zo met je Cubiq-account gesynchroniseerd"
+    "syncing": "Synchroniseren met je LightX-account …",
+    "offline": "LightX-account nu niet bereikbaar – wordt later gesynchroniseerd",
+    "synced": "Gesynchroniseerd met je LightX-account · {time}",
+    "pending": "Wordt zo met je LightX-account gesynchroniseerd"
   },
   "capes": {
-    "title": "Cubiq-capes",
+    "title": "LightX-capes",
     "wearing": "Draagt: {name}",
     "redeem": "Code inwisselen",
     "upload": "Eigen cape uploaden",
-    "intro": "Cubiq-capes staan los van je Mojang-capes: iedereen die met de Cubiq Client speelt, kan ze zien. Je Mojang-cape wijzig je hierboven – de twee blijven gescheiden.",
-    "offline": "De Cubiq-server is op dit moment niet bereikbaar.",
+    "intro": "LightX-capes staan los van je Mojang-capes: iedereen die met de LightX Client speelt, kan ze zien. Je Mojang-cape wijzig je hierboven – de twee blijven gescheiden.",
+    "offline": "De LightX-server is op dit moment niet bereikbaar.",
     "tryOn": "{name} passen",
     "tryOnLocked": "{name} – nog vergrendeld (je kunt hem toch passen)",
     "locked": "vergrendeld",
     "animated": "geanimeerd",
     "worn": "gedragen",
-    "empty": "Er zijn op dit moment geen Cubiq-capes.",
+    "empty": "Er zijn op dit moment geen LightX-capes.",
     "selected": {
       "pending": "Wacht op goedkeuring door het team – tot die tijd zie alleen jij hem.",
       "rejected": "Afgewezen.",
       "rejectedReason": "Afgewezen: {reason}.",
       "lockedCode": "Vergrendeld – te ontgrendelen met een code.",
-      "lockedTeam": "Vergrendeld – alleen voor het Cubiq-team of via een code.",
+      "lockedTeam": "Vergrendeld – alleen voor het LightX-team of via een code.",
       "event": "Gratis zolang Halloween voor jou aan staat. Daarna hou je de cape.",
       "active": "Je draagt deze cape.",
       "free": "Vrij beschikbaar – doe hem om zodat anderen hem zien.",
@@ -3733,7 +3733,7 @@
     },
     "toasts": {
       "worn": "“{name}” omgedaan",
-      "removed": "Cubiq-cape afgedaan",
+      "removed": "LightX-cape afgedaan",
       "alreadyOwned": "Je had “{name}” al.",
       "unlocked": "“{name}” ontgrendeld!",
       "uploaded": "Geüpload – je cape wacht op goedkeuring.",
@@ -3750,7 +3750,7 @@
         "gif": "Geanimeerde GIF of APNG – de frames worden overgenomen",
         "frames": "Meerdere afbeeldingen tegelijk – worden frames, op volgorde van naam",
         "sheet": "Een kant-en-klare cape-textuur of spritesheet (frames onder elkaar)",
-        "studio": "Cubiq Studio-exports – kies de PNG samen met de .json",
+        "studio": "LightX Studio-exports – kies de PNG samen met de .json",
         "choose": "Bestanden kiezen",
         "loading": "Laden …"
       },
@@ -3941,11 +3941,11 @@
     },
     "hatDialog": {
       "title": "„{name}” vrijgespeeld!",
-      "text": "Nu opzetten? Je ziet het op je hoofd in de Cubiq Client (derde persoon), net als andere Cubiq-spelers.",
+      "text": "Nu opzetten? Je ziet het op je hoofd in de LightX Client (derde persoon), net als andere LightX-spelers.",
       "wear": "Opzetten",
       "later": "Later",
-      "textPet": "Nu meenemen? Hij loopt in Cubiq Client naast je mee, andere Cubiq-spelers zien hem ook.",
-      "textOther": "Nu aandoen? Je ziet het in Cubiq Client (derde persoon), andere Cubiq-spelers ook."
+      "textPet": "Nu meenemen? Hij loopt in LightX Client naast je mee, andere LightX-spelers zien hem ook.",
+      "textOther": "Nu aandoen? Je ziet het in LightX Client (derde persoon), andere LightX-spelers ook."
     },
     "filter": {
       "search": "Capes zoeken op naam",
@@ -3985,15 +3985,15 @@
         "upload": "Upload van een speler",
         "event": "Eventcape",
         "code": "Codecape (acties, partners)",
-        "team": "Cubiq-teamcape",
-        "free": "Cubiq-cape voor iedereen",
-        "other": "Cubiq-cape"
+        "team": "LightX-teamcape",
+        "free": "LightX-cape voor iedereen",
+        "other": "LightX-cape"
       }
     }
   },
   "headCosmetics": {
     "title": "Hoofdcosmetica",
-    "intro": "3D-items voor je hoofd – iedereen met de Cubiq Client ziet ze. Klik op een item om het bovenaan in de preview te passen.",
+    "intro": "3D-items voor je hoofd – iedereen met de LightX Client ziet ze. Klik op een item om het bovenaan in de preview te passen.",
     "wearing": "Op: {name}",
     "worn": "Op",
     "locked": "Vergrendeld",
@@ -4001,21 +4001,21 @@
     "glows": "Gloeit",
     "tryOn": "{name} passen",
     "tryOnLocked": "{name} passen (vergrendeld)",
-    "offline": "De Cubiq-server is op dit moment niet bereikbaar.",
+    "offline": "De LightX-server is op dit moment niet bereikbaar.",
     "previewFailed": "De 3D-preview van dit item kon niet worden geladen.",
     "how": {
       "title": "Zo krijg je het",
       "code": "Wissel een code in – die zijn er bijvoorbeeld bij events en winacties.",
       "achievement": "Ontgrendel de prestatie „{name}”.",
       "achievementAny": "Ontgrendel de bijbehorende prestatie.",
-      "team": "Alleen voor het Cubiq-team.",
+      "team": "Alleen voor het LightX-team.",
       "event": "Gratis zolang het evenement voor jou aan staat. Daarna hou je het.",
       "eventEnded": "Het evenement is voorbij – dit item is nu niet gratis.",
       "other": "Momenteel niet verkrijgbaar."
     },
     "selected": {
       "owned": "Ontgrendeld – zet het op zodat anderen het in het spel zien.",
-      "worn": "Staat op je hoofd – iedereen met de Cubiq Client ziet het.",
+      "worn": "Staat op je hoofd – iedereen met de LightX Client ziet het.",
       "noPreview": "De 3D-preview is alleen in het spel beschikbaar."
     },
     "actions": {
@@ -4034,7 +4034,7 @@
       "title": "Metgezellen",
       "intro": "Vliegt om je hoofd. De preview toont metgezel en cape samen.",
       "wearing": "Metgezel: {name}",
-      "selectedWorn": "Vliegt mee – iedereen met de Cubiq Client ziet het.",
+      "selectedWorn": "Vliegt mee – iedereen met de LightX Client ziet het.",
       "toasts": {
         "on": "„{name}” vliegt mee",
         "off": "Metgezel afgezet"
@@ -4042,10 +4042,10 @@
     },
     "pet": {
       "title": "Metgezellen op de grond",
-      "intro": "Loopt naast je mee – iedereen met Cubiq Client ziet hem. De voorbeeldweergave toont hem naast je personage.",
+      "intro": "Loopt naast je mee – iedereen met LightX Client ziet hem. De voorbeeldweergave toont hem naast je personage.",
       "creatorHint": "Creator-huisdier: fans krijgen het met de codes van de creator, de creator zelf loopt met meer naargelang de fans (twee vanaf 10, drie vanaf 100, vier vanaf 1000).",
       "wearing": "Naast je: {name}",
-      "selectedWorn": "Loopt naast je mee – iedereen met Cubiq Client ziet hem.",
+      "selectedWorn": "Loopt naast je mee – iedereen met LightX Client ziet hem.",
       "toasts": {
         "on": "„{name}” loopt nu naast je",
         "off": "Metgezel op de grond weggestuurd"
@@ -4119,7 +4119,7 @@
       "share": "Delen",
       "sharing": "Delen…",
       "allHaveIt": "Al je vrienden hebben deze cape al of een aanbod ervoor.",
-      "noFriends": "Je hebt nog geen Cubiq-vrienden.",
+      "noFriends": "Je hebt nog geen LightX-vrienden.",
       "full": "Deze cape is al gedeeld met het maximum van {limit} spelers.",
       "holders": "Gedeeld met",
       "cascade": "Neem je een cape terug, dan verliest iedereen aan wie deze speler hem doorgaf hem ook."
@@ -4161,8 +4161,8 @@
   },
   "friends": {
     "list": {
-      "usesCubiq": "Gebruikt Cubiq",
-      "capeOf": "Cubiq-cape van {name}",
+      "usesCubiq": "Gebruikt LightX",
+      "capeOf": "LightX-cape van {name}",
       "moreActions": "Meer acties voor {name}",
       "block": "Blokkeren",
       "reportCape": "Cape melden"
@@ -4179,7 +4179,7 @@
       "withdraw": "Intrekken"
     },
     "blocked": {
-      "hint": "Geblokkeerde spelers kunnen je niet vinden, je geen verzoeken sturen en zien je Cubiq-badge en cape niet. Ze krijgen hier geen melding van.",
+      "hint": "Geblokkeerde spelers kunnen je niet vinden, je geen verzoeken sturen en zien je LightX-badge en cape niet. Ze krijgen hier geen melding van.",
       "since": "sinds {date}",
       "unblock": "Deblokkeren",
       "empty": "Niemand geblokkeerd"
@@ -4187,7 +4187,7 @@
     "addDialog": {
       "nameLabel": "Minecraft-naam",
       "placeholder": "bijv. PwiePixel",
-      "hint": "Je vriend moet de Cubiq Launcher minstens één keer met Cubiq-diensten hebben gebruikt.",
+      "hint": "Je vriend moet de LightX Launcher minstens één keer met LightX-diensten hebben gebruikt.",
       "sending": "Versturen …",
       "send": "Verzoek sturen"
     },
@@ -4197,7 +4197,7 @@
     },
     "report": {
       "title": "Cape melden",
-      "text": "De geüploade cape van {name} wordt gemeld bij het Cubiq-team.",
+      "text": "De geüploade cape van {name} wordt gemeld bij het LightX-team.",
       "reason": "Reden",
       "reasons": {
         "inappropriate": "Ongepast",
@@ -4568,7 +4568,7 @@
     "picker": {
       "title": "Presets",
       "manage": "Presets beheren",
-      "vanillaBoost": "Vanilla krijgt dit al via de Cubiq-optimalisatie",
+      "vanillaBoost": "Vanilla krijgt dit al via de LightX-optimalisatie",
       "needsLoader": "Mods hebben een modloader nodig – in een vanilla-instantie worden alleen resourcepacks en shaders geïnstalleerd.",
       "useFabric": "Fabric gebruiken",
       "nvidiumShaders": "Niet te combineren met shaders"
@@ -4609,7 +4609,7 @@
       "needsLoader": "{title} heeft een modloader nodig",
       "failed": "{title} kon niet worden gedownload",
       "swapped": "Vervangen door een versie die werkt met {other}",
-      "bundled": "Ingebouwd in de Cubiq Client – wordt niet apart geïnstalleerd"
+      "bundled": "Ingebouwd in de LightX Client – wordt niet apart geïnstalleerd"
     },
     "status": {
       "installed": "Geïnstalleerd",
@@ -4617,7 +4617,7 @@
       "duplicate": "Inbegrepen",
       "skipped": "Overgeslagen",
       "swapped": "Vervangen",
-      "bundled": "In Cubiq Client"
+      "bundled": "In LightX Client"
     },
     "task": {
       "title": "Presets voor {name}",
@@ -4653,7 +4653,7 @@
         "zoom": "{a} en {b} zoomen allebei met dezelfde toets.",
         "nvidium": "{a} en {b} werken niet samen – Nvidium kan niet met shaders.",
         "declared": "{a} werkt niet samen met {b} (volgens de mod zelf).",
-        "cubiqClient": "{a} werkt niet samen met de Cubiq Client."
+        "cubiqClient": "{a} werkt niet samen met de LightX Client."
       },
       "loadMore": "Meer laden",
       "saved": "‘{name}’ opgeslagen",
@@ -4667,7 +4667,7 @@
       "deleted": "‘{name}’ verwijderd",
       "imported": "‘{name}’ geïmporteerd",
       "emptyPreset": "Nog geen projecten",
-      "builtinHint": "De launcher houdt Cubiq-presets actueel. Je kunt ze altijd aan- of uitzetten voor nieuwe instanties.",
+      "builtinHint": "De launcher houdt LightX-presets actueel. Je kunt ze altijd aan- of uitzetten voor nieuwe instanties.",
       "confirmDelete": "Echt verwijderen?",
       "moveUp": "Omhoog",
       "moveDown": "Omlaag",
@@ -4769,12 +4769,12 @@
       "source": {
         "instance": "Mijn instantie",
         "modpack": "Modpack",
-        "code": "Cubiq-code"
+        "code": "LightX-code"
       },
       "instanceHint": "Kies een instantie – de mods, resourcepacks en shaders worden opgesomd.",
       "searchPack": "Modpacks zoeken",
       "packHint": "Alleen de modlijst van de nieuwste versie wordt gelezen – er wordt niets geïnstalleerd.",
-      "codeHint": "Voer de code in van een pack dat met de Cubiq Launcher is gedeeld.",
+      "codeHint": "Voer de code in van een pack dat met de LightX Launcher is gedeeld.",
       "codeLabel": "Packcode",
       "read": "Lezen",
       "reading": "Inhoud wordt gelezen …",
@@ -5000,7 +5000,7 @@
       "warn": "Waarschuwingen",
       "info": "Info",
       "debug": "Debug",
-      "cubiq": "Cubiq",
+      "cubiq": "LightX",
       "chat": "Chat"
     },
     "expandAll": "Alle stacktraces uitklappen",
@@ -5024,21 +5024,21 @@
     "loading": "Laden …",
     "shortcut": "Ctrl+F om te zoeken",
     "sourceFilter": "Alleen regels van",
-    "cubiqHint": "Alleen regels van de Cubiq Client",
+    "cubiqHint": "Alleen regels van de LightX Client",
     "chatHint": "Alleen chatberichten",
     "allHint": "Weer alles tonen",
     "nothingSelected": "Geen niveau gekozen – klik hierboven op een van de knoppen."
   },
   "perfLive": {
     "title": "Live prestaties",
-    "client": "Cubiq Client",
+    "client": "LightX Client",
     "expand": "Grafieken tonen",
     "collapse": "Grafieken verbergen",
     "fps": "FPS",
     "ram": "RAM",
     "cpu": "CPU",
     "fpsValue": "{fps} FPS",
-    "fpsNoClient": "FPS alleen met de Cubiq Client",
+    "fpsNoClient": "FPS alleen met de LightX Client",
     "fpsLimited": "Beperkt op de achtergrond",
     "fpsWaiting": "Wachten op de eerste beelden …",
     "fpsStats": "Gem. {avg} · min. {min}",
@@ -5063,12 +5063,12 @@
       },
       "stutter": {
         "title": "Korte haperingen",
-        "text": "De framerate zakt steeds even in. Verlaag de kijkafstand of gebruik de Cubiq-optimalisatie – en is het Java-geheugen bijna vol, geef de instantie dan meer."
+        "text": "De framerate zakt steeds even in. Verlaag de kijkafstand of gebruik de LightX-optimalisatie – en is het Java-geheugen bijna vol, geef de instantie dan meer."
       },
       "lowFps": {
         "title": "Lage framerate",
-        "text": "Verlaag de kijkafstand in de video-instellingen, of gebruik de FPS-boost in het spel: Cubiq-menu (Rechter Shift) → Prestaties.",
-        "boostOff": "De Cubiq-optimalisatie staat uit voor deze instantie. Zet haar aan – Sodium en andere prestatiemods geven meestal veel meer FPS."
+        "text": "Verlaag de kijkafstand in de video-instellingen, of gebruik de FPS-boost in het spel: LightX-menu (Rechter Shift) → Prestaties.",
+        "boostOff": "De LightX-optimalisatie staat uit voor deze instantie. Zet haar aan – Sodium en andere prestatiemods geven meestal veel meer FPS."
       },
       "cpu": {
         "title": "Processor aan zijn limiet",
@@ -5534,7 +5534,7 @@
       "address": "Serveradres",
       "name": "Label (optioneel)",
       "namePlaceholder": "bijv. Survival",
-      "hint": "De Cubiq-server controleert zelf het icoon en het aantal spelers van de server – de IP-adressen van je vrienden blijven ervoor verborgen.",
+      "hint": "De LightX-server controleert zelf het icoon en het aantal spelers van de server – de IP-adressen van je vrienden blijven ervoor verborgen.",
       "invalidAddress": "Voer een geldig serveradres in (hostnaam of IPv4, eventueel met :poort).",
       "failed": "De uitnodiging kon niet worden verstuurd.",
       "send": "Uitnodiging versturen",
@@ -5576,7 +5576,7 @@
       "alreadyStarting": "{instance} start al.",
       "starting": "{instance} start en neemt deel aan “{world}” …",
       "handedOver": "Het spel neemt deel aan “{world}”.",
-      "clientTooOld": "De Cubiq Client van deze instantie is te oud voor gedeelde werelden. Start hem één keer normaal zodat hij bijwerkt en neem dan opnieuw deel.",
+      "clientTooOld": "De LightX Client van deze instantie is te oud voor gedeelde werelden. Start hem één keer normaal zodat hij bijwerkt en neem dan opnieuw deel.",
       "notPickedUp": "Het spel heeft de wereld niet op tijd overgenomen. Neem opnieuw deel.",
       "inviteTitle": "{name} nodigt je uit in zijn wereld",
       "accepted": "{host} heeft je binnengelaten – het spel start …",
@@ -5586,9 +5586,9 @@
       "banned": "Je bent uit {world} verbannen.",
       "chooseTitle": "Met welke instantie deelnemen?",
       "chooseText": "“{world}” draait op Minecraft {version}. De instantie start en neemt meteen deel aan de wereld.",
-      "noMatch": "Geen van je instanties draait {version} met de Cubiq Client. Maak er een – dat gaat snel.",
+      "noMatch": "Geen van je instanties draait {version} met de LightX Client. Maak er een – dat gaat snel.",
       "createInstance": "Nieuwe instantie",
-      "withClient": "met Cubiq Client",
+      "withClient": "met LightX Client",
       "createAndJoin": "Aanmaken en deelnemen",
       "friendsWorlds": "Werelden van vrienden",
       "refresh": "Vernieuwen",
@@ -5606,7 +5606,7 @@
         "spectator": "Toeschouwer"
       },
       "emptyTitle": "Geen open werelden",
-      "emptyText": "Als een vriend zijn singleplayerwereld opent in de Cubiq Client, verschijnt die hier – live.",
+      "emptyText": "Als een vriend zijn singleplayerwereld opent in de LightX Client, verschijnt die hier – live.",
       "joinWithCode": "Deelnemen met code",
       "codeHint": "Heb je een code zoals K7Q-M2X? De host beslist of je binnenkomt.",
       "players": "Spelers",
@@ -5617,14 +5617,14 @@
       },
       "manageInGame": "Spelers uitnodigen, binnenlaten en verwijderen doe je in het spel: pauzemenu → Wereld hosten.",
       "howTitle": "Samen spelen",
-      "howHost": "Om te hosten open je je wereld in de Cubiq Client: pauzemenu → Wereld hosten. Uitgenodigde vrienden komen meteen binnen, anderen vragen aan met je code.",
-      "privacyNote": "Bij een directe verbinding zien jij en de andere spelers elkaars IP-adres. Werkt dat niet, dan gaan de spelgegevens via de Cubiq-relay.",
+      "howHost": "Om te hosten open je je wereld in de LightX Client: pauzemenu → Wereld hosten. Uitgenodigde vrienden komen meteen binnen, anderen vragen aan met je code.",
+      "privacyNote": "Bij een directe verbinding zien jij en de andere spelers elkaars IP-adres. Werkt dat niet, dan gaan de spelgegevens via de LightX-relay.",
       "mods": {
         "title": "Meedoen met \"{world}\"",
         "intro": "{host} deelt {count} mods ({required} verplicht) voor {version}. Kies hoe je wilt meedoen.",
         "loading": "Modlijst laden…",
         "modeNew": "Nieuwe instantie maken",
-        "modeNewHint": "{version} met Cubiq Client en de mods van deze wereld.",
+        "modeNewHint": "{version} met LightX Client en de mods van deze wereld.",
         "modeCopy": "Bestaande instantie aanvullen (als kopie, het origineel blijft)",
         "modeCopyHint": "Kopieert de instantie en voegt alleen de ontbrekende mods toe.",
         "modeNone": "Meedoen zonder mods",
@@ -5712,7 +5712,7 @@
         "share": "Gedeelde afbeelding melden",
         "pack": "Modpack melden"
       },
-      "intro": "Je meldt {name}. Het Cubiq-team bekijkt elke melding.",
+      "intro": "Je meldt {name}. Het LightX-team bekijkt elke melding.",
       "reason": "Reden",
       "reasons": {
         "insult_hate": "Belediging / haat",
@@ -5800,7 +5800,7 @@
       "social_ban": "Geen vriendschapsverzoeken, nieuwe groepen, uitnodigingen, wereldkaarten of cape-aanbiedingen. Bestaande vrienden en chats blijven.",
       "upload_ban": "Je kunt geen capes of cosmetica uploaden. Bestaande uploads blijven.",
       "hosting_ban": "Je kunt geen werelden met vrienden openen of betreden.",
-      "account_ban": "Alle onlinefuncties van Cubiq zijn geblokkeerd: chat, vrienden, capes, badge en werelden."
+      "account_ban": "Alle onlinefuncties van LightX zijn geblokkeerd: chat, vrienden, capes, badge en werelden."
     },
     "reasons": {
       "spam": "Spam",
@@ -5832,7 +5832,7 @@
       "social_ban": "Sociale functies zijn voor jou geblokkeerd",
       "upload_ban": "Uploads zijn voor jou geblokkeerd",
       "hosting_ban": "Werelden hosten is voor jou geblokkeerd",
-      "account_ban": "Je account is verbannen van de Cubiq-diensten",
+      "account_ban": "Je account is verbannen van de LightX-diensten",
       "reason": "Reden: {reason}"
     },
     "banner": {
@@ -5843,12 +5843,12 @@
     },
     "dialog": {
       "title": "Mijn straffen",
-      "subtitle": "Cubiq-account {name}",
+      "subtitle": "LightX-account {name}",
       "active": "Actief",
       "past": "Verlopen",
       "noneActive": "Je hebt geen actieve straffen.",
       "nonePast": "Geen eerdere straffen.",
-      "noneHint": "Alles in orde – bedankt dat je de Cubiq-community vriendelijk houdt.",
+      "noneHint": "Alles in orde – bedankt dat je de LightX-community vriendelijk houdt.",
       "reason": "Reden",
       "since": "Sinds",
       "footer": "Afgelopen straffen worden twee jaar na hun einde verwijderd. Tegen elke actieve straf kun je één keer bezwaar maken – het team antwoordt hier."
@@ -5888,8 +5888,8 @@
   },
   "team": {
     "title": "Moderatie",
-    "subtitle": "Teamgedeelte van de Cubiq-diensten",
-    "notStaff": "Dit gedeelte is alleen voor het Cubiq-team.",
+    "subtitle": "Teamgedeelte van de LightX-diensten",
+    "notStaff": "Dit gedeelte is alleen voor het LightX-team.",
     "roles": {
       "admin": "Admin",
       "moderator": "Moderator",
@@ -6019,7 +6019,7 @@
       "until": "tot {date}",
       "confirmLead": "Controleer alles voordat {name} wordt gestraft:",
       "playerSees": "De speler krijgt een melding “{kind}” met het einde en de openbare reden – nooit de interne notitie of je naam – en kan één keer bezwaar maken.",
-      "banWarning": "Een accountverbanning beëindigt meteen alle sessies en blokkeert alle onlinefuncties van Cubiq.",
+      "banWarning": "Een accountverbanning beëindigt meteen alle sessies en blokkeert alle onlinefuncties van LightX.",
       "review": "Controleren",
       "submit": "Straf geven",
       "created": "Straf gegeven.",
@@ -6173,7 +6173,7 @@
       "title": "Spelersdossier",
       "back": "Alle spelers",
       "unknown": "Onbekende speler",
-      "unknownHint": "Deze speler heeft de Cubiq-diensten nooit gebruikt. Je kunt toch alvast een straf geven.",
+      "unknownHint": "Deze speler heeft de LightX-diensten nooit gebruikt. Je kunt toch alvast een straf geven.",
       "newSanction": "Nieuwe straf",
       "banned": "Verbannen",
       "firstLogin": "Eerste aanmelding",
@@ -6326,8 +6326,8 @@
       "blog_publish": "Blogberichten publiceren, inplannen en terugtrekken",
       "events_manage": "Evenementen beheren",
       "featured_manage": "Uitgelichte modpacks beheren",
-      "serverrules_bypass": "Door de server geblokkeerde Cubiq Client-functies toch gebruiken (na bevestiging in het spel)",
-      "previews_access": "Testversies: Testversies van launcher en Cubiq Client downloaden, net als Partner-creators"
+      "serverrules_bypass": "Door de server geblokkeerde LightX Client-functies toch gebruiken (na bevestiging in het spel)",
+      "previews_access": "Testversies: Testversies van launcher en LightX Client downloaden, net als Partner-creators"
     },
     "creators": {
       "pets": {
@@ -6379,8 +6379,8 @@
       "generated": "Stand: {time}",
       "definitions": "Zo tellen we",
       "defFans": "Nieuwe fans: steun die op die dag (UTC) begon. Fans in totaal: huidige supporters.",
-      "defNewPlayers": "Nieuwe spelers: fans van wie het Cubiq-account hoogstens {hours} uur vóór hun eerste ingewisselde code van deze creator is aangemaakt.",
-      "defActivity": "Online: Cubiq Launcher open of spel actief; Gespeeld: in het spel. Geteld worden huidige fans met activiteit in de laatste 7 of 30 dagen.",
+      "defNewPlayers": "Nieuwe spelers: fans van wie het LightX-account hoogstens {hours} uur vóór hun eerste ingewisselde code van deze creator is aangemaakt.",
+      "defActivity": "Online: LightX Launcher open of spel actief; Gespeeld: in het spel. Geteld worden huidige fans met activiteit in de laatste 7 of 30 dagen.",
       "activitySince": "Activiteit per dag wordt sinds {date} vastgelegd – eerdere dagen blijven leeg.",
       "activityNever": "Activiteit per dag wordt nog niet vastgelegd.",
       "noPet": "Nog geen eigen huisdier.",
@@ -6426,37 +6426,37 @@
     }
   },
   "cubiqChoice": {
-    "title": "Cubiq Client",
-    "with": "Met Cubiq Client",
+    "title": "LightX Client",
+    "with": "Met LightX Client",
     "withHint": "HUD, zoom, minimap, capes en vrienden in het spel.",
-    "without": "Zonder Cubiq Client",
+    "without": "Zonder LightX Client",
     "withoutHint": "Het pack blijft precies zoals de maker het heeft gebouwd.",
     "recommended": "Aanbevolen",
     "later": "Je kunt dit altijd wijzigen in de instantie-instellingen.",
     "checking": "Pack wordt gecontroleerd …",
     "previewFailed": "Het pack kon niet vooraf worden gecontroleerd – je kunt toch kiezen.",
-    "unsupported": "Er is geen Cubiq Client voor {loader} {version} – de instantie start zonder.",
-    "conflicts": "Bevat {list} – overlapt met de Cubiq Client (andere client, eigen minimap of HUD). Daarom is „Zonder” voorgeselecteerd.",
-    "zoom": "{list} heeft een eigen zoom – de Cubiq-zoom kun je in het spel uitschakelen.",
+    "unsupported": "Er is geen LightX Client voor {loader} {version} – de instantie start zonder.",
+    "conflicts": "Bevat {list} – overlapt met de LightX Client (andere client, eigen minimap of HUD). Daarom is „Zonder” voorgeselecteerd.",
+    "zoom": "{list} heeft een eigen zoom – de LightX-zoom kun je in het spel uitschakelen.",
     "install": {
       "title": "Modpack installeren",
       "details": "Minecraft {version} · {loader}"
     },
     "import": {
-      "title": "Cubiq Client bij instanties met mods",
+      "title": "LightX Client bij instanties met mods",
       "intro": "Geldt voor elke import hieronder – uitzonderingen per instantie mogelijk.",
-      "exceptWithout": "Deze zonder Cubiq Client importeren",
-      "exceptWith": "Deze met Cubiq Client importeren",
+      "exceptWithout": "Deze zonder LightX Client importeren",
+      "exceptWith": "Deze met LightX Client importeren",
       "found": "{list} gevonden",
-      "unsupported": "Geen Cubiq Client voor {loader} {version}",
+      "unsupported": "Geen LightX Client voor {loader} {version}",
       "pack": "„{name}” importeren"
     },
     "settings": {
-      "label": "Cubiq Client bij modpacks",
+      "label": "LightX Client bij modpacks",
       "hint": "Bij het installeren of importeren van een modpack of een instantie met mods. Nieuwe instanties zonder pack worden niet beïnvloed.",
       "ask": "Altijd vragen",
-      "always": "Altijd met Cubiq Client",
-      "never": "Altijd zonder Cubiq Client"
+      "always": "Altijd met LightX Client",
+      "never": "Altijd zonder LightX Client"
     }
   },
   "shareLink": {
@@ -6464,7 +6464,7 @@
     "shareTitle": "Uploadt deze screenshot en kopieert een openbare link (30 dagen geldig)",
     "sharing": "Bezig met delen …",
     "myShares": "Mijn gedeelde afbeeldingen",
-    "needConsent": "Links delen heeft de Cubiq-diensten nodig – die staan uit.",
+    "needConsent": "Links delen heeft de LightX-diensten nodig – die staan uit.",
     "turnOn": "Inschakelen",
     "needAccount": "Meld je eerst aan met je Minecraft-account om links te delen.",
     "open": "Openen",
@@ -6487,14 +6487,14 @@
     },
     "deleteDialog": {
       "title": "Link verwijderen?",
-      "text": "De afbeelding wordt van de Cubiq-server verwijderd en de link werkt niet meer. Je screenshot op deze pc blijft."
+      "text": "De afbeelding wordt van de LightX-server verwijderd en de link werkt niet meer. Je screenshot op deze pc blijft."
     }
   },
   "websiteLogin": {
     "title": "Website",
-    "description": "Op {host} log je in met je Cubiq Launcher (bevestig hier een code) of met Microsoft – voor sollicitaties en, als teamlid, het volledige teamgedeelte.",
+    "description": "Op {host} log je in met je LightX Launcher (bevestig hier een code) of met Microsoft – voor sollicitaties en, als teamlid, het volledige teamgedeelte.",
     "button": "Inloggen op de website",
-    "hint": "Kies op de website „Cubiq Launcher” en bevestig de code hier.",
+    "hint": "Kies op de website „LightX Launcher” en bevestig de code hier.",
     "open": "Website openen"
   },
   "applications": {
@@ -6529,7 +6529,7 @@
     },
     "dialog": {
       "title": "Mijn sollicitaties",
-      "subtitle": "Sollicitaties voor het Cubiq-team met status en antwoord",
+      "subtitle": "Sollicitaties voor het LightX-team met status en antwoord",
       "none": "Je hebt nog niet gesolliciteerd.",
       "noneHint": "Openstaande functies en het formulier staan op de website.",
       "sent": "verzonden {date}",
@@ -6548,7 +6548,7 @@
     }
   },
   "packs": {
-    "needsCubiq": "Voor het delen van modpacks heb je de Cubiq-diensten nodig – zet ze aan bij Instellingen → Privacy.",
+    "needsCubiq": "Voor het delen van modpacks heb je de LightX-diensten nodig – zet ze aan bij Instellingen → Privacy.",
     "expiry": {
       "never": "Verloopt niet",
       "until": "Geldig tot {date}"
@@ -6578,7 +6578,7 @@
     },
     "send": {
       "title": "Naar vrienden sturen",
-      "noFriends": "Je hebt nog geen Cubiq-vrienden.",
+      "noFriends": "Je hebt nog geen LightX-vrienden.",
       "search": "Vrienden zoeken",
       "sent": "Verstuurd",
       "sending": "Versturen …",
@@ -6617,7 +6617,7 @@
       "modeUpdateHint": "De code blijft hetzelfde – iedereen die het heeft geïnstalleerd, krijgt een update.",
       "modeNew": "Als nieuw pack delen (nieuwe code)",
       "included": "Gaat mee (modlijst en instellingen)",
-      "hint": "Mods die op Modrinth staan, gaan alleen als lijst mee; de rest wordt gekopieerd ({size}). Werelden, logs en je Cubiq Client-bestanden gaan nooit mee. Maximaal 1 GB.",
+      "hint": "Mods die op Modrinth staan, gaan alleen als lijst mee; de rest wordt gekopieerd ({size}). Werelden, logs en je LightX Client-bestanden gaan nooit mee. Maximaal 1 GB.",
       "ownJarsIntro": "Dit bestand staat niet op Modrinth en zou in het pack worden gekopieerd: | Deze bestanden staan niet op Modrinth en zouden in het pack worden gekopieerd:",
       "ownJarsHint": "Deel alleen mods die je mag doorgeven. Wie het pack installeert, ziet een waarschuwing.",
       "ownJarsConfirm": "Met deze bestanden delen",
@@ -6669,20 +6669,20 @@
       "fixed": "Opgelost in versie {version}",
       "teamComment": "{name} van het team heeft gereageerd",
       "teamCommentText": "{name} (team): {text}",
-      "team": "Cubiq-team",
+      "team": "LightX-team",
       "merged": "Samengevoegd met #{number} {title}",
       "view": "Bekijken"
     }
   },
   "webLogin": {
     "title": "Inloggen op de website",
-    "needsServices": "Inloggen op de website gebruikt de Cubiq-diensten. Zet ze eerst aan – zonder jouw toestemming stuurt de launcher niets naar de Cubiq-server.",
-    "enableServices": "Cubiq-diensten aanzetten",
-    "codeIntro": "Kies op {host} „Cubiq Launcher” – de website toont een code. Typ die hier in:",
+    "needsServices": "Inloggen op de website gebruikt de LightX-diensten. Zet ze eerst aan – zonder jouw toestemming stuurt de launcher niets naar de LightX-server.",
+    "enableServices": "LightX-diensten aanzetten",
+    "codeIntro": "Kies op {host} „LightX Launcher” – de website toont een code. Typ die hier in:",
     "codeLabel": "Code van de website",
     "invalidCode": "Voer de code van 6 tekens van de website in (bijv. K7Q-2MX).",
     "openWebsite": "{host} openen in de browser",
-    "question": "Iemand wil op {site} inloggen met jouw Cubiq-account.",
+    "question": "Iemand wil op {site} inloggen met jouw LightX-account.",
     "codeHeading": "Code",
     "compare": "Toont je browser precies deze code?",
     "site": "Website",
@@ -6692,8 +6692,8 @@
     "expires": "verloopt over {time}",
     "account": "Inloggen als",
     "activeAccount": "actief",
-    "otherAccounts": "Alleen accounts die bij de Cubiq-diensten zijn ingelogd staan in de lijst.",
-    "warning": "Bevestig alleen als je zelf net op {site} „Inloggen met Cubiq Launcher” hebt gekozen en daar dezelfde code staat. Bevestig nooit een code die iemand je heeft gestuurd.",
+    "otherAccounts": "Alleen accounts die bij de LightX-diensten zijn ingelogd staan in de lijst.",
+    "warning": "Bevestig alleen als je zelf net op {site} „Inloggen met LightX Launcher” hebt gekozen en daar dezelfde code staat. Bevestig nooit een code die iemand je heeft gestuurd.",
     "done": "Bevestigd – {name} is nu ingelogd op de website.",
     "doneToast": "Ingelogd op {site}",
     "doneHint": "Je kunt terug naar je browser.",
@@ -6755,7 +6755,7 @@
       "emote": "Beloning: emote ‘{name}’",
       "wearNow": "Nu dragen",
       "whereEmote": "Waar vind ik het?",
-      "emoteHint": "‘{name}’ staat in je emote-wiel in de Cubiq Client (standaardtoets G)."
+      "emoteHint": "‘{name}’ staat in je emote-wiel in de LightX Client (standaardtoets G)."
     },
     "toast": {
       "title": "Prestatie ontgrendeld!",
@@ -6767,7 +6767,7 @@
       "title": "Prestaties van {name}",
       "subtitle": "Wat je vriend heeft ontgrendeld – geheime prestaties blijven verborgen tot jij ze ook hebt.",
       "back": "Terug naar vrienden",
-      "unavailable": "Alleen vrienden kunnen prestaties zien – of de Cubiq-server is nu niet bereikbaar.",
+      "unavailable": "Alleen vrienden kunnen prestaties zien – of de LightX-server is nu niet bereikbaar.",
       "unlockedCount": "{n} prestatie | {n} prestaties",
       "none": "{name} heeft nog geen prestaties ontgrendeld.",
       "viewAll": "Alle prestaties bekijken",
@@ -6784,7 +6784,7 @@
   },
   "docs": {
     "open": "Hulp & docs",
-    "paletteSubtitle": "Handleidingen voor de launcher en de Cubiq Client in de wiki",
+    "paletteSubtitle": "Handleidingen voor de launcher en de LightX Client in de wiki",
     "moreHelp": "Meer hulp",
     "logs": "Hulp bij logs",
     "java": "Java-handleiding",
@@ -6895,7 +6895,7 @@
     "start": {
       "title": "Schuldige mod vinden",
       "intro": "De launcher zoekt in {name} naar de mod achter je probleem:",
-      "stepHalf": "Elke ronde gaat ongeveer de helft van de verdachte mods uit. Mods en de bibliotheken die ze nodig hebben blijven samen; de Cubiq Client en loader-bibliotheken worden nooit aangeraakt.",
+      "stepHalf": "Elke ronde gaat ongeveer de helft van de verdachte mods uit. Mods en de bibliotheken die ze nodig hebben blijven samen; de LightX Client en loader-bibliotheken worden nooit aangeraakt.",
       "stepAsk": "Jij start het spel en zegt of het probleem er nog is. Een crash wordt automatisch herkend.",
       "stepKeep": "Na een paar rondes blijft er één mod over – je kunt hem uitschakelen of verder zoeken.",
       "stepRestore": "Aan het eind of bij annuleren worden alle mods precies zoals eerst hersteld – ook als de launcher tussendoor sluit.",
@@ -6953,8 +6953,8 @@
     "friends": {
       "title": "Vrienden online",
       "offline": "{count} vriend offline | {count} vrienden offline",
-      "offTitle": "Cubiq-diensten staan uit",
-      "offText": "Zet de Cubiq-diensten aan in de normale weergave om je vrienden hier te zien.",
+      "offTitle": "LightX-diensten staan uit",
+      "offText": "Zet de LightX-diensten aan in de normale weergave om je vrienden hier te zien.",
       "noneOnline": "Er zijn nu geen vrienden van je online.",
       "joinNamed": "{name} joinen op {server}"
     },
@@ -6996,7 +6996,7 @@
     "pickFirst": "Kies eerst een map.",
     "currentFolder": "Huidige map",
     "newFolder": "Nieuwe map",
-    "newFolderPlaceholder": "bijv. D:\\Games\\Cubiq-Launcher",
+    "newFolderPlaceholder": "bijv. D:\\Games\\LightX-Launcher",
     "browse": "Bladeren…",
     "emptyHint": "Kies een lege of nieuwe map. Staan er al bestanden in, dan wordt er een submap in aangemaakt.",
     "size": "Grootte",
@@ -7054,7 +7054,7 @@
     "analyzing": "Controleren welke mods op een server horen …",
     "unsupported": "Er is geen officiële server voor Minecraft {version}.",
     "offline": "Modrinth en CurseForge waren niet bereikbaar – de mods zijn alleen ingedeeld op basis van hun bestanden. Controleer de lijst voor het exporteren.",
-    "defaultMotd": "{name} – een Cubiq Launcher-server",
+    "defaultMotd": "{name} – een LightX Launcher-server",
     "mods": {
       "title": "Mods",
       "summary": "{on} op de server · {off} weggelaten",
@@ -7064,7 +7064,7 @@
       "server": "Op de server ({count})",
       "leftOut": "Weggelaten ({count})",
       "empty": "Geen",
-      "cubiqLocked": "De Cubiq Client werkt alleen in het spel en komt nooit op een server.",
+      "cubiqLocked": "De LightX Client werkt alleen in het spel en komt nooit op een server.",
       "unknownHint": "{count} mods zeggen niet waar ze draaien (gemarkeerd met \"?\"). Ze gaan voor de zekerheid mee – haal ze weg als de server niet start."
     },
     "side": {
@@ -7121,15 +7121,15 @@
     "localCreated": "Server \"{name}\" is aangemaakt.",
     "openConsole": "Console openen",
     "serverRules": {
-      "label": "Cubiq Server Rules (Cubiq Client-modules op de server vergrendelen)",
-      "info": "Zet de serverplugin van Cubiq op de server. Daarmee bepaal je welke Cubiq Client-functies (bijv. minimap, zoom, fullbright) spelers op je server mogen gebruiken – voor iedereen of per wereld. De config wordt bij de eerste start aangemaakt in config/cubiq-server-rules.yml.",
+      "label": "LightX Server Rules (LightX Client-modules op de server vergrendelen)",
+      "info": "Zet de serverplugin van LightX op de server. Daarmee bepaal je welke LightX Client-functies (bijv. minimap, zoom, fullbright) spelers op je server mogen gebruiken – voor iedereen of per wereld. De config wordt bij de eerste start aangemaakt in config/cubiq-server-rules.yml.",
       "link": "Meer informatie",
       "version": "Versie {version}",
-      "teamNote": "Openlijk gedocumenteerd: leden van het Cubiq-team kunnen een vergrendeling in hun eigen client na een bevestiging opheffen.",
+      "teamNote": "Openlijk gedocumenteerd: leden van het LightX-team kunnen een vergrendeling in hun eigen client na een bevestiging opheffen.",
       "unavailable": {
         "vanilla": "Alleen beschikbaar voor servers met Fabric, Quilt, Forge of NeoForge – een vanilla-server laadt geen mods.",
-        "version": "Cubiq Server Rules is (nog) niet beschikbaar voor Minecraft {version} met {loader}.",
-        "offline": "De download van Cubiq Server Rules was niet bereikbaar – open het venster later opnieuw."
+        "version": "LightX Server Rules is (nog) niet beschikbaar voor Minecraft {version} met {loader}.",
+        "offline": "De download van LightX Server Rules was niet bereikbaar – open het venster later opnieuw."
       },
       "fabricApiIncluded": "Heeft Fabric API op de server nodig – is geselecteerd.",
       "fabricApiMissing": "Heeft Fabric API op de server nodig – deze instantie heeft het niet. Zet Fabric API na het exporteren in de mods-map van de server.",
@@ -7188,11 +7188,11 @@
         "unreachable": "Van buitenaf niet bereikbaar – ontbreekt port forwarding?",
         "failed": "Kon niet worden getest"
       },
-      "portHint": "Het openbare adres werkt alleen met port forwarding: stuur poort {port} (TCP) in je router door naar deze pc. Zonder port forwarding: Cubiq Relay of e4mc.",
-      "relayTitle": "Via Cubiq Relay (zonder port forwarding)",
-      "relayText": "Alleen Cubiq-vrienden die je uitnodigt kunnen meedoen. Hun Cubiq Launcher start de juiste versie met de Cubiq Client en verbindt via de Cubiq Relay. Eén server tegelijk.",
+      "portHint": "Het openbare adres werkt alleen met port forwarding: stuur poort {port} (TCP) in je router door naar deze pc. Zonder port forwarding: LightX Relay of e4mc.",
+      "relayTitle": "Via LightX Relay (zonder port forwarding)",
+      "relayText": "Alleen LightX-vrienden die je uitnodigt kunnen meedoen. Hun LightX Launcher start de juiste versie met de LightX Client en verbindt via de LightX Relay. Eén server tegelijk.",
       "e4mcTitle": "Openbare link (e4mc)",
-      "e4mcText": "Een adres zoals naam.e4mc.link waarmee iedereen kan meedoen – ook zonder Cubiq. Loopt via de externe dienst e4mc.",
+      "e4mcText": "Een adres zoals naam.e4mc.link waarmee iedereen kan meedoen – ook zonder LightX. Loopt via de externe dienst e4mc.",
       "e4mcActive": "Iedereen met de link kan meedoen.",
       "state": {
         "connecting": "Verbinden …",
@@ -7207,9 +7207,9 @@
       "error": {
         "room_closed": "De relay-ruimte is gesloten.",
         "replaced": "Een ander apparaat of spel host nu met je account.",
-        "hosting_unavailable": "De Cubiq Relay is nu niet beschikbaar.",
-        "relay_unreachable": "De Cubiq Relay is niet bereikbaar.",
-        "relay_timeout": "De Cubiq Relay antwoordt niet.",
+        "hosting_unavailable": "De LightX Relay is nu niet beschikbaar.",
+        "relay_unreachable": "De LightX Relay is niet bereikbaar.",
+        "relay_timeout": "De LightX Relay antwoordt niet.",
         "broker": "e4mc is nu niet bereikbaar.",
         "unreachable": "De e4mc-server is niet bereikbaar.",
         "timeout": "Time-out.",
@@ -7222,13 +7222,13 @@
       "title": "Vrienden uitnodigen voor „{name}”",
       "how": "Hoe?",
       "method": {
-        "relay": "Via Cubiq Relay (aanbevolen)",
+        "relay": "Via LightX Relay (aanbevolen)",
         "e4mc": "e4mc-link {address}",
         "public": "Openbaar adres {address}"
       },
       "relayHint": "Je vrienden krijgen een uitnodiging met „Meedoen”: hun launcher start de juiste versie (of maakt die aan) en verbindt via de relay – zonder port forwarding. De relay wordt daarvoor aangezet.",
       "cardHint": "Je vrienden krijgen een serverkaart met dit adres in de chat.",
-      "noFriends": "Je hebt nog geen Cubiq-vrienden.",
+      "noFriends": "Je hebt nog geen LightX-vrienden.",
       "search": "Vrienden zoeken",
       "sent": "Uitgenodigd",
       "sending": "Uitnodigen …",
@@ -7264,7 +7264,7 @@
       "redstone": "Redstone",
       "pvpHint": "Grote aanval- en gebruikknoppen, sprinten vastzetten, tikken om te slaan.",
       "buildHint": "Tikken plaatst, vasthouden breekt, omhoog/omlaag vliegen, blok kiezen.",
-      "redstoneHint": "Sluipend plaatsen, F3-sneltoetsen en de Cubiq-signaallaag (F6/F8)."
+      "redstoneHint": "Sluipend plaatsen, F3-sneltoetsen en de LightX-signaallaag (F6/F8)."
     },
     "keys": {
       "space": "Spatie",
@@ -7292,7 +7292,7 @@
     "special": {
       "keyboard": "Toetsenbord",
       "menu": "Pauzemenu",
-      "cubiqMenu": "Cubiq-menu",
+      "cubiqMenu": "LightX-menu",
       "emoteWheel": "Emote-wiel",
       "chat": "Chat",
       "hotbarSwipe": "Hotbar (tikken/vegen)",
@@ -7313,7 +7313,7 @@
     },
     "page": {
       "title": "Touchbediening",
-      "subtitle": "Knopindelingen voor de mobiele Cubiq-app – hier of in het spel bewerken",
+      "subtitle": "Knopindelingen voor de mobiele LightX-app – hier of in het spel bewerken",
       "importCode": "Code plakken",
       "importFile": "Bestand importeren",
       "edit": "Bewerken",
@@ -7393,8 +7393,8 @@
   "remote": {
     "settings": {
       "title": "Afstandsbediening vanaf je telefoon",
-      "intro": "Start games op deze pc, zie wat er draait en installeer modpacks met een code – vanuit de Cubiq Launcher op je telefoon. Beide apparaten moeten hetzelfde Cubiq-account gebruiken. Er gebeurt niets zolang je het hier niet aanzet.",
-      "needsCubiq": "De afstandsbediening gebruikt de Cubiq-diensten. Zet die eerst aan.",
+      "intro": "Start games op deze pc, zie wat er draait en installeer modpacks met een code – vanuit de LightX Launcher op je telefoon. Beide apparaten moeten hetzelfde LightX-account gebruiken. Er gebeurt niets zolang je het hier niet aanzet.",
+      "needsCubiq": "De afstandsbediening gebruikt de LightX-diensten. Zet die eerst aan.",
       "enabled": "Afstandsbediening toestaan",
       "enabledHint": "Standaard uit. Zolang ze aanstaat, meldt deze pc zijn instanties en lopende taken aan je gekoppelde telefoons.",
       "allowLaunch": "Games starten en stoppen",
@@ -7402,7 +7402,7 @@
       "allowInstall": "Modpacks met een code installeren",
       "allowInstallHint": "Je telefoon mag een gedeeld modpack (CBQ-XXXX-XXXX) installeren. Packs met eigen modbestanden moet je hier toch bevestigen.",
       "pairTitle": "Telefoon koppelen",
-      "pairSteps": "Open op je telefoon de Cubiq Launcher → „PC” en scan deze QR-code, of typ de code in.",
+      "pairSteps": "Open op je telefoon de LightX Launcher → „PC” en scan deze QR-code, of typ de code in.",
       "expiresIn": "Nog {time} geldig",
       "expired": "De code is verlopen.",
       "newCode": "Nieuwe code",
@@ -7419,7 +7419,7 @@
     },
     "pc": {
       "title": "PC",
-      "subtitle": "Bedien de Cubiq Launcher op je pc",
+      "subtitle": "Bedien de LightX Launcher op je pc",
       "pairAnother": "Nog een pc koppelen",
       "pairTitle": "PC koppelen",
       "pairIntro": "Open op je pc Instellingen → Afstandsbediening en kies „Telefoon koppelen”. Scan dan de QR-code of typ de code in.",
@@ -7428,11 +7428,11 @@
       "codeLabel": "Code van de pc",
       "pairing": "Bezig met koppelen…",
       "pair": "Koppelen",
-      "sameAccount": "Telefoon en pc moeten met hetzelfde Cubiq-account aangemeld zijn.",
+      "sameAccount": "Telefoon en pc moeten met hetzelfde LightX-account aangemeld zijn.",
       "invalidCode": "Voer de code van 6 tekens van de pc in (bijv. K7Q-2MX).",
       "paired": "Gekoppeld met {name}",
       "cameraDenied": "Geen toegang tot de camera – sta die toe in de instellingen van je telefoon of typ de code in.",
-      "notAPairCode": "Deze QR-code is geen koppelcode van de Cubiq Launcher.",
+      "notAPairCode": "Deze QR-code is geen koppelcode van de LightX Launcher.",
       "scanFailed": "Scannen is niet gelukt – typ de code in.",
       "launchSent": "{name} wordt gestart op {pc}…",
       "stopSent": "{name} wordt gestopt op {pc}…",
@@ -7482,7 +7482,7 @@
     "none": "Alle mods passen nu bij elkaar.",
     "or": " of ",
     "anyVersion": "elke versie",
-    "inCubiqClient": "{name} (komt met de Cubiq Client)",
+    "inCubiqClient": "{name} (komt met de LightX Client)",
     "inBundle": "{name} (in {bundle})",
     "text": {
       "game": "{name} {version} ondersteunt Minecraft {present} niet (heeft {required} nodig).",
@@ -7519,7 +7519,7 @@
   },
   "featured": {
     "title": "Uitgelichte modpacks",
-    "hint": "Gekozen door het Cubiq-team",
+    "hint": "Gekozen door het LightX-team",
     "more": "Meer modpacks",
     "slideOf": "{n} van {total}",
     "previous": "Vorig modpack",

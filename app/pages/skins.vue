@@ -948,7 +948,7 @@ const packSkinCount = computed(() => packs.value?.reduce((n, p) => n + p.skins.l
                   :title="t('skins.endCubiqPreview')"
                   @click="cubiqPreview = null"
                 >
-                  Cubiq: {{ cubiqPreview.name }} ✕
+                  LightX: {{ cubiqPreview.name }} ✕
                 </button>
                 <button
                   v-if="headPreview"

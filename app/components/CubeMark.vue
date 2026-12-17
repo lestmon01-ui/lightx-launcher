@@ -1,16 +1,19 @@
 <script setup lang="ts">
-// Kleiner isometrischer Würfel – die Mitte des Cubiq-Logos als Zeichen. Sparsam: vor Seiten- und
-// Abschnittstiteln, in Leer-Zuständen und Dialogköpfen. `outline` = nur Kanten (ruhiger).
+// Small prism-X mark – the LightX logo as a compact glyph. Used sparingly: before page and section
+// titles, in empty states and dialog headers. `outline` = strokes only (quieter).
 withDefaults(defineProps<{ size?: number; outline?: boolean }>(), { size: 14, outline: false })
 </script>
 
 <template>
   <svg :width="size" :height="size" viewBox="0 0 24 24" class="cube-mark shrink-0" aria-hidden="true" focusable="false">
-    <path v-if="outline" d="M12 2 20.66 7v10L12 22l-8.66-5V7Z M12 12 3.34 7 M12 12l8.66-5 M12 12v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+    <template v-if="outline">
+      <path d="M5 4.5 19 19.5 M19 4.5 5 19.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+      <path d="M12 8.2 13.8 12 12 15.8 10.2 12Z" fill="currentColor" />
+    </template>
     <template v-else>
-      <path class="cube-top" d="M12 2 20.66 7 12 12 3.34 7Z" />
-      <path class="cube-left" d="M3.34 7 12 12v10l-8.66-5Z" />
-      <path class="cube-right" d="M12 12l8.66-5v10L12 22Z" />
+      <path class="beam-a" d="M5 4.5 19 19.5" fill="none" stroke-width="2.7" stroke-linecap="round" />
+      <path class="beam-b" d="M19 4.5 5 19.5" fill="none" stroke-width="2.7" stroke-linecap="round" />
+      <path class="core" d="M12 7.4 14.2 12 12 16.6 9.8 12Z" />
     </template>
   </svg>
 </template>
@@ -19,14 +22,13 @@ withDefaults(defineProps<{ size?: number; outline?: boolean }>(), { size: 14, ou
 .cube-mark {
   color: var(--color-primary-400);
 }
-/* Drei Flächen in drei Stufen der Akzentfarbe: oben hell, links satt, rechts im Schatten. */
-.cube-top {
-  fill: var(--color-primary-300);
+.beam-a {
+  stroke: var(--color-primary-300);
 }
-.cube-left {
-  fill: var(--color-primary-500);
+.beam-b {
+  stroke: var(--color-accent-violet-soft);
 }
-.cube-right {
-  fill: var(--color-primary-600);
+.core {
+  fill: #ffffff;
 }
 </style>

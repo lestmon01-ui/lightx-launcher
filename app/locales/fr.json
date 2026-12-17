@@ -173,20 +173,20 @@
       "socialToasts": "Notifications : durée de 3 à 10 secondes, coin en haut/en bas à gauche/à droite."
     },
     "cubiq": {
-      "offline": "Le serveur Cubiq est injoignable pour le moment.",
-      "disabled": "Les services Cubiq sont désactivés (Paramètres → Confidentialité).",
+      "offline": "Le serveur LightX est injoignable pour le moment.",
+      "disabled": "Les services LightX sont désactivés (Paramètres → Confidentialité).",
       "noAccount": "Connecte-toi d'abord avec ton compte Minecraft dans « Comptes ».",
-      "badResponse": "L'API Cubiq a envoyé une réponse inattendue.",
-      "banned": "Ton compte est banni des services Cubiq.",
+      "badResponse": "L'API LightX a envoyé une réponse inattendue.",
+      "banned": "Ton compte est banni des services LightX.",
       "rateLimited": "Trop de requêtes – réessaie dans {seconds} s.",
       "notJoined": "Mojang n'a pas confirmé la connexion – réessaie plus tard.",
       "challengeExpired": "La connexion a pris trop de temps – réessaie.",
-      "sessionExpired": "Ta session Cubiq a expiré – réessaie.",
+      "sessionExpired": "Ta session LightX a expiré – réessaie.",
       "forbidden": "Tu n'as pas la permission de faire ça.",
-      "loginRejected": "La connexion Cubiq a été refusée – réessaie plus tard.",
-      "badChallenge": "L'API Cubiq a envoyé un défi de connexion invalide.",
-      "badToken": "L'API Cubiq a envoyé un jeton invalide.",
-      "wrongAccount": "La connexion Cubiq appartient à un autre compte.",
+      "loginRejected": "La connexion LightX a été refusée – réessaie plus tard.",
+      "badChallenge": "L'API LightX a envoyé un défi de connexion invalide.",
+      "badToken": "L'API LightX a envoyé un jeton invalide.",
+      "wrongAccount": "La connexion LightX appartient à un autre compte.",
       "mojangRejected": "Mojang a refusé la connexion – reconnecte ton compte dans « Comptes ».",
       "mojangRateLimited": "Mojang limite les connexions en ce moment – réessaie dans une minute.",
       "mojangFailed": "La connexion avec Mojang a échoué – réessaie plus tard.",
@@ -198,7 +198,7 @@
       "invalid_code": "Ce code est invalide.",
       "code_expired": "Ce code a expiré.",
       "code_used_up": "Ce code a déjà été utilisé trop de fois.",
-      "player_not_found": "Joueur introuvable – il doit avoir utilisé le Cubiq Launcher au moins une fois.",
+      "player_not_found": "Joueur introuvable – il doit avoir utilisé le LightX Launcher au moins une fois.",
       "cannot_target_self": "C'est toi.",
       "blocked": "Tu as bloqué ce joueur – débloque-le d'abord.",
       "already_friends": "Vous êtes déjà amis.",
@@ -219,7 +219,7 @@
       "duplicate_cape": "Tu as déjà envoyé cette cape.",
       "payload_too_large": "Le fichier est trop volumineux.",
       "unsupported_media_type": "Ce format de fichier n'est pas pris en charge.",
-      "user_not_found": "Ce joueur n'a jamais utilisé les services Cubiq.",
+      "user_not_found": "Ce joueur n'a jamais utilisé les services LightX.",
       "builtin_cape": "Les capes par défaut ne peuvent pas être supprimées.",
       "cape_is_free": "Les capes gratuites ne nécessitent pas de code.",
       "grant_not_found": "Ce joueur n'a pas cette cape.",
@@ -227,7 +227,7 @@
       "not_banned": "Ce joueur n'est pas banni.",
       "invalid_request": "La requête était invalide.",
       "not_found": "Introuvable.",
-      "rejected": "L'API Cubiq a refusé la requête.",
+      "rejected": "L'API LightX a refusé la requête.",
       "frame_time_required": "Les capes animées ont besoin d’une vitesse.",
       "cape_not_approved": "Tu pourras partager la cape une fois qu'elle aura été validée par l'équipe.",
       "cape_not_shareable": "Seules tes propres capes importées peuvent être partagées.",
@@ -263,7 +263,7 @@
       "invalid_image": "L’image est endommagée.",
       "too_many_pending_attachments": "Trop d’images attendent d’être envoyées – envoie d’abord les précédentes.",
       "storage_quota": "Ton espace pour les images du chat est plein – supprime quelques anciennes images.",
-      "storage_full": "Le serveur Cubiq n’accepte pas d’images pour le moment – réessaie plus tard.",
+      "storage_full": "Le serveur LightX n’accepte pas d’images pour le moment – réessaie plus tard.",
       "already_reported": "Tu as déjà signalé ceci – on s’en occupe.",
       "too_many_open_reports": "Tu as déjà beaucoup de signalements ouverts – attends qu’ils soient examinés.",
       "not_reportable": "Ceci ne peut pas être signalé.",
@@ -282,7 +282,7 @@
       "room_full": "Ce monde est complet.",
       "cannot_join_own_world": "C’est ton propre monde.",
       "not_accepted": "L’hôte ne t’a pas (encore) laissé entrer.",
-      "hosting_unavailable": "L’hébergement de mondes n’est pas disponible sur le serveur Cubiq pour le moment.",
+      "hosting_unavailable": "L’hébergement de mondes n’est pas disponible sur le serveur LightX pour le moment.",
       "world_too_many_requests": "Trop de demandes attendent pour ce monde – réessaie plus tard.",
       "sanctioned": "C’est bloqué pour ton compte à cause d’une sanction.",
       "sanction_not_found": "Cette sanction n’existe pas (ou plus).",
@@ -307,7 +307,7 @@
       "application_closed": "Cette candidature est déjà clôturée.",
       "application_not_found": "Cette candidature n’existe pas (ou plus).",
       "event_inactive": "Cet événement n’est pas actif pour toi en ce moment.",
-      "push_unavailable": "Le serveur Cubiq ne peut pas envoyer de notifications push pour le moment.",
+      "push_unavailable": "Le serveur LightX ne peut pas envoyer de notifications push pour le moment.",
       "too_many_devices": "10 appareils reçoivent déjà des notifications pour ton compte – retire-en un d’abord.",
       "endpoint_not_allowed": "L’adresse de ton app push n’est pas acceptée – choisis un serveur public dans l’app push.",
       "invalid_keys": "Les clés des notifications ne sont pas valides – réactive les notifications.",
@@ -316,7 +316,7 @@
       "project_not_found": "Ce projet n'existe pas sur Modrinth ou CurseForge.",
       "not_a_modpack": "Ce projet n'est pas un modpack.",
       "already_featured": "Ce modpack est déjà à la une.",
-      "curseforge_unavailable": "CurseForge n'est pas disponible sur le serveur Cubiq pour le moment.",
+      "curseforge_unavailable": "CurseForge n'est pas disponible sur le serveur LightX pour le moment.",
       "upstream_failed": "Modrinth ou CurseForge ne répond pas pour le moment, réessaie plus tard.",
       "invalid_window": "La période ne va pas : la fin doit être après le début.",
       "invalid_order": "L'ordre ne correspond pas : recharge la liste.",
@@ -355,10 +355,10 @@
       "notConfigured": "La connexion Microsoft n'est pas configurée dans cette version (CUBIQ_MSA_CLIENT_ID manquant)."
     },
     "clientModUpdate": {
-      "invalidVersion": "Version du Cubiq Client invalide",
-      "manifestUnreadable": "Impossible de lire le manifeste du Cubiq Client",
-      "manifestWithoutVersion": "Le manifeste du Cubiq Client n'a pas de version valide",
-      "missingChecksum": "Build du Cubiq Client sans somme de contrôle",
+      "invalidVersion": "Version du LightX Client invalide",
+      "manifestUnreadable": "Impossible de lire le manifeste du LightX Client",
+      "manifestWithoutVersion": "Le manifeste du LightX Client n'a pas de version valide",
+      "missingChecksum": "Build du LightX Client sans somme de contrôle",
       "signatureBadFormat": "Signature invalide (format)",
       "signatureBadKey": "Signature invalide (clé)",
       "signatureMismatch": "Signature invalide (vérification)",
@@ -696,7 +696,7 @@
       "invalidProject": "Projet non valide dans le préréglage.",
       "tooManyItems": "Un préréglage peut contenir au maximum {max} entrées.",
       "notFound": "Ce préréglage n’existe plus.",
-      "builtinReadOnly": "Les préréglages Cubiq ne peuvent être ni modifiés ni supprimés.",
+      "builtinReadOnly": "Les préréglages LightX ne peuvent être ni modifiés ni supprimés.",
       "tooMany": "Plus de {max} préréglages personnels ne sont pas pris en charge.",
       "invalidOrder": "L’ordre ne correspond pas à la liste des préréglages.",
       "invalidFile": "Ce n’est pas un fichier de préréglage valide.",
@@ -722,13 +722,13 @@
       "clipboardFailed": "Le clip n'a pas pu être copié dans le presse-papiers."
     },
     "cubiqCapeImport": {
-      "unsupported": "« {name} » n’est pas une image prise en charge (PNG, APNG, JPEG, WebP, GIF ou JSON Cubiq Studio).",
+      "unsupported": "« {name} » n’est pas une image prise en charge (PNG, APNG, JPEG, WebP, GIF ou JSON LightX Studio).",
       "imageTooLarge": "« {name} » est trop grand. Les images peuvent faire au plus 4096×4096 pixels, les GIF/APNG 2048×2048 ; les bandes de cape finies (jusqu’à 1024×512 par image, 32 images) jusqu’à 1024×16384.",
       "broken": "Impossible de lire « {name} ».",
       "tooManyFiles": "Choisis au plus {max} fichiers à la fois.",
       "fileTooLarge": "« {name} » est trop volumineux (20 Mo max. par fichier).",
       "totalTooLarge": "Ensemble, les fichiers sont trop volumineux (64 Mo max.).",
-      "studioInvalid": "« {name} » n’est pas un export de cape de Cubiq Studio.",
+      "studioInvalid": "« {name} » n’est pas un export de cape de LightX Studio.",
       "gifTooLong": "« {name} » a trop d’images ({max} max.)."
     },
     "files": {
@@ -777,9 +777,9 @@
     "hosting": {
       "invalidRoom": "Monde invalide.",
       "invalidCode": "Le code d’accès a 6 caractères, p. ex. K7Q-M2X.",
-      "needsClient": "Cette instance démarre sans le Cubiq Client – seul un jeu avec le Cubiq Client peut rejoindre des mondes partagés.",
+      "needsClient": "Cette instance démarre sans le LightX Client – seul un jeu avec le LightX Client peut rejoindre des mondes partagés.",
       "gameNotLinked": "Ce jeu n’est pas connecté au launcher – ferme-le et relance-le depuis le launcher.",
-      "clientTooOld": "Le Cubiq Client de cette instance est trop ancien pour les mondes partagés – lance-la une fois normalement pour qu’il se mette à jour.",
+      "clientTooOld": "Le LightX Client de cette instance est trop ancien pour les mondes partagés – lance-la une fois normalement pour qu’il se mette à jour.",
       "wrongInstance": "Ce monde tourne sous Minecraft {version} ({loader}) – choisis une instance adaptée.",
       "trustRequired": "Ces mods viennent directement de l'hôte et n'ont pas été vérifiés. Un mod est du code exécutable : ne les installe que si tu fais confiance à l'hôte. Coche d'abord « Je fais confiance à cet hôte ».",
       "hostFilesTooLarge": "Les fichiers de l'hôte sont trop volumineux (max. 512 Mo).",
@@ -827,7 +827,7 @@
     "shareLink": {
       "limit": "Tu as déjà 50 images partagées – supprime d’abord une ancienne dans « Mes images partagées ».",
       "dailyLimit": "Tu as déjà partagé 20 images aujourd’hui – réessaie demain.",
-      "storageFull": "Le serveur Cubiq n’a plus de place pour le moment – réessaie plus tard.",
+      "storageFull": "Le serveur LightX n’a plus de place pour le moment – réessaie plus tard.",
       "notFound": "Cette image partagée n’existe pas (ou plus).",
       "invalidId": "Lien invalide."
     },
@@ -842,7 +842,7 @@
       "invalidCode": "Ce n’est pas un code de modpack valide (du type CBQ-XXXX-XXXX).",
       "limit": "Tu partages déjà 10 modpacks – supprimes-en un dans « Mes modpacks » d’abord.",
       "dailyLimit": "Tu as déjà envoyé 30 modpacks aujourd’hui – réessaie demain.",
-      "storageFull": "Le serveur Cubiq n’a plus de place pour le moment – réessaie plus tard.",
+      "storageFull": "Le serveur LightX n’a plus de place pour le moment – réessaie plus tard.",
       "unchanged": "Rien n’a changé depuis la dernière version.",
       "invalidPack": "Le serveur a refusé le modpack – ce n’est pas un pack Modrinth valide.",
       "invalidPackReason": "Le serveur a refusé le modpack : {reason}",
@@ -859,7 +859,7 @@
       "startFailed": "Minecraft Bedrock n’a pas pu être lancé."
     },
     "bisect": {
-      "tooFewMods": "La recherche nécessite au moins deux mods activés (en plus du Cubiq Client et des bibliothèques).",
+      "tooFewMods": "La recherche nécessite au moins deux mods activés (en plus du LightX Client et des bibliothèques).",
       "notRunning": "Aucune recherche n’est en cours pour cette instance.",
       "staleRound": "Ce tour a déjà reçu une réponse – veuillez recharger.",
       "applyFailed": "{count} mods n’ont pas pu être modifiés. Le jeu est-il encore ouvert ?",
@@ -909,9 +909,9 @@
       "installerFailed": "L'installateur du mod loader a échoué. Vérifie ta connexion internet et réessaie."
     },
     "serverRules": {
-      "manifestUnreadable": "Le manifeste de Cubiq Server Rules est illisible.",
-      "unavailable": "Cubiq Server Rules n’est pas disponible pour ce serveur (Minecraft {version}) – décoche l’option.",
-      "channelUnavailable": "Impossible de charger Cubiq Server Rules pour le moment – réessaie plus tard ou décoche l’option."
+      "manifestUnreadable": "Le manifeste de LightX Server Rules est illisible.",
+      "unavailable": "LightX Server Rules n’est pas disponible pour ce serveur (Minecraft {version}) – décoche l’option.",
+      "channelUnavailable": "Impossible de charger LightX Server Rules pour le moment – réessaie plus tard ou décoche l’option."
     },
     "localServer": {
       "notFound": "Ce serveur n'existe pas (ou plus).",
@@ -922,7 +922,7 @@
       "notRunning": "Le serveur ne tourne pas.",
       "stopTimeout": "Le serveur ne s'est pas arrêté à temps.",
       "stillRunning": "Arrête d'abord le serveur.",
-      "relayOff": "Active d’abord « Via Cubiq Relay »."
+      "relayOff": "Active d’abord « Via LightX Relay »."
     },
     "game": {
       "engineFailed": "Le moteur du jeu n’a pas pu être démarré.",
@@ -954,7 +954,7 @@
       "invalidCode": "Ce n’est pas un code d’appairage valide (format : XXX-XXX).",
       "invalidCommand": "Cette commande n’est pas valide.",
       "deviceInvalid": "Cet appareil n’est plus enregistré pour la télécommande – appaire-le à nouveau.",
-      "wrongAccount": "Le PC est connecté avec un autre compte Cubiq – utilise le même compte sur les deux appareils.",
+      "wrongAccount": "Le PC est connecté avec un autre compte LightX – utilise le même compte sur les deux appareils.",
       "codeExpired": "Ce code d’appairage n’existe pas (ou plus) – affiche-en un nouveau sur le PC.",
       "pairingLimit": "10 téléphones sont déjà appairés à ce PC – retires-en un d’abord.",
       "peerNotFound": "Cet appareil n’est pas (ou plus) appairé.",
@@ -1195,7 +1195,7 @@
       "noInstance": "Aucune instance pour l'instant",
       "installed": "{version} installée",
       "updateTo": "Mettre à jour vers {version}",
-      "modsBlocked": "L'optimisation Cubiq est désactivée pour cette instance vanilla, qui ne charge donc pas de mods – active-la dans les paramètres de l'instance ou choisis une instance avec un chargeur de mods.",
+      "modsBlocked": "L'optimisation LightX est désactivée pour cette instance vanilla, qui ne charge donc pas de mods – active-la dans les paramètres de l'instance ou choisis une instance avec un chargeur de mods.",
       "noVersion": "Aucune version pour {version} ({loader}).",
       "switchVersion": "Changer de version",
       "otherVersion": "Choisir une autre version"
@@ -1317,8 +1317,8 @@
       "updates": "Mises à jour d'abord",
       "kind": "Par type"
     },
-    "boostOff": "L'optimisation Cubiq est désactivée – cette instance démarre en vanilla pur et ne charge pas de mods.",
-    "boostOn": "Optimisation Cubiq : l'instance démarre avec Fabric, le Cubiq Client et des mods de performance.",
+    "boostOff": "L'optimisation LightX est désactivée – cette instance démarre en vanilla pur et ne charge pas de mods.",
+    "boostOn": "Optimisation LightX : l'instance démarre avec Fabric, le LightX Client et des mods de performance.",
     "selection": {
       "selectAll": "Tout sélectionner",
       "selected": "{n} sélectionné | {n} sélectionnés",
@@ -1420,7 +1420,7 @@
       "unreachable": "Injoignable",
       "join": "Rejoindre",
       "fastConnect": "Pré-résolu · {family} · {ms} ms",
-      "fastConnectHint": "Connexion rapide : le launcher a déjà résolu ce serveur et mesuré la connexion la plus rapide (adresses connues : {n}). Le Cubiq Client s’en sert quand tu rejoins."
+      "fastConnectHint": "Connexion rapide : le launcher a déjà résolu ce serveur et mesuré la connexion la plus rapide (adresses connues : {n}). Le LightX Client s’en sert quand tu rejoins."
     },
     "ping": {
       "test": "Test de ping",
@@ -1582,8 +1582,8 @@
       "latestStable": "Dernière stable",
       "currently": "(actuellement {version})",
       "changeHint": "Les mondes et paramètres sont conservés lors du changement ; les mods installés depuis Modrinth ou CurseForge peuvent ensuite être mis à jour vers des versions compatibles. Les mondes sont convertis au premier lancement – par précaution, duplique d'abord l'instance.",
-      "boostTitle": "Optimisation Cubiq",
-      "boostDescription": "Lance l'instance avec Fabric, le Cubiq Client et des mods de performance comme Sodium en arrière-plan – beaucoup plus de FPS. Désactivé = vanilla pur.",
+      "boostTitle": "Optimisation LightX",
+      "boostDescription": "Lance l'instance avec Fabric, le LightX Client et des mods de performance comme Sodium en arrière-plan – beaucoup plus de FPS. Désactivé = vanilla pur.",
       "clientDescription": "HUD avec FPS, CPS, touches et ping, zoom (V) et fullbright. Ouvre le menu en jeu avec Maj droite.",
       "maintenance": "Maintenance",
       "repairTitle": "Réparer",
@@ -1598,7 +1598,7 @@
       "tuningOn": "Activé",
       "tuningOff": "Désactivé",
       "fpsModeTitle": "Mode graphique",
-      "fpsModeDescription": "Comment le Cubiq Client règle les options graphiques et les mods de performance. Joli garde l'apparence et n'utilise que des réglages de performance ; FPS max désactive les nuages, l'éclairage doux et le feuillage détaillé. Appliqué au prochain lancement ; vos propres réglages restent.",
+      "fpsModeDescription": "Comment le LightX Client règle les options graphiques et les mods de performance. Joli garde l'apparence et n'utilise que des réglages de performance ; FPS max désactive les nuages, l'éclairage doux et le feuillage détaillé. Appliqué au prochain lancement ; vos propres réglages restent.",
       "fpsModePretty": "Joli",
       "fpsModeMax": "FPS max",
       "fpsModeUnset": "Choisir en jeu"
@@ -1701,7 +1701,7 @@
     "tabs": {
       "pixel": "Éditeur de pixels",
       "mc": "Objets et blocs",
-      "cubiq": "Icônes Cubiq",
+      "cubiq": "Icônes LightX",
       "upload": "Image perso"
     },
     "preview": {
@@ -1742,7 +1742,7 @@
       "exported": "PNG enregistré.",
       "palette": {
         "custom": "Couleur perso",
-        "cubiq": "Couleurs Cubiq",
+        "cubiq": "Couleurs LightX",
         "mc": "Couleurs façon Minecraft",
         "recent": "Récemment utilisées"
       },
@@ -1767,7 +1767,7 @@
       "more": "Afficher plus ({n})"
     },
     "cubiq": {
-      "search": "Rechercher des icônes Cubiq …",
+      "search": "Rechercher des icônes LightX …",
       "names": {
         "rocket": "Fusée",
         "castle": "Château",
@@ -1822,7 +1822,7 @@
       "palette": {
         "auto16": "Automatique (16 couleurs)",
         "auto8": "Automatique (8 couleurs)",
-        "cubiq": "Couleurs Cubiq",
+        "cubiq": "Couleurs LightX",
         "mc": "Couleurs façon Minecraft"
       },
       "apply": "Utiliser comme motif"
@@ -2171,7 +2171,7 @@
       "lowerMemory": "Régler la RAM sur {to}",
       "useJava": "Utiliser Java {major}",
       "autoJava": "Choisir Java automatiquement",
-      "updateCubiqClient": "Mettre à jour Cubiq Client"
+      "updateCubiqClient": "Mettre à jour LightX Client"
     },
     "confirm": {
       "disable": "{name} sera désactivé (le fichier reçoit l’extension .disabled). Tu peux l’annuler à tout moment ici ou dans l’onglet Contenu.",
@@ -2180,7 +2180,7 @@
       "memory": "La mémoire de cette instance passe de {from} à {to}.",
       "java": "Java {major} sera téléchargé si besoin et utilisé pour cette instance.",
       "autoJava": "Le chemin Java personnalisé de cette instance sera retiré : le launcher choisira lui-même la bonne version de Java.",
-      "updateCubiqClient": "Le launcher récupère le Cubiq Client le plus récent sur le canal de mise à jour et le place dans cette instance.",
+      "updateCubiqClient": "Le launcher récupère le LightX Client le plus récent sur le canal de mise à jour et le place dans cette instance.",
       "fixConflict": "Le launcher cherche une version compatible de {name} et la remplace.",
       "repair": "Le launcher vérifie tous les fichiers du jeu et retélécharge ceux qui sont abîmés."
     },
@@ -2190,8 +2190,8 @@
       "memory": "Mémoire réglée sur {to}",
       "java": "Java {major} est maintenant utilisé pour cette instance",
       "autoJava": "Java est maintenant choisi automatiquement",
-      "cubiqClient": "Cubiq Client {version} est installé : relance le jeu.",
-      "cubiqClientNone": "Aucun Cubiq Client plus récent n’est encore disponible. Désactive Essential pour le moment."
+      "cubiqClient": "LightX Client {version} est installé : relance le jeu.",
+      "cubiqClientNone": "Aucun LightX Client plus récent n’est encore disponible. Désactive Essential pour le moment."
     },
     "progress": {
       "java": "Configuration de Java {major} …"
@@ -2203,8 +2203,8 @@
           "text": "Cette combinaison de mods est connue pour planter."
         },
         "cubiqclient_essential": {
-          "title": "Cubiq Client {version} entre en conflit avec Essential",
-          "text": "Cubiq Client {version} et Essential (avec MixinExtras 0.5) modifient la même partie du jeu (le serveur solo) et le jeu plante à l’ouverture d’un monde. Cubiq Client {fixed} corrige cela : mets-le à jour ou désactive Essential pour le moment."
+          "title": "LightX Client {version} entre en conflit avec Essential",
+          "text": "LightX Client {version} et Essential (avec MixinExtras 0.5) modifient la même partie du jeu (le serveur solo) et le jeu plante à l’ouverture d’un monde. LightX Client {fixed} corrige cela : mets-le à jour ou désactive Essential pour le moment."
         },
         "sodium_optifine": {
           "title": "{name} et OptiFine ne fonctionnent pas ensemble",
@@ -2441,9 +2441,9 @@
       "never": "Jamais copiés : données de connexion, caches, journaux et fichiers propres au launcher."
     },
     "notes": {
-      "clientModsSkipped": "Les mods intégrés du client ne sont pas libres et restent sur place – Cubiq Client prend leur place. Tes mondes, packs, paramètres et tes propres mods sont copiés.",
+      "clientModsSkipped": "Les mods intégrés du client ne sont pas libres et restent sur place – LightX Client prend leur place. Tes mondes, packs, paramètres et tes propres mods sont copiés.",
       "sharedGameDir": "Ce profil partage son dossier de jeu avec d’autres profils – tous les mondes, packs et paramètres qu’il contient sont copiés.",
-      "loaderMapped": "Ce chargeur de mods n’existe pas dans Cubiq, l’instance utilise donc Fabric. Certains mods devront peut-être être remplacés.",
+      "loaderMapped": "Ce chargeur de mods n’existe pas dans LightX, l’instance utilise donc Fabric. Certains mods devront peut-être être remplacés.",
       "curseForgeDownloads": "Les fichiers que l’auteur ne propose que dans CurseForge devront ensuite être téléchargés à la main."
     }
   },
@@ -2467,8 +2467,8 @@
   "settings": {
     "title": "Paramètres",
     "footer": {
-      "clientModUpdate": "Cubiq Client : mise à jour {version} téléchargée",
-      "clientModCurrent": "Cubiq Client : version {version} (à jour)",
+      "clientModUpdate": "LightX Client : mise à jour {version} téléchargée",
+      "clientModCurrent": "LightX Client : version {version} (à jour)",
       "updatesPackage": "Les mises à jour passent par ton gestionnaire de paquets",
       "updatesFlatpak": "Les mises à jour passent par Flatpak",
       "updatesPortable": "Version portable – les mises à jour sont sur la page de téléchargement"
@@ -2476,16 +2476,16 @@
     "appearance": {
       "look": {
         "title": "Design",
-        "text": "Change tout l'aspect : scène d'arrière-plan, couleurs et petits détails. Le thème et la couleur d'accent restent comme tu les as réglés, et le Cubiq Client reprend le design en jeu.",
+        "text": "Change tout l'aspect : scène d'arrière-plan, couleurs et petits détails. Le thème et la couleur d'accent restent comme tu les as réglés, et le LightX Client reprend le design en jeu.",
         "choose": "Utiliser le design {name}",
         "options": {
           "cubiq": {
-            "name": "Cubiq",
-            "text": "Surfaces sombres avec une touche de vert et des accents vert Cubiq"
+            "name": "LightX",
+            "text": "Verre d’obsidienne presque noir avec des faisceaux lumineux cyan électrique et violets"
           },
           "winter": {
             "name": "Aurore boréale",
-            "text": "Aurore vert Cubiq au-dessus d'îles enneigées flottantes"
+            "text": "Aurore en lumière prismatique au-dessus d’îles de neige flottantes"
           }
         }
       },
@@ -2501,7 +2501,7 @@
         "lapis": "Lapis",
         "amethyst": "Améthyste",
         "ice": "Glace",
-        "cubiq": "Vert Cubiq",
+        "cubiq": "Spectre",
         "amber": "Ambre",
         "orange": "Orange"
       },
@@ -2524,7 +2524,7 @@
         "reduced": "Réduire les animations"
       },
       "startIntroTitle": "Animation de démarrage",
-      "startIntroDescription": "Le logo Cubiq apparaît brièvement à l'ouverture du launcher. Cliquez ou appuyez sur une touche pour le passer.",
+      "startIntroDescription": "Le logo LightX apparaît brièvement à l'ouverture du launcher. Cliquez ou appuyez sur une touche pour le passer.",
       "startIntroReplay": "Lire maintenant"
     },
     "features": {
@@ -2568,9 +2568,9 @@
       "logUploadTitle": "Autoriser le partage des journaux",
       "logUploadDescription": "« Partager le journal » envoie le journal du jeu sur mclo.gs – les identifiants et le nom d'utilisateur sont masqués au préalable. Désactivé, le bouton ne fonctionne pas.",
       "discordTitle": "Afficher le statut Discord",
-      "discordDescription": "Ton profil Discord affiche « Joue à Cubiq Launcher » – pendant que tu joues, aussi la version de Minecraft, le chargeur de mods et le temps de jeu. Jamais d'adresse de serveur ni de nom d'instance ou de joueur. Le launcher ne communique qu'avec l'application Discord de ce PC.",
+      "discordDescription": "Ton profil Discord affiche « Joue à LightX Launcher » – pendant que tu joues, aussi la version de Minecraft, le chargeur de mods et le temps de jeu. Jamais d'adresse de serveur ni de nom d'instance ou de joueur. Le launcher ne communique qu'avec l'application Discord de ce PC.",
       "telemetryTitle": "Télémétrie",
-      "telemetryDescription": "Cubiq Launcher ne collecte aucune donnée d'utilisation ni de plantage. Il n'y a rien à activer."
+      "telemetryDescription": "LightX Launcher ne collecte aucune donnée d'utilisation ni de plantage. Il n'y a rien à activer."
     },
     "defaults": {
       "title": "Valeurs par défaut de toutes les instances",
@@ -2731,8 +2731,8 @@
       "folderReset": "Utiliser le dossier par défaut",
       "limitTitle": "Limite d'espace",
       "limitDescription": "Au-delà, les clips les plus anciens vont dans la corbeille.",
-      "keysTitle": "Touches en jeu (Cubiq Client)",
-      "keysText": "F9 enregistre un clip, F10 démarre et arrête un enregistrement. Modifiables dans les commandes de Minecraft, sous « Cubiq Client ».",
+      "keysTitle": "Touches en jeu (LightX Client)",
+      "keysText": "F9 enregistre un clip, F10 démarre et arrête un enregistrement. Modifiables dans les commandes de Minecraft, sous « LightX Client ».",
       "privacy": "Rien ne quitte ton PC : pas d'envoi, pas de compte, l'enregistreur ne tourne que lorsqu'un jeu de ce launcher est ouvert."
     },
     "notifications": {
@@ -2770,7 +2770,7 @@
         "achievements": "Succès débloqués"
       },
       "preview": "Afficher une notification de test",
-      "previewTitle": "Cubiq Launcher",
+      "previewTitle": "LightX Launcher",
       "previewBody": "Voici à quoi ressemblent les notifications."
     },
     "bigPicture": {
@@ -2794,7 +2794,7 @@
       "enabled": "Notifications sur ce téléphone",
       "enabledHint": "Tant que l’app est ouverte, tu vois tout directement dans l’app.",
       "allow": "Autoriser les notifications",
-      "permissionHint": "Si aucune question n’apparaît, autorise les notifications de Cubiq Launcher dans les réglages du système.",
+      "permissionHint": "Si aucune question n’apparaît, autorise les notifications de LightX Launcher dans les réglages du système.",
       "ntfyFdroid": "Obtenir ntfy sur F-Droid",
       "ntfyPlay": "Obtenir ntfy sur Google Play",
       "afterInstall": "Après l’installation, rouvre cette page : l’app se connecte alors toute seule à ntfy.",
@@ -2804,10 +2804,10 @@
       "useDistributor": "Utiliser {name}",
       "state": {
         "off": "Les notifications sont désactivées sur ce téléphone.",
-        "signedOut": "Connecte-toi avec ton compte Minecraft et active les services Cubiq pour recevoir des notifications.",
-        "permission": "Cubiq Launcher n’a pas encore le droit d’afficher des notifications.",
+        "signedOut": "Connecte-toi avec ton compte Minecraft et active les services LightX pour recevoir des notifications.",
+        "permission": "LightX Launcher n’a pas encore le droit d’afficher des notifications.",
         "noDistributor": "Sans les services Google, Android livre les notifications push via une app UnifiedPush comme ntfy. Installe-en une : ça prend une minute et ça sert aussi à d’autres apps.",
-        "chooseDistributor": "Tu as plusieurs apps push. Choisis celle qui doit livrer les notifications Cubiq :",
+        "chooseDistributor": "Tu as plusieurs apps push. Choisis celle qui doit livrer les notifications LightX :",
         "waiting": "En attente de l’app push …",
         "waitingFor": "En attente de {name} …",
         "registered": "Actif – livré via {name}.",
@@ -2832,7 +2832,7 @@
       "previewTitle": "Afficher le texte du message",
       "previewHint": "Les notifications de chat montrent le début du message et le nom du groupe. Désactivé : seulement l’expéditeur et « Nouveau message ».",
       "whilePlayingTitle": "Aussi pendant que tu joues sur PC",
-      "whilePlayingHint": "Désactivé : pas de notifications sur le téléphone pendant que tu joues avec le Cubiq Client sur ton PC – le jeu les affiche là-bas.",
+      "whilePlayingHint": "Désactivé : pas de notifications sur le téléphone pendant que tu joues avec le LightX Client sur ton PC – le jeu les affiche là-bas.",
       "devicesTitle": "Appareils avec notifications",
       "thisDevice": "Ce téléphone",
       "kindUnifiedpush": "Push via {host}",
@@ -2944,7 +2944,7 @@
     "previewLabel": "Aperçu et brouillon",
     "previewHint": "Glisse pour pivoter · Molette pour zoomer",
     "unapplied": "Non appliqué",
-    "endCubiqPreview": "Terminer l'aperçu Cubiq",
+    "endCubiqPreview": "Terminer l'aperçu LightX",
     "endHeadPreview": "Terminer l’aperçu du cosmétique",
     "animation": {
       "walk": "Marche",
@@ -3010,7 +3010,7 @@
       "showBody": "Afficher tout le corps",
       "resetCamera": "Réinitialiser la caméra"
     },
-    "cubiqCape": "Cape Cubiq",
+    "cubiqCape": "Cape LightX",
     "headCosmetic": "Cosmétique de tête",
     "import": {
       "fromFiles": "Choisir des fichiers",
@@ -3092,7 +3092,7 @@
     "defaultsFrom": "De Minecraft {version}",
     "defaultsMissing": "Installe n’importe quelle version de Minecraft pour choisir parmi tous les skins par défaut.",
     "packsSource": "Skins gratuits de minecraft.net",
-    "redeemNeedsCubiq": "Utiliser des codes nécessite les services Cubiq – active-les dans Paramètres → Confidentialité."
+    "redeemNeedsCubiq": "Utiliser des codes nécessite les services LightX – active-les dans Paramètres → Confidentialité."
   },
   "validation": {
     "invalidCharacters": "Contient des caractères invalides",
@@ -3357,10 +3357,10 @@
     "restartToUpdate": "Redémarrer pour mettre à jour",
     "installing": "Mise à jour…",
     "retry": "Réessayer la mise à jour",
-    "downloading": "Téléchargement de Cubiq Launcher {version}… {percent} %",
+    "downloading": "Téléchargement de LightX Launcher {version}… {percent} %",
     "failed": "Échec de la mise à jour : {reason}",
-    "ready": "Cubiq Launcher {version} est prêt.",
-    "readyRunning": "Cubiq Launcher {version} est prêt. Les jeux en cours continuent de tourner.",
+    "ready": "LightX Launcher {version} est prêt.",
+    "readyRunning": "LightX Launcher {version} est prêt. Les jeux en cours continuent de tourner.",
     "downloadInstaller": "Télécharger l'installateur",
     "splash": "Mise à jour – redémarrage dans un instant…",
     "availableExternal": "Mise à jour {version} disponible",
@@ -3387,7 +3387,7 @@
       "noAccounts": "Aucun compte – mode démo",
       "sameAccount": "Ce compte joue déjà. Les serveurs n’acceptent en général pas deux fois le même compte.",
       "worldHint": "Les deux jeux utilisent le même dossier de sauvegardes. N’ouvre pas le même monde solo dans les deux : cela peut l’abîmer.",
-      "noLink": "Le deuxième jeu tourne sans les fonctions Cubiq Link (clips, statut en ligne) : elles restent au premier.",
+      "noLink": "Le deuxième jeu tourne sans les fonctions LightX Link (clips, statut en ligne) : elles restent au premier.",
       "start": "Lancer",
       "unknownAccount": "Compte inconnu"
     },
@@ -3474,8 +3474,8 @@
     "readPatchNotes": "Lire les notes de mise à jour",
     "openInBrowser": "Ouvrir dans le navigateur",
     "launcherReleased": "{title} est disponible",
-    "sourceCubiq": "Actus Cubiq",
-    "cubiqTeam": "Équipe Cubiq",
+    "sourceCubiq": "Actus LightX",
+    "cubiqTeam": "Équipe LightX",
     "onlyEnglish": "Cet article n’existe qu’en anglais."
   },
   "game": {
@@ -3535,7 +3535,7 @@
     }
   },
   "cubiq": {
-    "invalidData": "Les données Cubiq sont invalides.",
+    "invalidData": "Les données LightX sont invalides.",
     "validation": {
       "playerName": "Les noms Minecraft font 1 à 16 caractères (A–Z, 0–9, _).",
       "target": "Saisis un nom Minecraft (1–16 caractères : A–Z, 0–9, _).",
@@ -3577,14 +3577,14 @@
   },
   "cubiqGate": {
     "consent": {
-      "title": "Les services Cubiq sont désactivés",
-      "friends": "Pour afficher ta liste d'amis, le launcher se connecte au serveur Cubiq. Cela n'arrive qu'une fois que tu as donné ton accord.",
-      "capes": "Pour afficher les capes Cubiq, le launcher se connecte au serveur Cubiq. Cela n'arrive qu'une fois que tu as donné ton accord.",
+      "title": "Les services LightX sont désactivés",
+      "friends": "Pour afficher ta liste d'amis, le launcher se connecte au serveur LightX. Cela n'arrive qu'une fois que tu as donné ton accord.",
+      "capes": "Pour afficher les capes LightX, le launcher se connecte au serveur LightX. Cela n'arrive qu'une fois que tu as donné ton accord.",
       "button": "En savoir plus et activer",
-      "shares": "Pour partager des captures par lien, le launcher se connecte au serveur Cubiq. Cela n’arrive qu’après ton accord.",
-      "achievements": "Pour afficher tes succès, le launcher se connecte au serveur Cubiq. Cela n'arrive qu'une fois que tu as accepté.",
-      "cosmetics": "Pour afficher les cosmétiques Cubiq, le launcher se connecte au serveur Cubiq. Cela n’arrive qu’une fois que tu as donné ton accord.",
-      "remote": "Pour contrôler ton PC depuis ce téléphone, le launcher se connecte au serveur Cubiq. Cela n’arrive qu’après ton accord."
+      "shares": "Pour partager des captures par lien, le launcher se connecte au serveur LightX. Cela n’arrive qu’après ton accord.",
+      "achievements": "Pour afficher tes succès, le launcher se connecte au serveur LightX. Cela n'arrive qu'une fois que tu as accepté.",
+      "cosmetics": "Pour afficher les cosmétiques LightX, le launcher se connecte au serveur LightX. Cela n’arrive qu’une fois que tu as donné ton accord.",
+      "remote": "Pour contrôler ton PC depuis ce téléphone, le launcher se connecte au serveur LightX. Cela n’arrive qu’après ton accord."
     },
     "account": {
       "title": "Aucun compte connecté",
@@ -3592,18 +3592,18 @@
       "button": "Aller aux comptes"
     },
     "banned": {
-      "title": "Ton compte est banni des services Cubiq",
+      "title": "Ton compte est banni des services LightX",
       "text": "C'est pourquoi les capes et les amis ne sont pas disponibles."
     },
     "unavailable": {
       "title": "Fonctions en ligne indisponibles",
-      "text": "Cette version de Cubiq Launcher n'est reliée à aucun serveur Cubiq : amis, chat, capes et autres fonctions en ligne sont donc désactivés. Tout le reste fonctionne normalement."
+      "text": "Cette version de LightX Launcher n'est reliée à aucun serveur LightX : amis, chat, capes et autres fonctions en ligne sont donc désactivés. Tout le reste fonctionne normalement."
     }
   },
   "cubiqConsent": {
-    "title": "Utiliser les services Cubiq ?",
-    "intro": "Avec les services Cubiq, tu obtiens des {capes}, une {friendsList} avec statut en ligne, et tu peux suivre tes amis sur leur serveur. Pour cela, le launcher se connecte au serveur Cubiq ({host}) avec ton compte Minecraft – comme quand tu rejoins un serveur Minecraft. Le serveur ne reçoit jamais ton mot de passe ni ton jeton Minecraft.",
-    "capes": "capes Cubiq",
+    "title": "Utiliser les services LightX ?",
+    "intro": "Avec les services LightX, tu obtiens des {capes}, une {friendsList} avec statut en ligne, et tu peux suivre tes amis sur leur serveur. Pour cela, le launcher se connecte au serveur LightX ({host}) avec ton compte Minecraft – comme quand tu rejoins un serveur Minecraft. Le serveur ne reçoit jamais ton mot de passe ni ton jeton Minecraft.",
+    "capes": "capes LightX",
     "friendsList": "liste d'amis",
     "storedTitle": "Ce qui est enregistré",
     "stored": {
@@ -3612,42 +3612,42 @@
       "friends": "amis, demandes et blocages",
       "chat": "les messages du chat, les images que tu envoies et les signalements – stockés chiffrés sur le serveur jusqu’à leur suppression ; le contenu signalé est conservé pour la modération",
       "settings": "tes paramètres de confidentialité et des horodatages (connexion, création)",
-      "sync": "si la synchronisation est activée : tes propres skins (images et noms), tes propres presets ainsi que ton thème, ta couleur d'accent et ta langue – pour qu'ils soient identiques sur tous tes PC; le Cubiq Client synchronise de la même façon ses modules, dispositions du HUD et touches (interrupteur dans le menu Cubiq)",
+      "sync": "si la synchronisation est activée : tes propres skins (images et noms), tes propres presets ainsi que ton thème, ta couleur d'accent et ta langue – pour qu'ils soient identiques sur tous tes PC; le LightX Client synchronise de la même façon ses modules, dispositions du HUD et touches (interrupteur dans le menu LightX)",
       "presence": "ton statut en ligne (launcher ouvert / en jeu, version et, si tu le souhaites, le serveur) – conservé en mémoire uniquement, il expire après 3 minutes",
       "shares": "les captures que tu partages par lien – publiques pour toute personne ayant le lien, supprimées automatiquement après 30 jours"
     },
-    "footer": "Tu peux désactiver les services à tout moment dans {path} et y supprimer toutes tes données Cubiq. Sans ton accord, le launcher n'envoie rien au serveur Cubiq.",
+    "footer": "Tu peux désactiver les services à tout moment dans {path} et y supprimer toutes tes données LightX. Sans ton accord, le launcher n'envoie rien au serveur LightX.",
     "settingsPath": "Paramètres → Confidentialité",
     "readPolicy": "Lire la politique de confidentialité",
     "decline": "Non merci",
     "wait": "Un instant…",
-    "accept": "Utiliser les services Cubiq",
-    "enabled": "Les services Cubiq sont activés."
+    "accept": "Utiliser les services LightX",
+    "enabled": "Les services LightX sont activés."
   },
   "cubiqPrivacy": {
-    "heading": "Services Cubiq",
-    "intro": "Capes, amis et statut en ligne via le serveur Cubiq.",
+    "heading": "Services LightX",
+    "intro": "Capes, amis et statut en ligne via le serveur LightX.",
     "whatStored": "Qu'est-ce qui est enregistré ?",
     "services": {
-      "title": "Utiliser les services Cubiq",
-      "description": "Désactivé = le launcher n'envoie rien au serveur Cubiq et t'y déconnecte. Le Cubiq Client n'utilisera pas non plus les services en jeu."
+      "title": "Utiliser les services LightX",
+      "description": "Désactivé = le launcher n'envoie rien au serveur LightX et t'y déconnecte. Le LightX Client n'utilisera pas non plus les services en jeu."
     },
     "sync": {
-      "title": "Synchroniser avec le compte Cubiq",
-      "description": "Garde tes propres skins (« Mes skins »), tes propres presets, le thème, la couleur d'accent et la langue identiques sur tous les PC où tu utilises ce compte Minecraft. Les réglages Java et mémoire restent sur ce PC. Le Cubiq Client synchronise ses propres réglages (modules, HUD, touches) avec son propre interrupteur dans le menu Cubiq."
+      "title": "Synchroniser avec le compte LightX",
+      "description": "Garde tes propres skins (« Mes skins »), tes propres presets, le thème, la couleur d'accent et la langue identiques sur tous les PC où tu utilises ce compte Minecraft. Les réglages Java et mémoire restent sur ce PC. Le LightX Client synchronise ses propres réglages (modules, HUD, touches) avec son propre interrupteur dans le menu LightX."
     },
-    "turnedOff": "Services Cubiq désactivés – le launcher n'envoie plus rien au serveur Cubiq.",
+    "turnedOff": "Services LightX désactivés – le launcher n'envoie plus rien au serveur LightX.",
     "noAccount": "Connecte-toi avec un compte Minecraft pour modifier ces paramètres.",
-    "offline": "Le serveur Cubiq est injoignable pour le moment.",
+    "offline": "Le serveur LightX est injoignable pour le moment.",
     "loading": "Chargement des paramètres…",
     "perAccount": "S'applique à {name} – chaque compte a ses propres paramètres.",
     "badge": {
-      "title": "Afficher le badge Cubiq",
-      "description": "Pendant que tu joues avec Cubiq, les autres joueurs Cubiq de la même partie voient le badge à côté de ton nom."
+      "title": "Afficher le badge LightX",
+      "description": "Pendant que tu joues avec LightX, les autres joueurs LightX de la même partie voient le badge à côté de ton nom."
     },
     "cape": {
       "title": "Cape visible par les autres",
-      "description": "Désactivé = toi seul vois ta cape Cubiq."
+      "description": "Désactivé = toi seul vois ta cape LightX."
     },
     "presence": {
       "title": "Statut en ligne",
@@ -3661,13 +3661,13 @@
       "description": "Tes amis voient sur quel serveur tu joues et peuvent te rejoindre."
     },
     "delete": {
-      "title": "Supprimer toutes les données Cubiq",
-      "description": "Supprime immédiatement du serveur ton compte Cubiq avec capes, envois, codes, amis, statut en ligne ainsi que les skins, presets et réglages synchronisés. Les services Cubiq sont ensuite désactivés. Les skins et presets de ce PC sont conservés.",
-      "button": "Supprimer toutes les données Cubiq…",
+      "title": "Supprimer toutes les données LightX",
+      "description": "Supprime immédiatement du serveur ton compte LightX avec capes, envois, codes, amis, statut en ligne ainsi que les skins, presets et réglages synchronisés. Les services LightX sont ensuite désactivés. Les skins et presets de ce PC sont conservés.",
+      "button": "Supprimer toutes les données LightX…",
       "confirm": "Vraiment tout supprimer pour {name} ? Les capes débloquées et les amis seront perdus – c'est irréversible.",
       "deleting": "Suppression…",
       "confirmButton": "Oui, supprimer définitivement",
-      "done": "Toutes les données Cubiq de ce compte ont été supprimées. Les services Cubiq sont maintenant désactivés."
+      "done": "Toutes les données LightX de ce compte ont été supprimées. Les services LightX sont maintenant désactivés."
     },
     "chat": {
       "heading": "Chat",
@@ -3681,30 +3681,30 @@
     }
   },
   "cubiqSync": {
-    "syncing": "Synchronisation avec ton compte Cubiq …",
-    "offline": "Compte Cubiq injoignable pour le moment – synchronisation plus tard",
-    "synced": "Synchronisé avec ton compte Cubiq · {time}",
-    "pending": "Synchronisation avec ton compte Cubiq dans un instant"
+    "syncing": "Synchronisation avec ton compte LightX …",
+    "offline": "Compte LightX injoignable pour le moment – synchronisation plus tard",
+    "synced": "Synchronisé avec ton compte LightX · {time}",
+    "pending": "Synchronisation avec ton compte LightX dans un instant"
   },
   "capes": {
-    "title": "Capes Cubiq",
+    "title": "Capes LightX",
     "wearing": "Portée : {name}",
     "redeem": "Utiliser un code",
     "upload": "Envoyer ta propre cape",
-    "intro": "Les capes Cubiq sont distinctes de tes capes Mojang : tous ceux qui jouent avec le Cubiq Client peuvent les voir. Tu changes ta cape Mojang plus haut – les deux restent séparées.",
-    "offline": "Le serveur Cubiq est injoignable pour le moment.",
+    "intro": "Les capes LightX sont distinctes de tes capes Mojang : tous ceux qui jouent avec le LightX Client peuvent les voir. Tu changes ta cape Mojang plus haut – les deux restent séparées.",
+    "offline": "Le serveur LightX est injoignable pour le moment.",
     "tryOn": "Essayer {name}",
     "tryOnLocked": "{name} – encore verrouillée (tu peux quand même l'essayer)",
     "locked": "verrouillée",
     "animated": "animée",
     "worn": "portée",
-    "empty": "Il n'y a aucune cape Cubiq pour le moment.",
+    "empty": "Il n'y a aucune cape LightX pour le moment.",
     "selected": {
       "pending": "En attente d'approbation par l'équipe – d'ici là, toi seul peux la voir.",
       "rejected": "Refusée.",
       "rejectedReason": "Refusée : {reason}.",
       "lockedCode": "Verrouillée – peut être débloquée avec un code.",
-      "lockedTeam": "Verrouillée – réservée à l'équipe Cubiq ou via un code.",
+      "lockedTeam": "Verrouillée – réservée à l'équipe LightX ou via un code.",
       "event": "Gratuit tant qu’Halloween est actif pour toi. Tu gardes la cape ensuite.",
       "active": "Tu portes cette cape.",
       "free": "Disponible librement – porte-la pour que les autres la voient.",
@@ -3733,7 +3733,7 @@
     },
     "toasts": {
       "worn": "« {name} » équipée",
-      "removed": "Cape Cubiq retirée",
+      "removed": "Cape LightX retirée",
       "alreadyOwned": "Tu avais déjà « {name} ».",
       "unlocked": "« {name} » débloquée !",
       "uploaded": "Envoyée – ta cape est en attente d'approbation.",
@@ -3750,7 +3750,7 @@
         "gif": "GIF ou APNG animé – ses images sont reprises",
         "frames": "Plusieurs images à la fois – elles deviennent les images de l’animation, par ordre de nom",
         "sheet": "Une texture de cape finie ou une planche de sprites (images empilées verticalement)",
-        "studio": "Exports Cubiq Studio – choisis le PNG avec son .json",
+        "studio": "Exports LightX Studio – choisis le PNG avec son .json",
         "choose": "Choisir des fichiers",
         "loading": "Chargement …"
       },
@@ -3941,11 +3941,11 @@
     },
     "hatDialog": {
       "title": "« {name} » débloqué !",
-      "text": "Le mettre maintenant ? Tu le verras sur ta tête dans le Cubiq Client (3e personne), comme les autres joueurs Cubiq.",
+      "text": "Le mettre maintenant ? Tu le verras sur ta tête dans le LightX Client (3e personne), comme les autres joueurs LightX.",
       "wear": "Mettre",
       "later": "Plus tard",
-      "textPet": "L’emmener maintenant ? Il marche à côté de toi dans Cubiq Client, et les autres joueurs Cubiq le voient aussi.",
-      "textOther": "L’équiper maintenant ? Tu le vois dans Cubiq Client (3e personne), les autres joueurs Cubiq aussi."
+      "textPet": "L’emmener maintenant ? Il marche à côté de toi dans LightX Client, et les autres joueurs LightX le voient aussi.",
+      "textOther": "L’équiper maintenant ? Tu le vois dans LightX Client (3e personne), les autres joueurs LightX aussi."
     },
     "filter": {
       "search": "Rechercher des capes par nom",
@@ -3985,15 +3985,15 @@
         "upload": "Envoi d’un joueur",
         "event": "Cape d’événement",
         "code": "Cape par code (concours, partenaires)",
-        "team": "Cape de l’équipe Cubiq",
-        "free": "Cape Cubiq pour tous",
-        "other": "Cape Cubiq"
+        "team": "Cape de l’équipe LightX",
+        "free": "Cape LightX pour tous",
+        "other": "Cape LightX"
       }
     }
   },
   "headCosmetics": {
     "title": "Cosmétiques de tête",
-    "intro": "Des objets 3D pour ta tête – tous les joueurs avec le Cubiq Client les voient. Clique sur un objet pour l’essayer dans l’aperçu ci-dessus.",
+    "intro": "Des objets 3D pour ta tête – tous les joueurs avec le LightX Client les voient. Clique sur un objet pour l’essayer dans l’aperçu ci-dessus.",
     "wearing": "Porté : {name}",
     "worn": "Porté",
     "locked": "Verrouillé",
@@ -4001,21 +4001,21 @@
     "glows": "Brille",
     "tryOn": "Essayer {name}",
     "tryOnLocked": "Essayer {name} (verrouillé)",
-    "offline": "Le serveur Cubiq est injoignable pour le moment.",
+    "offline": "Le serveur LightX est injoignable pour le moment.",
     "previewFailed": "Impossible de charger l’aperçu 3D de cet objet.",
     "how": {
       "title": "Comment l’obtenir",
       "code": "Utilise un code – on en trouve par exemple lors d’événements et de concours.",
       "achievement": "Débloque le succès « {name} ».",
       "achievementAny": "Débloque le succès correspondant.",
-      "team": "Réservé à l’équipe Cubiq.",
+      "team": "Réservé à l’équipe LightX.",
       "event": "Gratuit tant que l’événement est actif pour toi. Tu le gardes ensuite.",
       "eventEnded": "L’événement est terminé – cet objet n’est pas gratuit pour le moment.",
       "other": "Indisponible pour le moment."
     },
     "selected": {
       "owned": "Débloqué – mets-le pour que les autres le voient en jeu.",
-      "worn": "Sur ta tête – tous les joueurs avec le Cubiq Client le voient.",
+      "worn": "Sur ta tête – tous les joueurs avec le LightX Client le voient.",
       "noPreview": "L’aperçu 3D n’est disponible qu’en jeu."
     },
     "actions": {
@@ -4034,7 +4034,7 @@
       "title": "Compagnons",
       "intro": "Vole autour de ta tête. L’aperçu montre compagnon et cape ensemble.",
       "wearing": "Compagnon : {name}",
-      "selectedWorn": "Il vole avec toi – tous les joueurs avec le Cubiq Client le voient.",
+      "selectedWorn": "Il vole avec toi – tous les joueurs avec le LightX Client le voient.",
       "toasts": {
         "on": "« {name} » vole avec toi",
         "off": "Compagnon retiré"
@@ -4042,10 +4042,10 @@
     },
     "pet": {
       "title": "Compagnons au sol",
-      "intro": "Marche à côté de toi – tous ceux qui ont Cubiq Client le voient. L’aperçu le montre à côté de ton personnage.",
+      "intro": "Marche à côté de toi – tous ceux qui ont LightX Client le voient. L’aperçu le montre à côté de ton personnage.",
       "creatorHint": "Compagnon de créateur : les fans l'obtiennent avec les codes du créateur, et le créateur en a plus selon ses fans (deux dès 10, trois dès 100, quatre dès 1000).",
       "wearing": "À côté de toi : {name}",
-      "selectedWorn": "Marche à côté de toi – tous ceux qui ont Cubiq Client le voient.",
+      "selectedWorn": "Marche à côté de toi – tous ceux qui ont LightX Client le voient.",
       "toasts": {
         "on": "« {name} » marche maintenant à côté de toi",
         "off": "Compagnon au sol renvoyé"
@@ -4119,7 +4119,7 @@
       "share": "Partager",
       "sharing": "Partage…",
       "allHaveIt": "Tous tes amis ont déjà cette cape ou une offre pour elle.",
-      "noFriends": "Tu n'as pas encore d'amis Cubiq.",
+      "noFriends": "Tu n'as pas encore d'amis LightX.",
       "full": "Cette cape est déjà partagée avec le maximum de {limit} joueurs.",
       "holders": "Partagée avec",
       "cascade": "Si tu reprends une cape, tous ceux à qui ce joueur l'a transmise la perdent aussi."
@@ -4161,8 +4161,8 @@
   },
   "friends": {
     "list": {
-      "usesCubiq": "Utilise Cubiq",
-      "capeOf": "Cape Cubiq de {name}",
+      "usesCubiq": "Utilise LightX",
+      "capeOf": "Cape LightX de {name}",
       "moreActions": "Plus d'actions pour {name}",
       "block": "Bloquer",
       "reportCape": "Signaler la cape"
@@ -4179,7 +4179,7 @@
       "withdraw": "Retirer"
     },
     "blocked": {
-      "hint": "Les joueurs bloqués ne peuvent ni te trouver ni t'envoyer de demandes, et ne voient ni ton badge Cubiq ni ta cape. Ils ne sont pas prévenus.",
+      "hint": "Les joueurs bloqués ne peuvent ni te trouver ni t'envoyer de demandes, et ne voient ni ton badge LightX ni ta cape. Ils ne sont pas prévenus.",
       "since": "depuis le {date}",
       "unblock": "Débloquer",
       "empty": "Personne n'est bloqué"
@@ -4187,7 +4187,7 @@
     "addDialog": {
       "nameLabel": "Nom Minecraft",
       "placeholder": "par ex. PwiePixel",
-      "hint": "Ton ami doit avoir utilisé au moins une fois le Cubiq Launcher avec les services Cubiq.",
+      "hint": "Ton ami doit avoir utilisé au moins une fois le LightX Launcher avec les services LightX.",
       "sending": "Envoi…",
       "send": "Envoyer la demande"
     },
@@ -4197,7 +4197,7 @@
     },
     "report": {
       "title": "Signaler la cape",
-      "text": "La cape envoyée par {name} sera signalée à l'équipe Cubiq.",
+      "text": "La cape envoyée par {name} sera signalée à l'équipe LightX.",
       "reason": "Motif",
       "reasons": {
         "inappropriate": "Inappropriée",
@@ -4568,7 +4568,7 @@
     "picker": {
       "title": "Préréglages",
       "manage": "Gérer les préréglages",
-      "vanillaBoost": "Vanilla l’obtient déjà via l’optimisation Cubiq",
+      "vanillaBoost": "Vanilla l’obtient déjà via l’optimisation LightX",
       "needsLoader": "Les mods ont besoin d’un chargeur de mods – dans une instance vanilla, seuls les packs de ressources et les shaders sont installés.",
       "useFabric": "Utiliser Fabric",
       "nvidiumShaders": "Incompatible avec les shaders"
@@ -4609,7 +4609,7 @@
       "needsLoader": "{title} nécessite un chargeur de mods",
       "failed": "{title} n’a pas pu être téléchargé",
       "swapped": "Remplacé par une version qui fonctionne avec {other}",
-      "bundled": "Intégré au Cubiq Client – pas installé séparément"
+      "bundled": "Intégré au LightX Client – pas installé séparément"
     },
     "status": {
       "installed": "Installé",
@@ -4617,7 +4617,7 @@
       "duplicate": "Inclus",
       "skipped": "Ignoré",
       "swapped": "Remplacé",
-      "bundled": "Dans Cubiq Client"
+      "bundled": "Dans LightX Client"
     },
     "task": {
       "title": "Préréglages pour {name}",
@@ -4653,7 +4653,7 @@
         "zoom": "{a} et {b} zooment tous deux avec la même touche.",
         "nvidium": "{a} et {b} ne fonctionnent pas ensemble – Nvidium ne s’utilise pas avec des shaders.",
         "declared": "{a} ne fonctionne pas avec {b} (selon le mod lui-même).",
-        "cubiqClient": "{a} ne fonctionne pas avec le Cubiq Client."
+        "cubiqClient": "{a} ne fonctionne pas avec le LightX Client."
       },
       "loadMore": "Charger plus",
       "saved": "« {name} » enregistré",
@@ -4667,7 +4667,7 @@
       "deleted": "« {name} » supprimé",
       "imported": "« {name} » importé",
       "emptyPreset": "Aucun projet pour l’instant",
-      "builtinHint": "Le launcher tient les préréglages Cubiq à jour. Vous pouvez les activer ou désactiver à tout moment pour les nouvelles instances.",
+      "builtinHint": "Le launcher tient les préréglages LightX à jour. Vous pouvez les activer ou désactiver à tout moment pour les nouvelles instances.",
       "confirmDelete": "Vraiment supprimer ?",
       "moveUp": "Monter",
       "moveDown": "Descendre",
@@ -4769,12 +4769,12 @@
       "source": {
         "instance": "Mon instance",
         "modpack": "Modpack",
-        "code": "Code Cubiq"
+        "code": "Code LightX"
       },
       "instanceHint": "Choisis une instance – ses mods, packs de ressources et shaders sont listés.",
       "searchPack": "Rechercher des modpacks",
       "packHint": "Seule la liste des mods de la dernière version est lue – rien n’est installé.",
-      "codeHint": "Saisis le code d’un pack partagé avec le Cubiq Launcher.",
+      "codeHint": "Saisis le code d’un pack partagé avec le LightX Launcher.",
       "codeLabel": "Code du pack",
       "read": "Lire",
       "reading": "Lecture du contenu …",
@@ -5000,7 +5000,7 @@
       "warn": "Avertissements",
       "info": "Info",
       "debug": "Débogage",
-      "cubiq": "Cubiq",
+      "cubiq": "LightX",
       "chat": "Chat"
     },
     "expandAll": "Déplier toutes les traces",
@@ -5024,21 +5024,21 @@
     "loading": "Chargement …",
     "shortcut": "Ctrl+F pour chercher",
     "sourceFilter": "Seulement les lignes de",
-    "cubiqHint": "Seulement les lignes du Cubiq Client",
+    "cubiqHint": "Seulement les lignes du LightX Client",
     "chatHint": "Seulement les messages du chat",
     "allHint": "Tout afficher à nouveau",
     "nothingSelected": "Aucun niveau sélectionné – clique sur un des boutons ci-dessus."
   },
   "perfLive": {
     "title": "Performances en direct",
-    "client": "Cubiq Client",
+    "client": "LightX Client",
     "expand": "Afficher les courbes",
     "collapse": "Masquer les courbes",
     "fps": "FPS",
     "ram": "RAM",
     "cpu": "CPU",
     "fpsValue": "{fps} FPS",
-    "fpsNoClient": "FPS uniquement avec le Cubiq Client",
+    "fpsNoClient": "FPS uniquement avec le LightX Client",
     "fpsLimited": "Limité en arrière-plan",
     "fpsWaiting": "En attente des premières images…",
     "fpsStats": "Moy. {avg} · min. {min}",
@@ -5063,12 +5063,12 @@
       },
       "stutter": {
         "title": "Courtes saccades",
-        "text": "La fréquence d’images chute régulièrement un instant. Réduisez la distance d’affichage ou utilisez l’optimisation Cubiq – et si la mémoire Java est presque pleine, donnez-en plus à l’instance."
+        "text": "La fréquence d’images chute régulièrement un instant. Réduisez la distance d’affichage ou utilisez l’optimisation LightX – et si la mémoire Java est presque pleine, donnez-en plus à l’instance."
       },
       "lowFps": {
         "title": "Fréquence d’images basse",
-        "text": "Réduisez la distance d’affichage dans les réglages vidéo ou utilisez le boost FPS en jeu : menu Cubiq (Maj droite) → Performances.",
-        "boostOff": "L’optimisation Cubiq est désactivée pour cette instance. Activez-la – Sodium et d’autres mods de performance apportent généralement beaucoup plus de FPS."
+        "text": "Réduisez la distance d’affichage dans les réglages vidéo ou utilisez le boost FPS en jeu : menu LightX (Maj droite) → Performances.",
+        "boostOff": "L’optimisation LightX est désactivée pour cette instance. Activez-la – Sodium et d’autres mods de performance apportent généralement beaucoup plus de FPS."
       },
       "cpu": {
         "title": "Processeur à la limite",
@@ -5534,7 +5534,7 @@
       "address": "Adresse du serveur",
       "name": "Libellé (facultatif)",
       "namePlaceholder": "ex. Survie",
-      "hint": "Le serveur Cubiq vérifie lui-même l’icône et le nombre de joueurs du serveur – les adresses IP de tes amis lui restent cachées.",
+      "hint": "Le serveur LightX vérifie lui-même l’icône et le nombre de joueurs du serveur – les adresses IP de tes amis lui restent cachées.",
       "invalidAddress": "Saisis une adresse de serveur valide (nom d’hôte ou IPv4, éventuellement avec :port).",
       "failed": "L’invitation n’a pas pu être envoyée.",
       "send": "Envoyer l’invitation",
@@ -5576,7 +5576,7 @@
       "alreadyStarting": "{instance} démarre déjà.",
       "starting": "Démarrage de {instance} pour rejoindre « {world} » …",
       "handedOver": "Le jeu rejoint « {world} ».",
-      "clientTooOld": "Le Cubiq Client de cette instance est trop ancien pour les mondes partagés. Lance-la une fois normalement pour qu’il se mette à jour, puis rejoins à nouveau.",
+      "clientTooOld": "Le LightX Client de cette instance est trop ancien pour les mondes partagés. Lance-la une fois normalement pour qu’il se mette à jour, puis rejoins à nouveau.",
       "notPickedUp": "Le jeu n’a pas pris le monde à temps. Rejoins à nouveau.",
       "inviteTitle": "{name} t’invite dans son monde",
       "accepted": "{host} t’a laissé entrer – le jeu démarre …",
@@ -5586,9 +5586,9 @@
       "banned": "Tu as été banni de {world}.",
       "chooseTitle": "Rejoindre avec quelle instance ?",
       "chooseText": "« {world} » tourne sous Minecraft {version}. L’instance démarre et rejoint directement le monde.",
-      "noMatch": "Aucune de tes instances n’utilise {version} avec le Cubiq Client. Crées-en une – c’est rapide.",
+      "noMatch": "Aucune de tes instances n’utilise {version} avec le LightX Client. Crées-en une – c’est rapide.",
       "createInstance": "Nouvelle instance",
-      "withClient": "avec Cubiq Client",
+      "withClient": "avec LightX Client",
       "createAndJoin": "Créer et rejoindre",
       "friendsWorlds": "Mondes des amis",
       "refresh": "Actualiser",
@@ -5606,7 +5606,7 @@
         "spectator": "Spectateur"
       },
       "emptyTitle": "Aucun monde ouvert",
-      "emptyText": "Quand un ami ouvre son monde solo dans le Cubiq Client, il apparaît ici en direct.",
+      "emptyText": "Quand un ami ouvre son monde solo dans le LightX Client, il apparaît ici en direct.",
       "joinWithCode": "Rejoindre avec un code",
       "codeHint": "Tu as un code comme K7Q-M2X ? L’hôte décide si tu entres.",
       "players": "Joueurs",
@@ -5617,14 +5617,14 @@
       },
       "manageInGame": "Inviter, laisser entrer et exclure des joueurs se fait dans le jeu : menu pause → Héberger le monde.",
       "howTitle": "Jouer ensemble",
-      "howHost": "Pour héberger, ouvre ton monde dans le Cubiq Client : menu pause → Héberger le monde. Les amis invités entrent tout de suite, les autres demandent avec ton code.",
-      "privacyNote": "Avec une connexion directe, toi et les autres joueurs voyez vos adresses IP. Si elle échoue, les données du jeu passent par le relais Cubiq.",
+      "howHost": "Pour héberger, ouvre ton monde dans le LightX Client : menu pause → Héberger le monde. Les amis invités entrent tout de suite, les autres demandent avec ton code.",
+      "privacyNote": "Avec une connexion directe, toi et les autres joueurs voyez vos adresses IP. Si elle échoue, les données du jeu passent par le relais LightX.",
       "mods": {
         "title": "Rejoindre « {world} »",
         "intro": "{host} partage {count} mods ({required} obligatoires) pour {version}. Choisis comment rejoindre.",
         "loading": "Chargement de la liste des mods…",
         "modeNew": "Créer une nouvelle instance",
-        "modeNewHint": "{version} avec Cubiq Client et les mods de ce monde.",
+        "modeNewHint": "{version} avec LightX Client et les mods de ce monde.",
         "modeCopy": "Compléter une instance existante (en copie, l'original reste)",
         "modeCopyHint": "Copie l'instance et ajoute seulement les mods manquants.",
         "modeNone": "Rejoindre sans mods",
@@ -5712,7 +5712,7 @@
         "share": "Signaler l’image partagée",
         "pack": "Signaler le modpack"
       },
-      "intro": "Tu signales {name}. L’équipe Cubiq examine chaque signalement.",
+      "intro": "Tu signales {name}. L’équipe LightX examine chaque signalement.",
       "reason": "Raison",
       "reasons": {
         "insult_hate": "Insulte / haine",
@@ -5800,7 +5800,7 @@
       "social_ban": "Pas de demandes d’ami, de nouveaux groupes, d’invitations, de cartes de monde ni d’offres de capes. Tes amis et discussions restent.",
       "upload_ban": "Tu ne peux pas envoyer de capes ni de cosmétiques. Les envois existants restent.",
       "hosting_ban": "Tu ne peux pas ouvrir ni rejoindre de mondes avec des amis.",
-      "account_ban": "Toutes les fonctions en ligne de Cubiq sont bloquées : chat, amis, capes, badge et mondes."
+      "account_ban": "Toutes les fonctions en ligne de LightX sont bloquées : chat, amis, capes, badge et mondes."
     },
     "reasons": {
       "spam": "Spam",
@@ -5832,7 +5832,7 @@
       "social_ban": "Les fonctions sociales sont bloquées pour toi",
       "upload_ban": "Les envois sont bloqués pour toi",
       "hosting_ban": "L’hébergement de mondes est bloqué pour toi",
-      "account_ban": "Ton compte est banni des services Cubiq",
+      "account_ban": "Ton compte est banni des services LightX",
       "reason": "Motif : {reason}"
     },
     "banner": {
@@ -5843,12 +5843,12 @@
     },
     "dialog": {
       "title": "Mes sanctions",
-      "subtitle": "Compte Cubiq {name}",
+      "subtitle": "Compte LightX {name}",
       "active": "Actives",
       "past": "Passées",
       "noneActive": "Tu n’as aucune sanction active.",
       "nonePast": "Aucune sanction passée.",
-      "noneHint": "Tout va bien – merci de garder la communauté Cubiq sympa.",
+      "noneHint": "Tout va bien – merci de garder la communauté LightX sympa.",
       "reason": "Motif",
       "since": "Depuis",
       "footer": "Les sanctions terminées sont supprimées deux ans après leur fin. Tu peux faire appel une fois de chaque sanction active – l’équipe répond ici."
@@ -5888,8 +5888,8 @@
   },
   "team": {
     "title": "Modération",
-    "subtitle": "Espace d’équipe des services Cubiq",
-    "notStaff": "Cet espace est réservé à l’équipe Cubiq.",
+    "subtitle": "Espace d’équipe des services LightX",
+    "notStaff": "Cet espace est réservé à l’équipe LightX.",
     "roles": {
       "admin": "Admin",
       "moderator": "Modérateur",
@@ -6019,7 +6019,7 @@
       "until": "jusqu’au {date}",
       "confirmLead": "Vérifie tout avant de sanctionner {name} :",
       "playerSees": "Le joueur reçoit un avis « {kind} » avec la fin et le motif public – jamais la note interne ni ton nom – et peut faire appel une fois.",
-      "banWarning": "Un bannissement de compte ferme immédiatement toutes les sessions et bloque toutes les fonctions en ligne de Cubiq.",
+      "banWarning": "Un bannissement de compte ferme immédiatement toutes les sessions et bloque toutes les fonctions en ligne de LightX.",
       "review": "Vérifier",
       "submit": "Appliquer la sanction",
       "created": "Sanction appliquée.",
@@ -6173,7 +6173,7 @@
       "title": "Fiche du joueur",
       "back": "Tous les joueurs",
       "unknown": "Joueur inconnu",
-      "unknownHint": "Ce joueur n’a jamais utilisé les services Cubiq. Tu peux quand même donner une sanction par avance.",
+      "unknownHint": "Ce joueur n’a jamais utilisé les services LightX. Tu peux quand même donner une sanction par avance.",
       "newSanction": "Nouvelle sanction",
       "banned": "Banni",
       "firstLogin": "Première connexion",
@@ -6326,8 +6326,8 @@
       "blog_publish": "Publier, planifier et retirer des articles de blog",
       "events_manage": "Gérer les événements",
       "featured_manage": "Gérer les modpacks à la une",
-      "serverrules_bypass": "Utiliser quand même les fonctions du Cubiq Client bloquées par le serveur (après confirmation en jeu)",
-      "previews_access": "Versions de test: Télécharger les versions de test du launcher et du Cubiq Client comme les créateurs Partner"
+      "serverrules_bypass": "Utiliser quand même les fonctions du LightX Client bloquées par le serveur (après confirmation en jeu)",
+      "previews_access": "Versions de test: Télécharger les versions de test du launcher et du LightX Client comme les créateurs Partner"
     },
     "creators": {
       "pets": {
@@ -6379,8 +6379,8 @@
       "generated": "État : {time}",
       "definitions": "Comment nous comptons",
       "defFans": "Nouveaux fans : soutiens commencés ce jour-là (UTC). Fans au total : soutiens actuels.",
-      "defNewPlayers": "Nouveaux joueurs : fans dont le compte Cubiq a été créé au plus {hours} heures avant leur première utilisation d’un code de ce créateur.",
-      "defActivity": "En ligne : Cubiq Launcher ouvert ou jeu lancé ; Joué : en jeu. On compte les fans actuels actifs au cours des 7 ou 30 derniers jours.",
+      "defNewPlayers": "Nouveaux joueurs : fans dont le compte LightX a été créé au plus {hours} heures avant leur première utilisation d’un code de ce créateur.",
+      "defActivity": "En ligne : LightX Launcher ouvert ou jeu lancé ; Joué : en jeu. On compte les fans actuels actifs au cours des 7 ou 30 derniers jours.",
       "activitySince": "L’activité par jour est enregistrée depuis le {date} – les jours précédents restent vides.",
       "activityNever": "L’activité par jour n’est pas encore enregistrée.",
       "noPet": "Pas encore d’animal à soi.",
@@ -6426,37 +6426,37 @@
     }
   },
   "cubiqChoice": {
-    "title": "Cubiq Client",
-    "with": "Avec Cubiq Client",
+    "title": "LightX Client",
+    "with": "Avec LightX Client",
     "withHint": "HUD, zoom, minicarte, capes et amis en jeu.",
-    "without": "Sans Cubiq Client",
+    "without": "Sans LightX Client",
     "withoutHint": "Le pack reste exactement tel que son auteur l’a conçu.",
     "recommended": "Recommandé",
     "later": "Modifiable à tout moment dans les paramètres de l’instance.",
     "checking": "Vérification du pack…",
     "previewFailed": "Le pack n’a pas pu être vérifié à l’avance – vous pouvez quand même choisir.",
-    "unsupported": "Il n’existe pas de Cubiq Client pour {loader} {version} – l’instance démarre sans.",
-    "conflicts": "Contient {list} – fait doublon avec Cubiq Client (autre client, minicarte ou HUD propre). C’est pourquoi « Sans » est présélectionné.",
-    "zoom": "{list} apporte son propre zoom – vous pouvez désactiver le zoom Cubiq en jeu.",
+    "unsupported": "Il n’existe pas de LightX Client pour {loader} {version} – l’instance démarre sans.",
+    "conflicts": "Contient {list} – fait doublon avec LightX Client (autre client, minicarte ou HUD propre). C’est pourquoi « Sans » est présélectionné.",
+    "zoom": "{list} apporte son propre zoom – vous pouvez désactiver le zoom LightX en jeu.",
     "install": {
       "title": "Installer le modpack",
       "details": "Minecraft {version} · {loader}"
     },
     "import": {
-      "title": "Cubiq Client pour les instances avec mods",
+      "title": "LightX Client pour les instances avec mods",
       "intro": "S’applique à chaque import ci-dessous – exceptions possibles par instance.",
-      "exceptWithout": "Importer celle-ci sans Cubiq Client",
-      "exceptWith": "Importer celle-ci avec Cubiq Client",
+      "exceptWithout": "Importer celle-ci sans LightX Client",
+      "exceptWith": "Importer celle-ci avec LightX Client",
       "found": "{list} détecté",
-      "unsupported": "Pas de Cubiq Client pour {loader} {version}",
+      "unsupported": "Pas de LightX Client pour {loader} {version}",
       "pack": "Importer « {name} »"
     },
     "settings": {
-      "label": "Cubiq Client pour les modpacks",
+      "label": "LightX Client pour les modpacks",
       "hint": "Lors de l’installation ou de l’import d’un modpack ou d’une instance avec mods. Les nouvelles instances sans pack ne sont pas concernées.",
       "ask": "Toujours demander",
-      "always": "Toujours avec Cubiq Client",
-      "never": "Toujours sans Cubiq Client"
+      "always": "Toujours avec LightX Client",
+      "never": "Toujours sans LightX Client"
     }
   },
   "shareLink": {
@@ -6464,7 +6464,7 @@
     "shareTitle": "Envoie cette capture et copie un lien public (valable 30 jours)",
     "sharing": "Partage …",
     "myShares": "Mes images partagées",
-    "needConsent": "Partager des liens nécessite les services Cubiq – ils sont désactivés.",
+    "needConsent": "Partager des liens nécessite les services LightX – ils sont désactivés.",
     "turnOn": "Activer",
     "needAccount": "Connecte-toi d’abord avec ton compte Minecraft pour partager des liens.",
     "open": "Ouvrir",
@@ -6487,14 +6487,14 @@
     },
     "deleteDialog": {
       "title": "Supprimer le lien ?",
-      "text": "L’image est retirée du serveur Cubiq et le lien ne fonctionne plus. Ta capture sur ce PC reste."
+      "text": "L’image est retirée du serveur LightX et le lien ne fonctionne plus. Ta capture sur ce PC reste."
     }
   },
   "websiteLogin": {
     "title": "Site web",
-    "description": "Sur {host}, tu te connectes avec ton Cubiq Launcher (en confirmant un code ici) ou avec Microsoft – pour postuler dans l’équipe et, pour les membres, l’espace équipe complet.",
+    "description": "Sur {host}, tu te connectes avec ton LightX Launcher (en confirmant un code ici) ou avec Microsoft – pour postuler dans l’équipe et, pour les membres, l’espace équipe complet.",
     "button": "Se connecter sur le site",
-    "hint": "Choisis « Cubiq Launcher » sur le site et confirme le code ici.",
+    "hint": "Choisis « LightX Launcher » sur le site et confirme le code ici.",
     "open": "Ouvrir le site"
   },
   "applications": {
@@ -6529,7 +6529,7 @@
     },
     "dialog": {
       "title": "Mes candidatures",
-      "subtitle": "Candidatures pour l’équipe Cubiq avec statut et réponse",
+      "subtitle": "Candidatures pour l’équipe LightX avec statut et réponse",
       "none": "Tu n’as pas encore postulé.",
       "noneHint": "Les postes ouverts et le formulaire sont sur le site.",
       "sent": "envoyée {date}",
@@ -6548,7 +6548,7 @@
     }
   },
   "packs": {
-    "needsCubiq": "Le partage de modpacks nécessite les services Cubiq – active-les dans Paramètres → Confidentialité.",
+    "needsCubiq": "Le partage de modpacks nécessite les services LightX – active-les dans Paramètres → Confidentialité.",
     "expiry": {
       "never": "Sans expiration",
       "until": "Valable jusqu’au {date}"
@@ -6578,7 +6578,7 @@
     },
     "send": {
       "title": "Envoyer à des amis",
-      "noFriends": "Tu n’as pas encore d’amis Cubiq.",
+      "noFriends": "Tu n’as pas encore d’amis LightX.",
       "search": "Chercher des amis",
       "sent": "Envoyé",
       "sending": "Envoi …",
@@ -6617,7 +6617,7 @@
       "modeUpdateHint": "Le code ne change pas – tous ceux qui l’ont installé reçoivent une mise à jour.",
       "modeNew": "Partager comme nouveau pack (nouveau code)",
       "included": "Inclus (liste des mods et réglages)",
-      "hint": "Les mods présents sur Modrinth sont seulement listés ; le reste est copié ({size}). Les mondes, logs et tes fichiers Cubiq Client ne sont jamais inclus. 1 Go maximum.",
+      "hint": "Les mods présents sur Modrinth sont seulement listés ; le reste est copié ({size}). Les mondes, logs et tes fichiers LightX Client ne sont jamais inclus. 1 Go maximum.",
       "ownJarsIntro": "Ce fichier n’est pas sur Modrinth et serait copié dans le pack : | Ces fichiers ne sont pas sur Modrinth et seraient copiés dans le pack :",
       "ownJarsHint": "Ne partage que des mods que tu as le droit de redistribuer. Ceux qui installent le pack voient un avertissement.",
       "ownJarsConfirm": "Partager avec ces fichiers",
@@ -6669,20 +6669,20 @@
       "fixed": "Corrigé dans la version {version}",
       "teamComment": "{name} de l’équipe a répondu",
       "teamCommentText": "{name} (équipe) : {text}",
-      "team": "Équipe Cubiq",
+      "team": "Équipe LightX",
       "merged": "Fusionné avec #{number} {title}",
       "view": "Voir"
     }
   },
   "webLogin": {
     "title": "Se connecter sur le site",
-    "needsServices": "La connexion au site utilise les services Cubiq. Active-les d’abord – sans ton consentement, le launcher n’envoie rien au serveur Cubiq.",
-    "enableServices": "Activer les services Cubiq",
-    "codeIntro": "Sur {host}, choisis « Cubiq Launcher » – le site affiche un code. Saisis-le ici :",
+    "needsServices": "La connexion au site utilise les services LightX. Active-les d’abord – sans ton consentement, le launcher n’envoie rien au serveur LightX.",
+    "enableServices": "Activer les services LightX",
+    "codeIntro": "Sur {host}, choisis « LightX Launcher » – le site affiche un code. Saisis-le ici :",
     "codeLabel": "Code du site",
     "invalidCode": "Saisis le code à 6 caractères du site (p. ex. K7Q-2MX).",
     "openWebsite": "Ouvrir {host} dans le navigateur",
-    "question": "Quelqu’un veut se connecter sur {site} avec ton compte Cubiq.",
+    "question": "Quelqu’un veut se connecter sur {site} avec ton compte LightX.",
     "codeHeading": "Code",
     "compare": "Ton navigateur affiche-t-il exactement ce code ?",
     "site": "Site",
@@ -6692,8 +6692,8 @@
     "expires": "expire dans {time}",
     "account": "Se connecter en tant que",
     "activeAccount": "actif",
-    "otherAccounts": "Seuls les comptes connectés aux services Cubiq sont proposés.",
-    "warning": "Ne confirme que si tu viens toi-même de choisir « Se connecter avec Cubiq Launcher » sur {site} et que le même code y est affiché. Ne confirme jamais un code que quelqu’un t’a envoyé.",
+    "otherAccounts": "Seuls les comptes connectés aux services LightX sont proposés.",
+    "warning": "Ne confirme que si tu viens toi-même de choisir « Se connecter avec LightX Launcher » sur {site} et que le même code y est affiché. Ne confirme jamais un code que quelqu’un t’a envoyé.",
     "done": "Confirmé – {name} est maintenant connecté sur le site.",
     "doneToast": "Connecté sur {site}",
     "doneHint": "Tu peux retourner dans ton navigateur.",
@@ -6755,7 +6755,7 @@
       "emote": "Récompense : emote « {name} »",
       "wearNow": "Porter maintenant",
       "whereEmote": "Où le trouver ?",
-      "emoteHint": "« {name} » se trouve dans ta roue d'emotes du Cubiq Client (touche G par défaut)."
+      "emoteHint": "« {name} » se trouve dans ta roue d'emotes du LightX Client (touche G par défaut)."
     },
     "toast": {
       "title": "Succès débloqué !",
@@ -6767,7 +6767,7 @@
       "title": "Succès de {name}",
       "subtitle": "Ce que ton ami a débloqué – les succès secrets restent cachés jusqu'à ce que tu les obtiennes aussi.",
       "back": "Retour aux amis",
-      "unavailable": "Seuls les amis peuvent voir les succès – ou le serveur Cubiq est injoignable pour le moment.",
+      "unavailable": "Seuls les amis peuvent voir les succès – ou le serveur LightX est injoignable pour le moment.",
       "unlockedCount": "{n} succès | {n} succès",
       "none": "{name} n'a encore débloqué aucun succès.",
       "viewAll": "Voir tous les succès",
@@ -6784,7 +6784,7 @@
   },
   "docs": {
     "open": "Aide et docs",
-    "paletteSubtitle": "Guides du launcher et du Cubiq Client dans le wiki",
+    "paletteSubtitle": "Guides du launcher et du LightX Client dans le wiki",
     "moreHelp": "Plus d’aide",
     "logs": "Aide sur les journaux",
     "java": "Guide Java",
@@ -6895,7 +6895,7 @@
     "start": {
       "title": "Trouver le mod fautif",
       "intro": "Le launcher cherche dans {name} le mod à l’origine de votre problème :",
-      "stepHalf": "À chaque tour, environ la moitié des mods suspects est désactivée. Les mods et les bibliothèques dont ils ont besoin restent ensemble ; le Cubiq Client et les bibliothèques du loader ne sont jamais touchés.",
+      "stepHalf": "À chaque tour, environ la moitié des mods suspects est désactivée. Les mods et les bibliothèques dont ils ont besoin restent ensemble ; le LightX Client et les bibliothèques du loader ne sont jamais touchés.",
       "stepAsk": "Vous lancez le jeu et indiquez si le problème est toujours là. Un plantage est détecté automatiquement.",
       "stepKeep": "Après quelques tours, il reste un mod – vous pouvez le désactiver ou continuer la recherche.",
       "stepRestore": "À la fin ou en cas d’annulation, tous les mods sont restaurés exactement comme avant – même si le launcher se ferme entre-temps.",
@@ -6953,8 +6953,8 @@
     "friends": {
       "title": "Amis en ligne",
       "offline": "{count} ami hors ligne | {count} amis hors ligne",
-      "offTitle": "Les services Cubiq sont désactivés",
-      "offText": "Active les services Cubiq dans la vue normale pour voir tes amis ici.",
+      "offTitle": "Les services LightX sont désactivés",
+      "offText": "Active les services LightX dans la vue normale pour voir tes amis ici.",
       "noneOnline": "Aucun de tes amis n’est en ligne pour le moment.",
       "joinNamed": "Rejoindre {name} sur {server}"
     },
@@ -6996,7 +6996,7 @@
     "pickFirst": "Choisis d’abord un dossier.",
     "currentFolder": "Dossier actuel",
     "newFolder": "Nouveau dossier",
-    "newFolderPlaceholder": "p. ex. D:\\Jeux\\Cubiq-Launcher",
+    "newFolderPlaceholder": "p. ex. D:\\Jeux\\LightX-Launcher",
     "browse": "Parcourir…",
     "emptyHint": "Choisis un dossier vide ou nouveau. S’il contient déjà des fichiers, un sous-dossier y est créé.",
     "size": "Taille",
@@ -7054,7 +7054,7 @@
     "analyzing": "Vérification des mods qui vont sur un serveur …",
     "unsupported": "Il n'existe pas de serveur officiel pour Minecraft {version}.",
     "offline": "Modrinth et CurseForge sont injoignables : les mods ont été triés uniquement d'après leurs fichiers. Vérifie la liste avant d'exporter.",
-    "defaultMotd": "{name} – un serveur Cubiq Launcher",
+    "defaultMotd": "{name} – un serveur LightX Launcher",
     "mods": {
       "title": "Mods",
       "summary": "{on} sur le serveur · {off} exclus",
@@ -7064,7 +7064,7 @@
       "server": "Sur le serveur ({count})",
       "leftOut": "Exclus ({count})",
       "empty": "Aucun",
-      "cubiqLocked": "Le Cubiq Client ne fonctionne que dans le jeu et ne va jamais sur un serveur.",
+      "cubiqLocked": "Le LightX Client ne fonctionne que dans le jeu et ne va jamais sur un serveur.",
       "unknownHint": "{count} mods n'indiquent pas où ils fonctionnent (marqués « ? »). Ils sont inclus par précaution : retire-les si le serveur ne démarre pas."
     },
     "side": {
@@ -7121,15 +7121,15 @@
     "localCreated": "Le serveur « {name} » est installé.",
     "openConsole": "Ouvrir la console",
     "serverRules": {
-      "label": "Cubiq Server Rules (verrouiller des modules du Cubiq Client sur le serveur)",
-      "info": "Ajoute le plugin serveur de Cubiq. Tu décides ainsi quelles fonctions du Cubiq Client (p. ex. minicarte, zoom, fullbright) les joueurs peuvent utiliser sur ton serveur – pour tous ou par monde. La config est créée au premier démarrage dans config/cubiq-server-rules.yml.",
+      "label": "LightX Server Rules (verrouiller des modules du LightX Client sur le serveur)",
+      "info": "Ajoute le plugin serveur de LightX. Tu décides ainsi quelles fonctions du LightX Client (p. ex. minicarte, zoom, fullbright) les joueurs peuvent utiliser sur ton serveur – pour tous ou par monde. La config est créée au premier démarrage dans config/cubiq-server-rules.yml.",
       "link": "En savoir plus",
       "version": "Version {version}",
-      "teamNote": "Documenté ouvertement : les membres de l’équipe Cubiq peuvent lever un verrou dans leur propre client après confirmation.",
+      "teamNote": "Documenté ouvertement : les membres de l’équipe LightX peuvent lever un verrou dans leur propre client après confirmation.",
       "unavailable": {
         "vanilla": "Disponible uniquement pour les serveurs Fabric, Quilt, Forge ou NeoForge – un serveur vanilla ne charge pas de mods.",
-        "version": "Cubiq Server Rules n’est pas (encore) disponible pour Minecraft {version} avec {loader}.",
-        "offline": "Le téléchargement de Cubiq Server Rules est injoignable – rouvre la fenêtre plus tard."
+        "version": "LightX Server Rules n’est pas (encore) disponible pour Minecraft {version} avec {loader}.",
+        "offline": "Le téléchargement de LightX Server Rules est injoignable – rouvre la fenêtre plus tard."
       },
       "fabricApiIncluded": "Nécessite Fabric API sur le serveur – il est sélectionné.",
       "fabricApiMissing": "Nécessite Fabric API sur le serveur – cette instance n’en a pas. Mets Fabric API dans le dossier mods du serveur après l’export.",
@@ -7188,11 +7188,11 @@
         "unreachable": "Inaccessible depuis l’extérieur – redirection de port manquante ?",
         "failed": "Test impossible"
       },
-      "portHint": "L’adresse publique ne fonctionne qu’avec une redirection de port : redirige le port {port} (TCP) vers ce PC dans ta box. Sans redirection : Cubiq Relay ou e4mc.",
-      "relayTitle": "Via Cubiq Relay (sans redirection de port)",
-      "relayText": "Seuls les amis Cubiq que tu invites peuvent rejoindre. Leur Cubiq Launcher lance la bonne version avec le Cubiq Client et se connecte via le Cubiq Relay. Un seul serveur à la fois.",
+      "portHint": "L’adresse publique ne fonctionne qu’avec une redirection de port : redirige le port {port} (TCP) vers ce PC dans ta box. Sans redirection : LightX Relay ou e4mc.",
+      "relayTitle": "Via LightX Relay (sans redirection de port)",
+      "relayText": "Seuls les amis LightX que tu invites peuvent rejoindre. Leur LightX Launcher lance la bonne version avec le LightX Client et se connecte via le LightX Relay. Un seul serveur à la fois.",
       "e4mcTitle": "Lien public (e4mc)",
-      "e4mcText": "Une adresse comme nom.e4mc.link que tout le monde peut rejoindre – même sans Cubiq. Passe par le service tiers e4mc.",
+      "e4mcText": "Une adresse comme nom.e4mc.link que tout le monde peut rejoindre – même sans LightX. Passe par le service tiers e4mc.",
       "e4mcActive": "Toute personne ayant le lien peut rejoindre.",
       "state": {
         "connecting": "Connexion …",
@@ -7207,9 +7207,9 @@
       "error": {
         "room_closed": "La salle du relais a été fermée.",
         "replaced": "Un autre appareil ou jeu héberge maintenant avec ton compte.",
-        "hosting_unavailable": "Le Cubiq Relay n’est pas disponible pour le moment.",
-        "relay_unreachable": "Le Cubiq Relay est injoignable.",
-        "relay_timeout": "Le Cubiq Relay ne répond pas.",
+        "hosting_unavailable": "Le LightX Relay n’est pas disponible pour le moment.",
+        "relay_unreachable": "Le LightX Relay est injoignable.",
+        "relay_timeout": "Le LightX Relay ne répond pas.",
         "broker": "e4mc est injoignable pour le moment.",
         "unreachable": "Le serveur e4mc est injoignable.",
         "timeout": "Délai dépassé.",
@@ -7222,13 +7222,13 @@
       "title": "Inviter des amis sur « {name} »",
       "how": "Comment ?",
       "method": {
-        "relay": "Via Cubiq Relay (recommandé)",
+        "relay": "Via LightX Relay (recommandé)",
         "e4mc": "Lien e4mc {address}",
         "public": "Adresse publique {address}"
       },
       "relayHint": "Tes amis reçoivent une invitation avec « Rejoindre » : leur launcher lance la bonne version (ou la crée) et se connecte via le relais – sans redirection de port. Le relais est activé pour cela.",
       "cardHint": "Tes amis reçoivent une carte de serveur avec cette adresse dans le chat.",
-      "noFriends": "Tu n’as pas encore d’amis Cubiq.",
+      "noFriends": "Tu n’as pas encore d’amis LightX.",
       "search": "Chercher des amis",
       "sent": "Invité",
       "sending": "Invitation …",
@@ -7264,7 +7264,7 @@
       "redstone": "Redstone",
       "pvpHint": "Grands boutons attaquer et utiliser, sprint verrouillable, toucher pour frapper.",
       "buildHint": "Toucher pose, maintenir casse, voler haut/bas, choisir le bloc.",
-      "redstoneHint": "Poser accroupi, raccourcis F3 et la surcouche de signal Cubiq (F6/F8)."
+      "redstoneHint": "Poser accroupi, raccourcis F3 et la surcouche de signal LightX (F6/F8)."
     },
     "keys": {
       "space": "Espace",
@@ -7292,7 +7292,7 @@
     "special": {
       "keyboard": "Clavier",
       "menu": "Menu pause",
-      "cubiqMenu": "Menu Cubiq",
+      "cubiqMenu": "Menu LightX",
       "emoteWheel": "Roue d’emotes",
       "chat": "Chat",
       "hotbarSwipe": "Barre d’action (toucher/glisser)",
@@ -7313,7 +7313,7 @@
     },
     "page": {
       "title": "Commandes tactiles",
-      "subtitle": "Dispositions de boutons pour l’app mobile Cubiq – à modifier ici ou en jeu",
+      "subtitle": "Dispositions de boutons pour l’app mobile LightX – à modifier ici ou en jeu",
       "importCode": "Coller un code",
       "importFile": "Importer un fichier",
       "edit": "Modifier",
@@ -7393,8 +7393,8 @@
   "remote": {
     "settings": {
       "title": "Télécommande depuis ton téléphone",
-      "intro": "Lance des jeux sur ce PC, vois ce qui tourne et installe des modpacks par code – depuis le Cubiq Launcher de ton téléphone. Les deux appareils doivent utiliser le même compte Cubiq. Rien ne se passe tant que tu ne l’actives pas ici.",
-      "needsCubiq": "La télécommande utilise les services Cubiq. Active-les d’abord.",
+      "intro": "Lance des jeux sur ce PC, vois ce qui tourne et installe des modpacks par code – depuis le LightX Launcher de ton téléphone. Les deux appareils doivent utiliser le même compte LightX. Rien ne se passe tant que tu ne l’actives pas ici.",
+      "needsCubiq": "La télécommande utilise les services LightX. Active-les d’abord.",
       "enabled": "Autoriser la télécommande",
       "enabledHint": "Désactivée par défaut. Tant qu’elle est active, ce PC envoie ses instances et ses tâches en cours à tes téléphones appairés.",
       "allowLaunch": "Lancer et arrêter des jeux",
@@ -7402,7 +7402,7 @@
       "allowInstall": "Installer des modpacks par code",
       "allowInstallHint": "Ton téléphone peut installer un modpack partagé (CBQ-XXXX-XXXX). Les packs avec leurs propres fichiers de mods demandent quand même ta confirmation ici.",
       "pairTitle": "Appairer un téléphone",
-      "pairSteps": "Sur ton téléphone, ouvre le Cubiq Launcher → « PC » et scanne ce QR code, ou saisis le code.",
+      "pairSteps": "Sur ton téléphone, ouvre le LightX Launcher → « PC » et scanne ce QR code, ou saisis le code.",
       "expiresIn": "Valable encore {time}",
       "expired": "Le code a expiré.",
       "newCode": "Nouveau code",
@@ -7419,7 +7419,7 @@
     },
     "pc": {
       "title": "PC",
-      "subtitle": "Contrôle le Cubiq Launcher de ton PC",
+      "subtitle": "Contrôle le LightX Launcher de ton PC",
       "pairAnother": "Appairer un autre PC",
       "pairTitle": "Appairer un PC",
       "pairIntro": "Sur ton PC, ouvre Paramètres → Télécommande et choisis « Appairer un téléphone ». Scanne ensuite le QR code ou saisis le code.",
@@ -7428,11 +7428,11 @@
       "codeLabel": "Code du PC",
       "pairing": "Appairage…",
       "pair": "Appairer",
-      "sameAccount": "Le téléphone et le PC doivent être connectés avec le même compte Cubiq.",
+      "sameAccount": "Le téléphone et le PC doivent être connectés avec le même compte LightX.",
       "invalidCode": "Saisis le code à 6 caractères du PC (p. ex. K7Q-2MX).",
       "paired": "Appairé avec {name}",
       "cameraDenied": "Pas d’accès à la caméra – autorise-le dans les réglages du téléphone ou saisis le code.",
-      "notAPairCode": "Ce QR code n’est pas un code d’appairage du Cubiq Launcher.",
+      "notAPairCode": "Ce QR code n’est pas un code d’appairage du LightX Launcher.",
       "scanFailed": "Le scan n’a pas fonctionné – saisis plutôt le code.",
       "launchSent": "Lancement de {name} sur {pc}…",
       "stopSent": "Arrêt de {name} sur {pc}…",
@@ -7482,7 +7482,7 @@
     "none": "Tous les mods sont maintenant compatibles.",
     "or": " ou ",
     "anyVersion": "toute version",
-    "inCubiqClient": "{name} (fourni avec le Cubiq Client)",
+    "inCubiqClient": "{name} (fourni avec le LightX Client)",
     "inBundle": "{name} (dans {bundle})",
     "text": {
       "game": "{name} {version} ne prend pas en charge Minecraft {present} (nécessite {required}).",
@@ -7519,7 +7519,7 @@
   },
   "featured": {
     "title": "Modpacks à la une",
-    "hint": "Choisis par l'équipe Cubiq",
+    "hint": "Choisis par l'équipe LightX",
     "more": "Plus de modpacks",
     "slideOf": "{n} sur {total}",
     "previous": "Modpack précédent",

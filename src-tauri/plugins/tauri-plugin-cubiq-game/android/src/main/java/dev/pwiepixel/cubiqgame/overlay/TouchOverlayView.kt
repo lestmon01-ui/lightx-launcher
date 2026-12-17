@@ -393,8 +393,8 @@ class TouchOverlayView(
         const val COLOR_FILL_DOWN = 0xFF1A2810.toInt()
         const val COLOR_BORDER = 0xFF283062.toInt()
         const val COLOR_TEXT = 0xFFF2F4FD.toInt()
-        const val COLOR_ACCENT = 0xFF71A330.toInt()
-        const val COLOR_ACCENT_LIGHT = 0xFF88BB45.toInt()
+        const val COLOR_ACCENT = 0xFF2CC8F2.toInt()
+        const val COLOR_ACCENT_LIGHT = 0xFF9465FF.toInt()
         const val COLOR_LAMP = 0xFFB4E46A.toInt()
         const val COLOR_KNOB = 0xFF1A2046.toInt()
         const val HANDLE_DP = 22f

@@ -142,7 +142,7 @@ function play(id: string) {
     <div data-tauri-drag-region class="dock-head" :class="expanded ? 'justify-between' : 'justify-center'">
       <NuxtLink to="/" class="dock-brand" :aria-label="t('nav.home')">
         <img src="/logo.png" alt="" class="pointer-events-none size-7 shrink-0" draggable="false" />
-        <span v-if="expanded" class="display truncate text-[15px] leading-none text-base-50">Cubiq <span class="font-medium text-base-400">Launcher</span></span>
+        <span v-if="expanded" class="display truncate text-[15px] leading-none text-base-50">LightX <span class="font-medium text-base-400">Launcher</span></span>
       </NuxtLink>
       <button
         v-if="expanded"
@@ -329,7 +329,7 @@ function play(id: string) {
   outline: 2px solid var(--color-primary-400);
   outline-offset: 1px;
 }
-/* Gewählt: eine grüne Fläche wie die Arme des Logos, Schrift und Symbol dunkel darauf. */
+/* Selected: a spectrum light flare, with dark text and icon on top. */
 .dock-item-on,
 .dock-item-on:hover {
   @apply bg-transparent;
@@ -337,10 +337,12 @@ function play(id: string) {
 }
 .dock-pick {
   @apply pointer-events-none absolute inset-0 rounded-xl bg-primary-500;
+  background-image: var(--gradient-spectrum);
   box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.22),
-    inset 0 -1px 0 rgb(0 0 0 / 0.14),
-    0 6px 18px -8px var(--glow-primary);
+    inset 0 1px 0 rgb(255 255 255 / 0.35),
+    inset 0 -1px 0 rgb(0 0 0 / 0.16),
+    0 6px 18px -8px var(--glow-primary),
+    0 6px 20px -10px var(--glow-violet);
 }
 .dock-dot {
   @apply relative inline-block size-2 shrink-0 rounded-full;

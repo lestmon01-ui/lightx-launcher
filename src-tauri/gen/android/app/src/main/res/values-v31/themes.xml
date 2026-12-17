@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Android 12+ system splash: obsidian background behind the adaptive icon. -->
+    <style name="Theme.lightx_launcher" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/lightx_obsidian</item>
+        <item name="android:windowSplashScreenBackground">@color/lightx_obsidian</item>
+        <item name="android:statusBarColor">@color/lightx_obsidian</item>
+        <item name="android:navigationBarColor">@color/lightx_obsidian</item>
+    </style>
+</resources>

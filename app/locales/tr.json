@@ -173,20 +173,20 @@
       "socialToasts": "Bildirimler: süre 3 ile 10 saniye arası, köşe üst/alt sol/sağ."
     },
     "cubiq": {
-      "offline": "Cubiq sunucusuna şu anda ulaşılamıyor.",
-      "disabled": "Cubiq hizmetleri kapalı (Ayarlar → Gizlilik).",
+      "offline": "LightX sunucusuna şu anda ulaşılamıyor.",
+      "disabled": "LightX hizmetleri kapalı (Ayarlar → Gizlilik).",
       "noAccount": "Lütfen önce “Hesaplar” bölümünden Minecraft hesabınla giriş yap.",
-      "badResponse": "Cubiq API beklenmeyen bir yanıt gönderdi.",
-      "banned": "Hesabın Cubiq hizmetlerinden yasaklandı.",
+      "badResponse": "LightX API beklenmeyen bir yanıt gönderdi.",
+      "banned": "Hesabın LightX hizmetlerinden yasaklandı.",
       "rateLimited": "Çok fazla istek – lütfen {seconds} sn sonra tekrar dene.",
       "notJoined": "Mojang girişi onaylamadı – lütfen daha sonra tekrar dene.",
       "challengeExpired": "Giriş çok uzun sürdü – lütfen tekrar dene.",
-      "sessionExpired": "Cubiq oturumunun süresi doldu – lütfen tekrar dene.",
+      "sessionExpired": "LightX oturumunun süresi doldu – lütfen tekrar dene.",
       "forbidden": "Bunu yapma iznin yok.",
-      "loginRejected": "Cubiq girişi reddedildi – lütfen daha sonra tekrar dene.",
-      "badChallenge": "Cubiq API geçersiz bir giriş sorgusu gönderdi.",
-      "badToken": "Cubiq API geçersiz bir token gönderdi.",
-      "wrongAccount": "Cubiq girişi başka bir hesaba ait.",
+      "loginRejected": "LightX girişi reddedildi – lütfen daha sonra tekrar dene.",
+      "badChallenge": "LightX API geçersiz bir giriş sorgusu gönderdi.",
+      "badToken": "LightX API geçersiz bir token gönderdi.",
+      "wrongAccount": "LightX girişi başka bir hesaba ait.",
       "mojangRejected": "Mojang girişi reddetti – lütfen “Hesaplar” bölümünden hesabına tekrar giriş yap.",
       "mojangRateLimited": "Mojang şu anda girişleri sınırlıyor – lütfen bir dakika sonra tekrar dene.",
       "mojangFailed": "Mojang ile giriş başarısız – lütfen daha sonra tekrar dene.",
@@ -198,7 +198,7 @@
       "invalid_code": "Bu kod geçersiz.",
       "code_expired": "Bu kodun süresi doldu.",
       "code_used_up": "Bu kod zaten çok fazla kullanıldı.",
-      "player_not_found": "Oyuncu bulunamadı – Cubiq Launcher'ı en az bir kez kullanmış olmalı.",
+      "player_not_found": "Oyuncu bulunamadı – LightX Launcher'ı en az bir kez kullanmış olmalı.",
       "cannot_target_self": "Bu sensin.",
       "blocked": "Bu oyuncuyu engelledin – önce engeli kaldır.",
       "already_friends": "Zaten arkadaşsınız.",
@@ -219,7 +219,7 @@
       "duplicate_cape": "Bu pelerini zaten yükledin.",
       "payload_too_large": "Dosya çok büyük.",
       "unsupported_media_type": "Bu dosya biçimi desteklenmiyor.",
-      "user_not_found": "Bu oyuncu Cubiq hizmetlerini hiç kullanmadı.",
+      "user_not_found": "Bu oyuncu LightX hizmetlerini hiç kullanmadı.",
       "builtin_cape": "Varsayılan pelerinler silinemez.",
       "cape_is_free": "Ücretsiz pelerinler için kod gerekmez.",
       "grant_not_found": "Bu oyuncuda bu pelerin yok.",
@@ -227,7 +227,7 @@
       "not_banned": "Bu oyuncu yasaklı değil.",
       "invalid_request": "İstek geçersizdi.",
       "not_found": "Bulunamadı.",
-      "rejected": "Cubiq API isteği reddetti.",
+      "rejected": "LightX API isteği reddetti.",
       "frame_time_required": "Hareketli pelerinler bir hıza ihtiyaç duyar.",
       "cape_not_approved": "Pelerini ekip onayladıktan sonra paylaşabilirsin.",
       "cape_not_shareable": "Yalnızca kendi yüklediğin pelerinler paylaşılabilir.",
@@ -263,7 +263,7 @@
       "invalid_image": "Resim bozuk.",
       "too_many_pending_attachments": "Gönderilmeyi bekleyen çok fazla resim var – önce öncekileri gönder.",
       "storage_quota": "Sohbet resimleri için depolama alanın dolu – birkaç eski resmi sil.",
-      "storage_full": "Cubiq sunucusu şu anda resim kabul etmiyor – lütfen daha sonra tekrar dene.",
+      "storage_full": "LightX sunucusu şu anda resim kabul etmiyor – lütfen daha sonra tekrar dene.",
       "already_reported": "Bunu zaten şikâyet ettin – inceliyoruz.",
       "too_many_open_reports": "Zaten çok sayıda açık şikâyetin var – lütfen incelemeyi bekle.",
       "not_reportable": "Bu şikâyet edilemez.",
@@ -282,7 +282,7 @@
       "room_full": "Bu dünya dolu.",
       "cannot_join_own_world": "Bu senin kendi dünyan.",
       "not_accepted": "Ev sahibi seni (henüz) içeri almadı.",
-      "hosting_unavailable": "Dünya paylaşımı şu anda Cubiq sunucusunda kullanılamıyor.",
+      "hosting_unavailable": "Dünya paylaşımı şu anda LightX sunucusunda kullanılamıyor.",
       "world_too_many_requests": "Bu dünya için bekleyen çok fazla istek var – daha sonra tekrar dene.",
       "sanctioned": "Bu, bir ceza nedeniyle hesabın için engellendi.",
       "sanction_not_found": "Bu ceza (artık) yok.",
@@ -307,7 +307,7 @@
       "application_closed": "Bu başvuru zaten kapandı.",
       "application_not_found": "Bu başvuru (artık) yok.",
       "event_inactive": "Bu etkinlik şu anda senin için açık değil.",
-      "push_unavailable": "Cubiq sunucusu şu anda anlık bildirim gönderemiyor.",
+      "push_unavailable": "LightX sunucusu şu anda anlık bildirim gönderemiyor.",
       "too_many_devices": "Hesabın için zaten 10 cihaz bildirim alıyor – önce birini kaldır.",
       "endpoint_not_allowed": "Push uygulamanın adresi kabul edilmiyor – push uygulamasında herkese açık bir sunucu seç.",
       "invalid_keys": "Bildirim anahtarları geçersiz – bildirimleri yeniden aç.",
@@ -316,7 +316,7 @@
       "project_not_found": "Bu proje Modrinth'te veya CurseForge'da yok.",
       "not_a_modpack": "Bu proje bir mod paketi değil.",
       "already_featured": "Bu mod paketi zaten öne çıkarılmış.",
-      "curseforge_unavailable": "CurseForge şu anda Cubiq sunucusunda kullanılamıyor.",
+      "curseforge_unavailable": "CurseForge şu anda LightX sunucusunda kullanılamıyor.",
       "upstream_failed": "Modrinth veya CurseForge şu anda yanıt vermiyor – lütfen daha sonra tekrar dene.",
       "invalid_window": "Zaman aralığı geçersiz: bitiş, başlangıçtan sonra olmalı.",
       "invalid_order": "Sıra uyuşmuyor – lütfen listeyi yeniden yükle.",
@@ -355,10 +355,10 @@
       "notConfigured": "Bu sürümde Microsoft ile giriş ayarlanmamış (CUBIQ_MSA_CLIENT_ID eksik)."
     },
     "clientModUpdate": {
-      "invalidVersion": "Geçersiz Cubiq Client sürümü",
-      "manifestUnreadable": "Cubiq Client manifesti okunamıyor",
-      "manifestWithoutVersion": "Cubiq Client manifestinde geçerli bir sürüm yok",
-      "missingChecksum": "Sağlama toplamı olmayan Cubiq Client derlemesi",
+      "invalidVersion": "Geçersiz LightX Client sürümü",
+      "manifestUnreadable": "LightX Client manifesti okunamıyor",
+      "manifestWithoutVersion": "LightX Client manifestinde geçerli bir sürüm yok",
+      "missingChecksum": "Sağlama toplamı olmayan LightX Client derlemesi",
       "signatureBadFormat": "Geçersiz imza (biçim)",
       "signatureBadKey": "Geçersiz imza (anahtar)",
       "signatureMismatch": "Geçersiz imza (doğrulama)",
@@ -696,7 +696,7 @@
       "invalidProject": "Ön ayarda geçersiz proje.",
       "tooManyItems": "Bir ön ayarda en fazla {max} öğe olabilir.",
       "notFound": "Bu ön ayar artık yok.",
-      "builtinReadOnly": "Cubiq ön ayarları değiştirilemez veya silinemez.",
+      "builtinReadOnly": "LightX ön ayarları değiştirilemez veya silinemez.",
       "tooMany": "{max} adetten fazla kendi ön ayarı desteklenmez.",
       "invalidOrder": "Sıralama ön ayar listesiyle uyuşmuyor.",
       "invalidFile": "Bu geçerli bir ön ayar dosyası değil.",
@@ -722,13 +722,13 @@
       "clipboardFailed": "Klip panoya kopyalanamadı."
     },
     "cubiqCapeImport": {
-      "unsupported": "“{name}” desteklenen bir resim değil (PNG, APNG, JPEG, WebP, GIF veya Cubiq Studio JSON).",
+      "unsupported": "“{name}” desteklenen bir resim değil (PNG, APNG, JPEG, WebP, GIF veya LightX Studio JSON).",
       "imageTooLarge": "“{name}” çok büyük. Görseller en fazla 4096×4096 piksel, GIF/APNG en fazla 2048×2048 olabilir; hazır pelerin şeritleri (kare başına 1024×512’ye kadar, 32 kare) 1024×16384’e kadar.",
       "broken": "“{name}” okunamadı.",
       "tooManyFiles": "Tek seferde en fazla {max} dosya seç.",
       "fileTooLarge": "“{name}” çok büyük (dosya başına en fazla 20 MB).",
       "totalTooLarge": "Dosyalar toplamda çok büyük (en fazla 64 MB).",
-      "studioInvalid": "“{name}” Cubiq Studio’dan bir pelerin dışa aktarımı değil.",
+      "studioInvalid": "“{name}” LightX Studio’dan bir pelerin dışa aktarımı değil.",
       "gifTooLong": "“{name}” çok fazla kareye sahip (en fazla {max})."
     },
     "files": {
@@ -777,9 +777,9 @@
     "hosting": {
       "invalidRoom": "Geçersiz dünya.",
       "invalidCode": "Katılma kodu 6 karakterdir, ör. K7Q-M2X.",
-      "needsClient": "Bu kurulum Cubiq Client olmadan başlıyor – paylaşılan dünyalara yalnızca Cubiq Client içeren bir oyun katılabilir.",
+      "needsClient": "Bu kurulum LightX Client olmadan başlıyor – paylaşılan dünyalara yalnızca LightX Client içeren bir oyun katılabilir.",
       "gameNotLinked": "Bu oyun başlatıcıya bağlı değil – kapat ve başlatıcıdan yeniden başlat.",
-      "clientTooOld": "Bu kurulumun Cubiq Client sürümü paylaşılan dünyalar için çok eski – güncellenmesi için bir kez normal başlat.",
+      "clientTooOld": "Bu kurulumun LightX Client sürümü paylaşılan dünyalar için çok eski – güncellenmesi için bir kez normal başlat.",
       "wrongInstance": "Bu dünya Minecraft {version} ({loader}) ile çalışıyor – uygun bir kurulum seç.",
       "trustRequired": "Bu modlar doğrudan sunucudan geliyor ve kontrol edilmedi. Bir mod çalıştırılabilir koddur – yalnızca sunucuya güveniyorsan kur. Önce \"Bu sunucuya güveniyorum\" kutusunu işaretle.",
       "hostFilesTooLarge": "Sunucudan gelen dosyalar çok büyük (en fazla 512 MB).",
@@ -827,7 +827,7 @@
     "shareLink": {
       "limit": "Zaten 50 paylaşılan resmin var – önce “Paylaştığım resimler” altında eski birini sil.",
       "dailyLimit": "Bugün zaten 20 resim paylaştın – yarın tekrar dene.",
-      "storageFull": "Cubiq sunucusunda şu an yer yok – lütfen daha sonra tekrar dene.",
+      "storageFull": "LightX sunucusunda şu an yer yok – lütfen daha sonra tekrar dene.",
       "notFound": "Bu paylaşılan resim yok (artık).",
       "invalidId": "Geçersiz bağlantı."
     },
@@ -842,7 +842,7 @@
       "invalidCode": "Bu geçerli bir modpack kodu değil (CBQ-XXXX-XXXX gibi).",
       "limit": "Zaten 10 modpack paylaşıyorsun – önce “Modpacklerim” altından birini sil.",
       "dailyLimit": "Bugün zaten 30 modpack yükledin – yarın tekrar dene.",
-      "storageFull": "Cubiq sunucusunda şu an yer yok – lütfen daha sonra tekrar dene.",
+      "storageFull": "LightX sunucusunda şu an yer yok – lütfen daha sonra tekrar dene.",
       "unchanged": "Son sürümden bu yana hiçbir şey değişmedi.",
       "invalidPack": "Sunucu modpack’i reddetti – geçerli bir Modrinth paketi değil.",
       "invalidPackReason": "Sunucu mod paketini reddetti: {reason}",
@@ -859,7 +859,7 @@
       "startFailed": "Minecraft Bedrock başlatılamadı."
     },
     "bisect": {
-      "tooFewMods": "Arama için en az iki etkin mod gerekir (Cubiq Client ve kütüphaneler hariç).",
+      "tooFewMods": "Arama için en az iki etkin mod gerekir (LightX Client ve kütüphaneler hariç).",
       "notRunning": "Bu kurulum için çalışan bir arama yok.",
       "staleRound": "Bu tur zaten yanıtlandı – lütfen yenile.",
       "applyFailed": "{count} mod değiştirilemedi. Oyun hâlâ çalışıyor mu?",
@@ -909,9 +909,9 @@
       "installerFailed": "Mod loader yükleyicisi başarısız oldu. İnternet bağlantını kontrol edip tekrar dene."
     },
     "serverRules": {
-      "manifestUnreadable": "Cubiq Server Rules manifestosu okunamıyor.",
-      "unavailable": "Cubiq Server Rules bu sunucu (Minecraft {version}) için mevcut değil – lütfen seçeneğin işaretini kaldır.",
-      "channelUnavailable": "Cubiq Server Rules şu an yüklenemedi – daha sonra tekrar dene veya seçeneğin işaretini kaldır."
+      "manifestUnreadable": "LightX Server Rules manifestosu okunamıyor.",
+      "unavailable": "LightX Server Rules bu sunucu (Minecraft {version}) için mevcut değil – lütfen seçeneğin işaretini kaldır.",
+      "channelUnavailable": "LightX Server Rules şu an yüklenemedi – daha sonra tekrar dene veya seçeneğin işaretini kaldır."
     },
     "localServer": {
       "notFound": "Bu sunucu (artık) yok.",
@@ -922,7 +922,7 @@
       "notRunning": "Sunucu çalışmıyor.",
       "stopTimeout": "Sunucu zamanında durmadı.",
       "stillRunning": "Lütfen önce sunucuyu durdur.",
-      "relayOff": "Önce “Cubiq Relay üzerinden” seçeneğini aç."
+      "relayOff": "Önce “LightX Relay üzerinden” seçeneğini aç."
     },
     "game": {
       "engineFailed": "Oyun motoru başlatılamadı.",
@@ -954,7 +954,7 @@
       "invalidCode": "Bu geçerli bir eşleştirme kodu değil (biçim: XXX-XXX).",
       "invalidCommand": "Bu komut geçersiz.",
       "deviceInvalid": "Bu cihaz artık uzaktan kumanda için kayıtlı değil – lütfen yeniden eşleştir.",
-      "wrongAccount": "Bilgisayar başka bir Cubiq hesabıyla oturum açmış – iki cihazda da aynı hesabı kullan.",
+      "wrongAccount": "Bilgisayar başka bir LightX hesabıyla oturum açmış – iki cihazda da aynı hesabı kullan.",
       "codeExpired": "Bu eşleştirme kodu (artık) yok – bilgisayarda yeni bir kod göster.",
       "pairingLimit": "Bu bilgisayarla zaten 10 telefon eşleştirildi – önce birini kaldır.",
       "peerNotFound": "Bu cihaz (artık) eşleştirilmiş değil.",
@@ -1195,7 +1195,7 @@
       "noInstance": "Henüz kurulum yok",
       "installed": "Yüklü: {version}",
       "updateTo": "Güncelle: {version}",
-      "modsBlocked": "Bu vanilla kurulumda Cubiq optimizasyonu kapalı ve mod yüklemiyor – kurulum ayarlarından aç veya mod yükleyicili bir kurulum seç.",
+      "modsBlocked": "Bu vanilla kurulumda LightX optimizasyonu kapalı ve mod yüklemiyor – kurulum ayarlarından aç veya mod yükleyicili bir kurulum seç.",
       "noVersion": "{version} ({loader}) için sürüm yok.",
       "switchVersion": "Sürümü değiştir",
       "otherVersion": "Başka bir sürüm seç"
@@ -1317,8 +1317,8 @@
       "updates": "Önce güncellemeler",
       "kind": "Türe göre"
     },
-    "boostOff": "Cubiq optimizasyonu kapalı – bu kurulum saf vanilla olarak başlar ve mod yüklemez.",
-    "boostOn": "Cubiq optimizasyonu: kurulum Fabric, Cubiq Client ve performans modlarıyla başlar.",
+    "boostOff": "LightX optimizasyonu kapalı – bu kurulum saf vanilla olarak başlar ve mod yüklemez.",
+    "boostOn": "LightX optimizasyonu: kurulum Fabric, LightX Client ve performans modlarıyla başlar.",
     "selection": {
       "selectAll": "Tümünü seç",
       "selected": "{n} seçildi | {n} seçildi",
@@ -1420,7 +1420,7 @@
       "unreachable": "Ulaşılamıyor",
       "join": "Katıl",
       "fastConnect": "Önceden çözüldü · {family} · {ms} ms",
-      "fastConnectHint": "Hızlı bağlanma: Launcher bu sunucuyu önceden çözdü ve en hızlı bağlantıyı ölçtü (bilinen adresler: {n}). Cubiq Client katılırken bunu kullanır."
+      "fastConnectHint": "Hızlı bağlanma: Launcher bu sunucuyu önceden çözdü ve en hızlı bağlantıyı ölçtü (bilinen adresler: {n}). LightX Client katılırken bunu kullanır."
     },
     "ping": {
       "test": "Ping testi",
@@ -1582,8 +1582,8 @@
       "latestStable": "En son kararlı",
       "currently": "(şu an {version})",
       "changeHint": "Değiştirdiğinde dünyalar ve ayarlar korunur; Modrinth veya CurseForge'dan yüklenen modlar sonra uyumlu sürümlere güncellenebilir. Dünyalar ilk başlatmada dönüştürülür – güvende olmak için önce kurulumu çoğalt.",
-      "boostTitle": "Cubiq optimizasyonu",
-      "boostDescription": "Kurulumu arka planda Fabric, Cubiq Client ve Sodium gibi performans modlarıyla çalıştırır – çok daha fazla FPS. Kapalı = saf vanilla.",
+      "boostTitle": "LightX optimizasyonu",
+      "boostDescription": "Kurulumu arka planda Fabric, LightX Client ve Sodium gibi performans modlarıyla çalıştırır – çok daha fazla FPS. Kapalı = saf vanilla.",
       "clientDescription": "FPS, CPS, tuş vuruşları ve ping içeren HUD, yakınlaştırma (V) ve tam parlaklık. Oyun içi menüyü Sağ Shift ile aç.",
       "maintenance": "Bakım",
       "repairTitle": "Onar",
@@ -1598,7 +1598,7 @@
       "tuningOn": "Açık",
       "tuningOff": "Kapalı",
       "fpsModeTitle": "Grafik modu",
-      "fpsModeDescription": "Cubiq Client'ın görüntü ayarlarını ve performans modlarını nasıl ayarladığı. Güzel görünümü korur ve yalnızca performans ayarlarını kullanır; Maks. FPS bulutları, yumuşak aydınlatmayı ve süslü yaprakları kapatır. Bir sonraki başlatmada uygulanır; kendi değişikliklerin kalır.",
+      "fpsModeDescription": "LightX Client'ın görüntü ayarlarını ve performans modlarını nasıl ayarladığı. Güzel görünümü korur ve yalnızca performans ayarlarını kullanır; Maks. FPS bulutları, yumuşak aydınlatmayı ve süslü yaprakları kapatır. Bir sonraki başlatmada uygulanır; kendi değişikliklerin kalır.",
       "fpsModePretty": "Güzel",
       "fpsModeMax": "Maks. FPS",
       "fpsModeUnset": "Oyunda seç"
@@ -1701,7 +1701,7 @@
     "tabs": {
       "pixel": "Piksel düzenleyici",
       "mc": "Eşyalar ve bloklar",
-      "cubiq": "Cubiq simgeleri",
+      "cubiq": "LightX simgeleri",
       "upload": "Kendi resmin"
     },
     "preview": {
@@ -1742,7 +1742,7 @@
       "exported": "PNG kaydedildi.",
       "palette": {
         "custom": "Özel renk",
-        "cubiq": "Cubiq renkleri",
+        "cubiq": "LightX renkleri",
         "mc": "Minecraft tarzı renkler",
         "recent": "Son kullanılanlar"
       },
@@ -1767,7 +1767,7 @@
       "more": "Daha fazla göster ({n})"
     },
     "cubiq": {
-      "search": "Cubiq simgelerinde ara …",
+      "search": "LightX simgelerinde ara …",
       "names": {
         "rocket": "Roket",
         "castle": "Kale",
@@ -1822,7 +1822,7 @@
       "palette": {
         "auto16": "Otomatik (16 renk)",
         "auto8": "Otomatik (8 renk)",
-        "cubiq": "Cubiq renkleri",
+        "cubiq": "LightX renkleri",
         "mc": "Minecraft tarzı renkler"
       },
       "apply": "Motif olarak kullan"
@@ -2171,7 +2171,7 @@
       "lowerMemory": "RAM’i {to} olarak ayarla",
       "useJava": "Java {major} kullan",
       "autoJava": "Java’yı otomatik seç",
-      "updateCubiqClient": "Cubiq Client’ı güncelle"
+      "updateCubiqClient": "LightX Client’ı güncelle"
     },
     "confirm": {
       "disable": "{name} devre dışı bırakılır (dosya .disabled uzantısı alır). Bunu istediğin zaman burada veya İçerik sekmesinde geri alabilirsin.",
@@ -2180,7 +2180,7 @@
       "memory": "Bu kurulumun belleği {from} değerinden {to} değerine değişir.",
       "java": "Java {major} gerekirse indirilir ve bu kurulum için ayarlanır.",
       "autoJava": "Bu kurulumun özel Java yolu kaldırılır – başlatıcı doğru Java sürümünü kendisi seçer.",
-      "updateCubiqClient": "Başlatıcı güncelleme kanalından en yeni Cubiq Client’ı alır ve bu kuruluma koyar.",
+      "updateCubiqClient": "Başlatıcı güncelleme kanalından en yeni LightX Client’ı alır ve bu kuruluma koyar.",
       "fixConflict": "Başlatıcı {name} için uyumlu bir sürüm arar ve değiştirir.",
       "repair": "Başlatıcı tüm oyun dosyalarını kontrol eder ve bozuk olanları yeniden indirir."
     },
@@ -2190,8 +2190,8 @@
       "memory": "Bellek {to} olarak ayarlandı",
       "java": "Java {major} artık bu kurulum için ayarlı",
       "autoJava": "Java artık otomatik seçiliyor",
-      "cubiqClient": "Cubiq Client {version} kuruldu – yeniden başlat.",
-      "cubiqClientNone": "Henüz daha yeni bir Cubiq Client yok. Şimdilik Essential’ı devre dışı bırak."
+      "cubiqClient": "LightX Client {version} kuruldu – yeniden başlat.",
+      "cubiqClientNone": "Henüz daha yeni bir LightX Client yok. Şimdilik Essential’ı devre dışı bırak."
     },
     "progress": {
       "java": "Java {major} ayarlanıyor …"
@@ -2203,8 +2203,8 @@
           "text": "Bu mod birleşiminin çöktüğü biliniyor."
         },
         "cubiqclient_essential": {
-          "title": "Cubiq Client {version}, Essential ile çakışıyor",
-          "text": "Cubiq Client {version} ve Essential (MixinExtras 0.5 ile) oyunun aynı kısmını – tek oyunculu sunucuyu – değiştirir ve bir dünya açılırken oyun çöker. Cubiq Client {fixed} bunu düzeltir: güncelle ya da şimdilik Essential’ı devre dışı bırak."
+          "title": "LightX Client {version}, Essential ile çakışıyor",
+          "text": "LightX Client {version} ve Essential (MixinExtras 0.5 ile) oyunun aynı kısmını – tek oyunculu sunucuyu – değiştirir ve bir dünya açılırken oyun çöker. LightX Client {fixed} bunu düzeltir: güncelle ya da şimdilik Essential’ı devre dışı bırak."
         },
         "sodium_optifine": {
           "title": "{name} ve OptiFine birlikte çalışmaz",
@@ -2441,9 +2441,9 @@
       "never": "Asla kopyalanmaz: giriş bilgileri, önbellekler, günlükler ve başlatıcının kendi dosyaları."
     },
     "notes": {
-      "clientModsSkipped": "İstemcinin yerleşik modları özgür değildir ve geride kalır – yerlerini Cubiq Client alır. Dünyaların, paketlerin, ayarların ve kendi modların kopyalanır.",
+      "clientModsSkipped": "İstemcinin yerleşik modları özgür değildir ve geride kalır – yerlerini LightX Client alır. Dünyaların, paketlerin, ayarların ve kendi modların kopyalanır.",
       "sharedGameDir": "Bu profil oyun klasörünü başka profillerle paylaşıyor – içindeki tüm dünyalar, paketler ve ayarlar kopyalanır.",
-      "loaderMapped": "Bu mod yükleyici Cubiq’de yok, bu yüzden kurulum Fabric kullanır. Bazı modların yerine başka mod gerekebilir.",
+      "loaderMapped": "Bu mod yükleyici LightX’de yok, bu yüzden kurulum Fabric kullanır. Bazı modların yerine başka mod gerekebilir.",
       "curseForgeDownloads": "Yazarın yalnızca CurseForge içinde sunduğu dosyaları sonra elle indirmen gerekir."
     }
   },
@@ -2467,8 +2467,8 @@
   "settings": {
     "title": "Ayarlar",
     "footer": {
-      "clientModUpdate": "Cubiq Client: güncelleme indirildi ({version})",
-      "clientModCurrent": "Cubiq Client: sürüm {version} (güncel)",
+      "clientModUpdate": "LightX Client: güncelleme indirildi ({version})",
+      "clientModCurrent": "LightX Client: sürüm {version} (güncel)",
       "updatesPackage": "Güncellemeler paket yöneticin üzerinden gelir",
       "updatesFlatpak": "Güncellemeler Flatpak üzerinden gelir",
       "updatesPortable": "Taşınabilir sürüm – güncellemeler indirme sayfasında"
@@ -2476,16 +2476,16 @@
     "appearance": {
       "look": {
         "title": "Tasarım",
-        "text": "Tüm görünümü değiştirir: arka plan sahnesi, renkler ve küçük ayrıntılar. Renk teması ve vurgu rengi senin ayarladığın gibi kalır; Cubiq Client tasarımı oyuna taşır.",
+        "text": "Tüm görünümü değiştirir: arka plan sahnesi, renkler ve küçük ayrıntılar. Renk teması ve vurgu rengi senin ayarladığın gibi kalır; LightX Client tasarımı oyuna taşır.",
         "choose": "{name} tasarımını kullan",
         "options": {
           "cubiq": {
-            "name": "Cubiq",
-            "text": "Hafif yeşil tonlu koyu yüzeyler ve Cubiq yeşili vurgular"
+            "name": "LightX",
+            "text": "Neredeyse siyah obsidyen cam, elektrik camgöbeği ve mor ışık huzmeleriyle"
           },
           "winter": {
             "name": "Kuzey Işıkları",
-            "text": "Yüzen karlı adaların üzerinde Cubiq yeşili kutup ışıkları"
+            "text": "Yüzen kar adaları üzerinde prizma ışığıyla kutup ışıkları"
           }
         }
       },
@@ -2501,7 +2501,7 @@
         "lapis": "Lapis",
         "amethyst": "Ametist",
         "ice": "Buz",
-        "cubiq": "Cubiq yeşili",
+        "cubiq": "Tayf",
         "amber": "Kehribar",
         "orange": "Turuncu"
       },
@@ -2524,7 +2524,7 @@
         "reduced": "Animasyonları azalt"
       },
       "startIntroTitle": "Başlangıç animasyonu",
-      "startIntroDescription": "Başlatıcı açılırken Cubiq logosu kısa bir süre görünür. Atlamak için tıklayın veya herhangi bir tuşa basın.",
+      "startIntroDescription": "Başlatıcı açılırken LightX logosu kısa bir süre görünür. Atlamak için tıklayın veya herhangi bir tuşa basın.",
       "startIntroReplay": "Şimdi oynat"
     },
     "features": {
@@ -2568,9 +2568,9 @@
       "logUploadTitle": "Günlük paylaşımına izin ver",
       "logUploadDescription": "“Günlüğü paylaş” oyun günlüğünü mclo.gs'e yükler – kimlik bilgileri ve kullanıcı adı önce gizlenir. Kapalıyken düğme çalışmaz.",
       "discordTitle": "Discord durumunu göster",
-      "discordDescription": "Discord profilin “Cubiq Launcher oynuyor” gösterir – oynarken Minecraft sürümünü, mod yükleyiciyi ve oyun süresini de. Asla sunucu adresleri, kurulum veya oyuncu adları gösterilmez. Başlatıcı yalnızca bu bilgisayardaki Discord uygulamasıyla konuşur.",
+      "discordDescription": "Discord profilin “LightX Launcher oynuyor” gösterir – oynarken Minecraft sürümünü, mod yükleyiciyi ve oyun süresini de. Asla sunucu adresleri, kurulum veya oyuncu adları gösterilmez. Başlatıcı yalnızca bu bilgisayardaki Discord uygulamasıyla konuşur.",
       "telemetryTitle": "Telemetri",
-      "telemetryDescription": "Cubiq Launcher hiçbir kullanım veya çökme verisi toplamaz. Açılacak bir şey yok."
+      "telemetryDescription": "LightX Launcher hiçbir kullanım veya çökme verisi toplamaz. Açılacak bir şey yok."
     },
     "defaults": {
       "title": "Tüm kurulumlar için varsayılanlar",
@@ -2731,8 +2731,8 @@
       "folderReset": "Varsayılanı kullan",
       "limitTitle": "Alan sınırı",
       "limitDescription": "Bu boyutun üstünde en eski klipler geri dönüşüm kutusuna gider.",
-      "keysTitle": "Oyundaki tuşlar (Cubiq Client)",
-      "keysText": "F9 klip kaydeder, F10 kaydı başlatıp durdurur. Minecraft kontrollerinde “Cubiq Client” altından değiştir.",
+      "keysTitle": "Oyundaki tuşlar (LightX Client)",
+      "keysText": "F9 klip kaydeder, F10 kaydı başlatıp durdurur. Minecraft kontrollerinde “LightX Client” altından değiştir.",
       "privacy": "Hiçbir şey bilgisayarından çıkmaz: yükleme yok, hesap yok; kaydedici yalnızca bu launcher’dan bir oyun açıkken çalışır."
     },
     "notifications": {
@@ -2770,7 +2770,7 @@
         "achievements": "Açılan başarımlar"
       },
       "preview": "Test bildirimi göster",
-      "previewTitle": "Cubiq Launcher",
+      "previewTitle": "LightX Launcher",
       "previewBody": "Bildirimler böyle görünür."
     },
     "bigPicture": {
@@ -2794,7 +2794,7 @@
       "enabled": "Bu telefonda bildirimler",
       "enabledHint": "Uygulama açıkken her şeyi doğrudan uygulamada görürsün.",
       "allow": "Bildirimlere izin ver",
-      "permissionHint": "Bir soru çıkmazsa sistem ayarlarından Cubiq Launcher bildirimlerine izin ver.",
+      "permissionHint": "Bir soru çıkmazsa sistem ayarlarından LightX Launcher bildirimlerine izin ver.",
       "ntfyFdroid": "ntfy'yi F-Droid'den al",
       "ntfyPlay": "ntfy'yi Google Play'den al",
       "afterInstall": "Kurduktan sonra bu sayfayı tekrar aç – uygulama ntfy'ye kendisi bağlanır.",
@@ -2804,10 +2804,10 @@
       "useDistributor": "{name} kullan",
       "state": {
         "off": "Bu telefonda bildirimler kapalı.",
-        "signedOut": "Bildirim almak için Minecraft hesabınla giriş yap ve Cubiq hizmetlerini aç.",
-        "permission": "Cubiq Launcher'ın henüz bildirim gösterme izni yok.",
+        "signedOut": "Bildirim almak için Minecraft hesabınla giriş yap ve LightX hizmetlerini aç.",
+        "permission": "LightX Launcher'ın henüz bildirim gösterme izni yok.",
         "noDistributor": "Google hizmetleri olmadan Android, anlık bildirimleri ntfy gibi bir UnifiedPush uygulamasıyla iletir. Bir tane kur – bir dakika sürer ve başka uygulamalara da yarar.",
-        "chooseDistributor": "Birden fazla push uygulaman var. Cubiq bildirimlerini iletecek olanı seç:",
+        "chooseDistributor": "Birden fazla push uygulaman var. LightX bildirimlerini iletecek olanı seç:",
         "waiting": "Push uygulaması bekleniyor …",
         "waitingFor": "{name} bekleniyor …",
         "registered": "Etkin – {name} üzerinden iletiliyor.",
@@ -2832,7 +2832,7 @@
       "previewTitle": "Mesaj metnini göster",
       "previewHint": "Sohbet bildirimleri mesajın başını ve grup adını gösterir. Kapalı: yalnızca gönderen ve “Yeni mesaj”.",
       "whilePlayingTitle": "PC'de oynarken de",
-      "whilePlayingHint": "Kapalı: PC'de Cubiq Client ile oynarken telefonda bildirim yok – orada oyun gösterir.",
+      "whilePlayingHint": "Kapalı: PC'de LightX Client ile oynarken telefonda bildirim yok – orada oyun gösterir.",
       "devicesTitle": "Bildirim alan cihazlar",
       "thisDevice": "Bu telefon",
       "kindUnifiedpush": "{host} üzerinden push",
@@ -2944,7 +2944,7 @@
     "previewLabel": "Önizleme ve taslak",
     "previewHint": "Döndürmek için sürükle · Yakınlaştırmak için kaydır",
     "unapplied": "Uygulanmadı",
-    "endCubiqPreview": "Cubiq önizlemesini bitir",
+    "endCubiqPreview": "LightX önizlemesini bitir",
     "endHeadPreview": "Kozmetik önizlemesini bitir",
     "animation": {
       "walk": "Yürü",
@@ -3010,7 +3010,7 @@
       "showBody": "Tüm vücudu göster",
       "resetCamera": "Kamerayı sıfırla"
     },
-    "cubiqCape": "Cubiq pelerini",
+    "cubiqCape": "LightX pelerini",
     "headCosmetic": "Kafa kozmetiği",
     "import": {
       "fromFiles": "Dosya seç",
@@ -3092,7 +3092,7 @@
     "defaultsFrom": "Minecraft {version} sürümünden",
     "defaultsMissing": "Tüm varsayılan skinler arasından seçmek için herhangi bir Minecraft sürümü kur.",
     "packsSource": "minecraft.net’ten ücretsiz skinler",
-    "redeemNeedsCubiq": "Kod kullanmak için Cubiq hizmetleri gerekir – Ayarlar → Gizlilik bölümünden aç."
+    "redeemNeedsCubiq": "Kod kullanmak için LightX hizmetleri gerekir – Ayarlar → Gizlilik bölümünden aç."
   },
   "validation": {
     "invalidCharacters": "Geçersiz karakterler içeriyor",
@@ -3357,10 +3357,10 @@
     "restartToUpdate": "Güncellemek için yeniden başlat",
     "installing": "Güncelleniyor …",
     "retry": "Güncellemeyi yeniden dene",
-    "downloading": "Cubiq Launcher {version} indiriliyor … %{percent}",
+    "downloading": "LightX Launcher {version} indiriliyor … %{percent}",
     "failed": "Güncelleme başarısız: {reason}",
-    "ready": "Cubiq Launcher {version} hazır.",
-    "readyRunning": "Cubiq Launcher {version} hazır. Çalışan oyunlar çalışmaya devam eder.",
+    "ready": "LightX Launcher {version} hazır.",
+    "readyRunning": "LightX Launcher {version} hazır. Çalışan oyunlar çalışmaya devam eder.",
     "downloadInstaller": "Yükleyiciyi indir",
     "splash": "Güncelleniyor – birazdan yeniden başlatılıyor …",
     "availableExternal": "{version} güncellemesi mevcut",
@@ -3387,7 +3387,7 @@
       "noAccounts": "Hesap yok – demo modu",
       "sameAccount": "Bu hesapla zaten oynanıyor. Sunucular genellikle aynı hesabı iki kez kabul etmez.",
       "worldHint": "İki oyun da aynı kayıt klasörünü kullanır. Aynı tek kişilik dünyayı ikisinde birden açma – dünya bozulabilir.",
-      "noLink": "İkinci oyun Cubiq Link özellikleri olmadan çalışır (klipler, çevrimiçi durum) – bunlar ilkinde kalır.",
+      "noLink": "İkinci oyun LightX Link özellikleri olmadan çalışır (klipler, çevrimiçi durum) – bunlar ilkinde kalır.",
       "start": "Başlat",
       "unknownAccount": "Bilinmeyen hesap"
     },
@@ -3474,8 +3474,8 @@
     "readPatchNotes": "Yama notlarını oku",
     "openInBrowser": "Tarayıcıda aç",
     "launcherReleased": "{title} çıktı",
-    "sourceCubiq": "Cubiq Haberleri",
-    "cubiqTeam": "Cubiq Ekibi",
+    "sourceCubiq": "LightX Haberleri",
+    "cubiqTeam": "LightX Ekibi",
     "onlyEnglish": "Bu yazı yalnızca İngilizce olarak mevcut."
   },
   "game": {
@@ -3535,7 +3535,7 @@
     }
   },
   "cubiq": {
-    "invalidData": "Cubiq verileri geçersiz.",
+    "invalidData": "LightX verileri geçersiz.",
     "validation": {
       "playerName": "Minecraft adları 1–16 karakterlidir (A–Z, 0–9, _).",
       "target": "Lütfen bir Minecraft adı gir (1–16 karakter: A–Z, 0–9, _).",
@@ -3577,14 +3577,14 @@
   },
   "cubiqGate": {
     "consent": {
-      "title": "Cubiq hizmetleri kapalı",
-      "friends": "Arkadaş listeni göstermek için launcher Cubiq sunucusuna giriş yapar. Bu yalnızca sen onay verdikten sonra olur.",
-      "capes": "Cubiq pelerinlerini göstermek için launcher Cubiq sunucusuna giriş yapar. Bu yalnızca sen onay verdikten sonra olur.",
+      "title": "LightX hizmetleri kapalı",
+      "friends": "Arkadaş listeni göstermek için launcher LightX sunucusuna giriş yapar. Bu yalnızca sen onay verdikten sonra olur.",
+      "capes": "LightX pelerinlerini göstermek için launcher LightX sunucusuna giriş yapar. Bu yalnızca sen onay verdikten sonra olur.",
       "button": "Daha fazla bilgi ve aç",
-      "shares": "Ekran görüntülerini bağlantı olarak paylaşmak için başlatıcı Cubiq sunucusuna giriş yapar. Bu yalnızca onay verdiğinde olur.",
-      "achievements": "Başarımlarını göstermek için launcher Cubiq sunucusuna giriş yapar. Bu yalnızca onay verdiğinde olur.",
-      "cosmetics": "Cubiq kozmetiklerini göstermek için launcher Cubiq sunucusuna giriş yapar. Bu yalnızca sen onay verdikten sonra olur.",
-      "remote": "Bilgisayarını bu telefondan kontrol etmek için başlatıcı Cubiq sunucusunda oturum açar. Bu yalnızca sen onay verdikten sonra olur."
+      "shares": "Ekran görüntülerini bağlantı olarak paylaşmak için başlatıcı LightX sunucusuna giriş yapar. Bu yalnızca onay verdiğinde olur.",
+      "achievements": "Başarımlarını göstermek için launcher LightX sunucusuna giriş yapar. Bu yalnızca onay verdiğinde olur.",
+      "cosmetics": "LightX kozmetiklerini göstermek için launcher LightX sunucusuna giriş yapar. Bu yalnızca sen onay verdikten sonra olur.",
+      "remote": "Bilgisayarını bu telefondan kontrol etmek için başlatıcı LightX sunucusunda oturum açar. Bu yalnızca sen onay verdikten sonra olur."
     },
     "account": {
       "title": "Giriş yapılmış hesap yok",
@@ -3592,18 +3592,18 @@
       "button": "Hesaplara git"
     },
     "banned": {
-      "title": "Hesabın Cubiq hizmetlerinden yasaklandı",
+      "title": "Hesabın LightX hizmetlerinden yasaklandı",
       "text": "Bu yüzden pelerinler ve arkadaşlar kullanılamıyor."
     },
     "unavailable": {
       "title": "Çevrim içi özellikler kullanılamıyor",
-      "text": "Cubiq Launcher'ın bu sürümü bir Cubiq sunucusuna bağlı değil; bu yüzden arkadaşlar, sohbet, pelerinler ve diğer çevrim içi özellikler kapalı. Geri kalan her şey her zamanki gibi çalışır."
+      "text": "LightX Launcher'ın bu sürümü bir LightX sunucusuna bağlı değil; bu yüzden arkadaşlar, sohbet, pelerinler ve diğer çevrim içi özellikler kapalı. Geri kalan her şey her zamanki gibi çalışır."
     }
   },
   "cubiqConsent": {
-    "title": "Cubiq hizmetleri kullanılsın mı?",
-    "intro": "Cubiq hizmetleriyle {capes} ve çevrimiçi durumlu bir {friendsList} elde edersin, ayrıca arkadaşlarının sunucusuna katılabilirsin. Bunun için launcher, Minecraft hesabınla Cubiq sunucusuna ({host}) giriş yapar – tıpkı bir Minecraft sunucusuna katılmak gibi. Sunucu şifreni veya Minecraft token'ını asla almaz.",
-    "capes": "Cubiq pelerinleri",
+    "title": "LightX hizmetleri kullanılsın mı?",
+    "intro": "LightX hizmetleriyle {capes} ve çevrimiçi durumlu bir {friendsList} elde edersin, ayrıca arkadaşlarının sunucusuna katılabilirsin. Bunun için launcher, Minecraft hesabınla LightX sunucusuna ({host}) giriş yapar – tıpkı bir Minecraft sunucusuna katılmak gibi. Sunucu şifreni veya Minecraft token'ını asla almaz.",
+    "capes": "LightX pelerinleri",
     "friendsList": "arkadaş listesi",
     "storedTitle": "Neler saklanır",
     "stored": {
@@ -3612,42 +3612,42 @@
       "friends": "arkadaşlar, istekler ve engellemeler",
       "chat": "sohbet mesajları, gönderdiğin resimler ve şikâyetler – silinene kadar sunucuda şifreli saklanır; şikâyet edilen içerik moderasyon için tutulur",
       "settings": "gizlilik ayarların ve zaman damgaları (giriş, oluşturma)",
-      "sync": "eşitleme açıksa: kendi skinlerin (görseller ve adlar), kendi hazır ayarların ile temanı, vurgu rengini ve dilini – tüm bilgisayarlarında aynı olsunlar diye; Cubiq Client da modüllerini, HUD düzenlerini ve tuşlarını aynı şekilde eşitler (Cubiq menüsündeki anahtar)",
+      "sync": "eşitleme açıksa: kendi skinlerin (görseller ve adlar), kendi hazır ayarların ile temanı, vurgu rengini ve dilini – tüm bilgisayarlarında aynı olsunlar diye; LightX Client da modüllerini, HUD düzenlerini ve tuşlarını aynı şekilde eşitler (LightX menüsündeki anahtar)",
       "presence": "çevrimiçi durumun (launcher açık / oyunda, sürüm ve istersen sunucu) – yalnızca bellekte tutulur, 3 dakika sonra sona erer",
       "shares": "bağlantı olarak paylaştığın ekran görüntüleri – bağlantıya sahip herkese açık, 30 gün sonra otomatik silinir"
     },
-    "footer": "Hizmetleri istediğin zaman {path} bölümünden kapatabilir ve tüm Cubiq verilerini orada silebilirsin. Onayın olmadan launcher Cubiq sunucusuna hiçbir şey göndermez.",
+    "footer": "Hizmetleri istediğin zaman {path} bölümünden kapatabilir ve tüm LightX verilerini orada silebilirsin. Onayın olmadan launcher LightX sunucusuna hiçbir şey göndermez.",
     "settingsPath": "Ayarlar → Gizlilik",
     "readPolicy": "Gizlilik politikasını oku",
     "decline": "Hayır, teşekkürler",
     "wait": "Bir saniye …",
-    "accept": "Cubiq hizmetlerini kullan",
-    "enabled": "Cubiq hizmetleri açık."
+    "accept": "LightX hizmetlerini kullan",
+    "enabled": "LightX hizmetleri açık."
   },
   "cubiqPrivacy": {
-    "heading": "Cubiq hizmetleri",
-    "intro": "Cubiq sunucusu üzerinden pelerinler, arkadaşlar ve çevrimiçi durum.",
+    "heading": "LightX hizmetleri",
+    "intro": "LightX sunucusu üzerinden pelerinler, arkadaşlar ve çevrimiçi durum.",
     "whatStored": "Neler saklanır?",
     "services": {
-      "title": "Cubiq hizmetlerini kullan",
-      "description": "Kapalı = launcher Cubiq sunucusuna hiçbir şey göndermez ve oradan çıkış yapmanı sağlar. Cubiq Client da oyunda hizmetleri kullanmaz."
+      "title": "LightX hizmetlerini kullan",
+      "description": "Kapalı = launcher LightX sunucusuna hiçbir şey göndermez ve oradan çıkış yapmanı sağlar. LightX Client da oyunda hizmetleri kullanmaz."
     },
     "sync": {
-      "title": "Cubiq hesabıyla eşitle",
-      "description": "Kendi skinlerini („Skinlerim“), kendi hazır ayarlarını, temayı, vurgu rengini ve dili bu Minecraft hesabını kullandığın tüm bilgisayarlarda aynı tutar. Java ve bellek ayarları bu bilgisayarda kalır. Cubiq Client kendi ayarlarını (modüller, HUD, tuşlar) Cubiq menüsündeki kendi anahtarıyla eşitler."
+      "title": "LightX hesabıyla eşitle",
+      "description": "Kendi skinlerini („Skinlerim“), kendi hazır ayarlarını, temayı, vurgu rengini ve dili bu Minecraft hesabını kullandığın tüm bilgisayarlarda aynı tutar. Java ve bellek ayarları bu bilgisayarda kalır. LightX Client kendi ayarlarını (modüller, HUD, tuşlar) LightX menüsündeki kendi anahtarıyla eşitler."
     },
-    "turnedOff": "Cubiq hizmetleri kapatıldı – launcher artık Cubiq sunucusuna hiçbir şey göndermiyor.",
+    "turnedOff": "LightX hizmetleri kapatıldı – launcher artık LightX sunucusuna hiçbir şey göndermiyor.",
     "noAccount": "Bu ayarları değiştirmek için bir Minecraft hesabıyla giriş yap.",
-    "offline": "Cubiq sunucusuna şu anda ulaşılamıyor.",
+    "offline": "LightX sunucusuna şu anda ulaşılamıyor.",
     "loading": "Ayarlar yükleniyor …",
     "perAccount": "Geçerli hesap: {name} – her hesabın kendi ayarları vardır.",
     "badge": {
-      "title": "Cubiq rozetini göster",
-      "description": "Cubiq ile oynarken aynı oyundaki diğer Cubiq oyuncuları adının yanında rozeti görür."
+      "title": "LightX rozetini göster",
+      "description": "LightX ile oynarken aynı oyundaki diğer LightX oyuncuları adının yanında rozeti görür."
     },
     "cape": {
       "title": "Pelerin başkalarına görünür",
-      "description": "Kapalı = Cubiq pelerinini yalnızca sen görebilirsin."
+      "description": "Kapalı = LightX pelerinini yalnızca sen görebilirsin."
     },
     "presence": {
       "title": "Çevrimiçi durum",
@@ -3661,13 +3661,13 @@
       "description": "Arkadaşlar hangi sunucuda oynadığını görebilir ve sana katılabilir."
     },
     "delete": {
-      "title": "Tüm Cubiq verilerini sil",
-      "description": "Cubiq hesabını pelerinler, yüklemeler, kodlar, arkadaşlar, çevrimiçi durum ve eşitlenen skinler, hazır ayarlar ve ayarlarla birlikte sunucudan hemen siler. Sonrasında Cubiq hizmetleri kapatılır. Bu bilgisayardaki skinler ve hazır ayarlar kalır.",
-      "button": "Tüm Cubiq verilerini sil …",
+      "title": "Tüm LightX verilerini sil",
+      "description": "LightX hesabını pelerinler, yüklemeler, kodlar, arkadaşlar, çevrimiçi durum ve eşitlenen skinler, hazır ayarlar ve ayarlarla birlikte sunucudan hemen siler. Sonrasında LightX hizmetleri kapatılır. Bu bilgisayardaki skinler ve hazır ayarlar kalır.",
+      "button": "Tüm LightX verilerini sil …",
       "confirm": "{name} hesabındaki her şey gerçekten silinsin mi? Açılan pelerinler ve arkadaşlar gidecek – bu geri alınamaz.",
       "deleting": "Siliniyor …",
       "confirmButton": "Evet, kalıcı olarak sil",
-      "done": "Bu hesabın tüm Cubiq verileri silindi. Cubiq hizmetleri artık kapalı."
+      "done": "Bu hesabın tüm LightX verileri silindi. LightX hizmetleri artık kapalı."
     },
     "chat": {
       "heading": "Sohbet",
@@ -3681,30 +3681,30 @@
     }
   },
   "cubiqSync": {
-    "syncing": "Cubiq hesabınla eşitleniyor …",
-    "offline": "Cubiq hesabına şu an ulaşılamıyor – eşitleme daha sonra yapılacak",
-    "synced": "Cubiq hesabınla eşitlendi · {time}",
-    "pending": "Birazdan Cubiq hesabınla eşitlenecek"
+    "syncing": "LightX hesabınla eşitleniyor …",
+    "offline": "LightX hesabına şu an ulaşılamıyor – eşitleme daha sonra yapılacak",
+    "synced": "LightX hesabınla eşitlendi · {time}",
+    "pending": "Birazdan LightX hesabınla eşitlenecek"
   },
   "capes": {
-    "title": "Cubiq pelerinleri",
+    "title": "LightX pelerinleri",
     "wearing": "Giyilen: {name}",
     "redeem": "Kod kullan",
     "upload": "Kendi pelerinini yükle",
-    "intro": "Cubiq pelerinleri Mojang pelerinlerinden ayrıdır: Cubiq Client ile oynayan herkes onları görebilir. Mojang pelerinini yukarıda değiştirirsin – ikisi ayrı kalır.",
-    "offline": "Cubiq sunucusuna şu anda ulaşılamıyor.",
+    "intro": "LightX pelerinleri Mojang pelerinlerinden ayrıdır: LightX Client ile oynayan herkes onları görebilir. Mojang pelerinini yukarıda değiştirirsin – ikisi ayrı kalır.",
+    "offline": "LightX sunucusuna şu anda ulaşılamıyor.",
     "tryOn": "Dene: {name}",
     "tryOnLocked": "{name} – hâlâ kilitli (yine de deneyebilirsin)",
     "locked": "kilitli",
     "animated": "animasyonlu",
     "worn": "giyiliyor",
-    "empty": "Şu anda Cubiq pelerini yok.",
+    "empty": "Şu anda LightX pelerini yok.",
     "selected": {
       "pending": "Ekip onayı bekleniyor – o zamana kadar yalnızca sen görebilirsin.",
       "rejected": "Reddedildi.",
       "rejectedReason": "Reddedildi: {reason}.",
       "lockedCode": "Kilitli – bir kodla açılabilir.",
-      "lockedTeam": "Kilitli – yalnızca Cubiq ekibi için veya kodla.",
+      "lockedTeam": "Kilitli – yalnızca LightX ekibi için veya kodla.",
       "event": "Halloween senin için açıkken ücretsiz. Sonra pelerin sende kalır.",
       "active": "Bu pelerini giyiyorsun.",
       "free": "Serbestçe kullanılabilir – başkaları görsün diye giy.",
@@ -3733,7 +3733,7 @@
     },
     "toasts": {
       "worn": "Giyildi: “{name}”",
-      "removed": "Cubiq pelerini çıkarıldı",
+      "removed": "LightX pelerini çıkarıldı",
       "alreadyOwned": "“{name}” zaten sendeydi.",
       "unlocked": "“{name}” açıldı!",
       "uploaded": "Yüklendi – pelerinin onay bekliyor.",
@@ -3750,7 +3750,7 @@
         "gif": "Animasyonlu GIF veya APNG – kareleri alınır",
         "frames": "Aynı anda birden çok görsel – ad sırasına göre kare olur",
         "sheet": "Hazır bir pelerin dokusu veya sprite sayfası (kareler alt alta)",
-        "studio": "Cubiq Studio dışa aktarımları – PNG’yi .json dosyasıyla birlikte seç",
+        "studio": "LightX Studio dışa aktarımları – PNG’yi .json dosyasıyla birlikte seç",
         "choose": "Dosya seç",
         "loading": "Yükleniyor …"
       },
@@ -3941,11 +3941,11 @@
     },
     "hatDialog": {
       "title": "“{name}” açıldı!",
-      "text": "Şimdi takmak ister misin? Cubiq Client’ta başında görürsün (üçüncü şahıs), diğer Cubiq oyuncuları da görür.",
+      "text": "Şimdi takmak ister misin? LightX Client’ta başında görürsün (üçüncü şahıs), diğer LightX oyuncuları da görür.",
       "wear": "Tak",
       "later": "Sonra",
-      "textPet": "Şimdi yanına alalım mı? Cubiq Client’ta yanında yürür, diğer Cubiq oyuncuları da görür.",
-      "textOther": "Şimdi takalım mı? Cubiq Client’ta (üçüncü şahıs) görürsün, diğer Cubiq oyuncuları da."
+      "textPet": "Şimdi yanına alalım mı? LightX Client’ta yanında yürür, diğer LightX oyuncuları da görür.",
+      "textOther": "Şimdi takalım mı? LightX Client’ta (üçüncü şahıs) görürsün, diğer LightX oyuncuları da."
     },
     "filter": {
       "search": "Pelerinleri ada göre ara",
@@ -3985,15 +3985,15 @@
         "upload": "Oyuncu yüklemesi",
         "event": "Etkinlik pelerini",
         "code": "Kodlu pelerin (çekilişler, ortaklar)",
-        "team": "Cubiq ekibi pelerini",
-        "free": "Herkes için Cubiq pelerini",
-        "other": "Cubiq pelerini"
+        "team": "LightX ekibi pelerini",
+        "free": "Herkes için LightX pelerini",
+        "other": "LightX pelerini"
       }
     }
   },
   "headCosmetics": {
     "title": "Kafa kozmetikleri",
-    "intro": "Başın için 3D eşyalar – Cubiq Client kullanan herkes görür. Yukarıdaki önizlemede denemek için birine tıkla.",
+    "intro": "Başın için 3D eşyalar – LightX Client kullanan herkes görür. Yukarıdaki önizlemede denemek için birine tıkla.",
     "wearing": "Takılı: {name}",
     "worn": "Takılı",
     "locked": "Kilitli",
@@ -4001,21 +4001,21 @@
     "glows": "Parlar",
     "tryOn": "Dene: {name}",
     "tryOnLocked": "Dene: {name} (kilitli)",
-    "offline": "Cubiq sunucusuna şu anda ulaşılamıyor.",
+    "offline": "LightX sunucusuna şu anda ulaşılamıyor.",
     "previewFailed": "Bu eşyanın 3D önizlemesi yüklenemedi.",
     "how": {
       "title": "Nasıl alınır",
       "code": "Bir kod kullan – örneğin etkinliklerde ve çekilişlerde dağıtılır.",
       "achievement": "“{name}” başarımını aç.",
       "achievementAny": "İlgili başarımı aç.",
-      "team": "Yalnızca Cubiq ekibi için.",
+      "team": "Yalnızca LightX ekibi için.",
       "event": "Etkinlik senin için açıkken ücretsiz. Sonra sende kalır.",
       "eventEnded": "Etkinlik bitti – bu parça şu anda ücretsiz değil.",
       "other": "Şu anda mevcut değil."
     },
     "selected": {
       "owned": "Açıldı – başkalarının oyunda görmesi için tak.",
-      "worn": "Başında – Cubiq Client kullanan herkes görür.",
+      "worn": "Başında – LightX Client kullanan herkes görür.",
       "noPreview": "3D önizleme yalnızca oyunda var."
     },
     "actions": {
@@ -4034,7 +4034,7 @@
       "title": "Yoldaşlar",
       "intro": "Başının etrafında uçar. Önizleme yoldaşı ve pelerini birlikte gösterir.",
       "wearing": "Yoldaş: {name}",
-      "selectedWorn": "Seninle uçuyor – Cubiq Client kullanan herkes görür.",
+      "selectedWorn": "Seninle uçuyor – LightX Client kullanan herkes görür.",
       "toasts": {
         "on": "“{name}” seninle uçuyor",
         "off": "Yoldaş çıkarıldı"
@@ -4042,10 +4042,10 @@
     },
     "pet": {
       "title": "Yerdeki yoldaşlar",
-      "intro": "Yanında yürür – Cubiq Client kullanan herkes onu görür. Önizleme onu karakterinin yanında gösterir.",
+      "intro": "Yanında yürür – LightX Client kullanan herkes onu görür. Önizleme onu karakterinin yanında gösterir.",
       "creatorHint": "Creator evcil hayvanı: hayranlar onu creator'ın kodlarıyla alır, creator'ın kendisi hayran sayısına göre daha fazlasıyla dolaşır (10'dan itibaren iki, 100'den üç, 1000'den dört).",
       "wearing": "Yanında: {name}",
-      "selectedWorn": "Yanında yürür – Cubiq Client kullanan herkes onu görür.",
+      "selectedWorn": "Yanında yürür – LightX Client kullanan herkes onu görür.",
       "toasts": {
         "on": "“{name}” artık yanında yürüyor",
         "off": "Yerdeki yoldaş gönderildi"
@@ -4119,7 +4119,7 @@
       "share": "Paylaş",
       "sharing": "Paylaşılıyor…",
       "allHaveIt": "Tüm arkadaşlarında bu pelerin ya da onun için bir teklif zaten var.",
-      "noFriends": "Henüz Cubiq arkadaşın yok.",
+      "noFriends": "Henüz LightX arkadaşın yok.",
       "full": "Bu pelerin zaten en fazla {limit} oyuncuyla paylaşıldı.",
       "holders": "Paylaşılanlar",
       "cascade": "Bir pelerini geri alırsan, o oyuncunun verdiği herkes de onu kaybeder."
@@ -4161,8 +4161,8 @@
   },
   "friends": {
     "list": {
-      "usesCubiq": "Cubiq kullanıyor",
-      "capeOf": "Cubiq pelerini: {name}",
+      "usesCubiq": "LightX kullanıyor",
+      "capeOf": "LightX pelerini: {name}",
       "moreActions": "Diğer işlemler: {name}",
       "block": "Engelle",
       "reportCape": "Pelerini bildir"
@@ -4179,7 +4179,7 @@
       "withdraw": "Geri çek"
     },
     "blocked": {
-      "hint": "Engellenen oyuncular seni bulamaz, sana istek gönderemez ve Cubiq rozetini veya pelerinini göremez. Bundan haberdar edilmezler.",
+      "hint": "Engellenen oyuncular seni bulamaz, sana istek gönderemez ve LightX rozetini veya pelerinini göremez. Bundan haberdar edilmezler.",
       "since": "Tarih: {date}",
       "unblock": "Engeli kaldır",
       "empty": "Engellenen kimse yok"
@@ -4187,7 +4187,7 @@
     "addDialog": {
       "nameLabel": "Minecraft adı",
       "placeholder": "ör. PwiePixel",
-      "hint": "Arkadaşının Cubiq Launcher'ı Cubiq hizmetleriyle en az bir kez kullanmış olması gerekir.",
+      "hint": "Arkadaşının LightX Launcher'ı LightX hizmetleriyle en az bir kez kullanmış olması gerekir.",
       "sending": "Gönderiliyor …",
       "send": "İstek gönder"
     },
@@ -4197,7 +4197,7 @@
     },
     "report": {
       "title": "Pelerini bildir",
-      "text": "Bu oyuncunun yüklediği pelerin Cubiq ekibine bildirilecek: {name}.",
+      "text": "Bu oyuncunun yüklediği pelerin LightX ekibine bildirilecek: {name}.",
       "reason": "Sebep",
       "reasons": {
         "inappropriate": "Uygunsuz",
@@ -4568,7 +4568,7 @@
     "picker": {
       "title": "Ön ayarlar",
       "manage": "Ön ayarları yönet",
-      "vanillaBoost": "Vanilla bunu zaten Cubiq optimizasyonuyla alıyor",
+      "vanillaBoost": "Vanilla bunu zaten LightX optimizasyonuyla alıyor",
       "needsLoader": "Modlar bir mod yükleyicisi gerektirir – vanilla örnekte yalnızca kaynak paketleri ve gölgelendiriciler yüklenir.",
       "useFabric": "Fabric kullan",
       "nvidiumShaders": "Shader'larla birlikte kullanılamaz"
@@ -4609,7 +4609,7 @@
       "needsLoader": "{title} bir mod yükleyicisi gerektirir",
       "failed": "{title} indirilemedi",
       "swapped": "{other} ile çalışan bir sürümle değiştirildi",
-      "bundled": "Cubiq Client’a yerleşik – ayrıca kurulmaz"
+      "bundled": "LightX Client’a yerleşik – ayrıca kurulmaz"
     },
     "status": {
       "installed": "Yüklendi",
@@ -4617,7 +4617,7 @@
       "duplicate": "Dahil",
       "skipped": "Atlandı",
       "swapped": "Değiştirildi",
-      "bundled": "Cubiq Client’ta"
+      "bundled": "LightX Client’ta"
     },
     "task": {
       "title": "{name} için ön ayarlar",
@@ -4653,7 +4653,7 @@
         "zoom": "{a} ve {b} ikisi de aynı tuşla yakınlaştırır.",
         "nvidium": "{a} ve {b} birlikte çalışmaz – Nvidium gölgelendiricilerle kullanılamaz.",
         "declared": "{a}, {b} ile birlikte çalışmaz (modun kendi bilgisine göre).",
-        "cubiqClient": "{a}, Cubiq Client ile birlikte çalışmaz."
+        "cubiqClient": "{a}, LightX Client ile birlikte çalışmaz."
       },
       "loadMore": "Daha fazla yükle",
       "saved": "“{name}” kaydedildi",
@@ -4667,7 +4667,7 @@
       "deleted": "“{name}” silindi",
       "imported": "“{name}” içe aktarıldı",
       "emptyPreset": "Henüz proje yok",
-      "builtinHint": "Cubiq ön ayarlarını başlatıcı güncel tutar. Yeni örnekler için istediğin zaman açıp kapatabilirsin.",
+      "builtinHint": "LightX ön ayarlarını başlatıcı güncel tutar. Yeni örnekler için istediğin zaman açıp kapatabilirsin.",
       "confirmDelete": "Gerçekten silinsin mi?",
       "moveUp": "Yukarı taşı",
       "moveDown": "Aşağı taşı",
@@ -4769,12 +4769,12 @@
       "source": {
         "instance": "Örneğim",
         "modpack": "Modpack",
-        "code": "Cubiq kodu"
+        "code": "LightX kodu"
       },
       "instanceHint": "Bir örnek seç – modları, kaynak paketleri ve gölgelendiricileri listelenir.",
       "searchPack": "Modpack ara",
       "packHint": "Yalnızca en yeni sürümün mod listesi okunur – hiçbir şey kurulmaz.",
-      "codeHint": "Cubiq Launcher ile paylaşılan bir paketin kodunu gir.",
+      "codeHint": "LightX Launcher ile paylaşılan bir paketin kodunu gir.",
       "codeLabel": "Paket kodu",
       "read": "Oku",
       "reading": "İçerik okunuyor …",
@@ -5000,7 +5000,7 @@
       "warn": "Uyarılar",
       "info": "Bilgi",
       "debug": "Hata ayıklama",
-      "cubiq": "Cubiq",
+      "cubiq": "LightX",
       "chat": "Sohbet"
     },
     "expandAll": "Tüm yığın izlerini aç",
@@ -5024,21 +5024,21 @@
     "loading": "Yükleniyor …",
     "shortcut": "Aramak için Ctrl+F",
     "sourceFilter": "Yalnızca şu satırlar",
-    "cubiqHint": "Yalnızca Cubiq Client satırları",
+    "cubiqHint": "Yalnızca LightX Client satırları",
     "chatHint": "Yalnızca sohbet mesajları",
     "allHint": "Yeniden her şeyi göster",
     "nothingSelected": "Seviye seçilmedi – yukarıdaki düğmelerden birine tıkla."
   },
   "perfLive": {
     "title": "Canlı performans",
-    "client": "Cubiq Client",
+    "client": "LightX Client",
     "expand": "Grafikleri göster",
     "collapse": "Grafikleri gizle",
     "fps": "FPS",
     "ram": "RAM",
     "cpu": "CPU",
     "fpsValue": "{fps} FPS",
-    "fpsNoClient": "FPS yalnızca Cubiq Client ile",
+    "fpsNoClient": "FPS yalnızca LightX Client ile",
     "fpsLimited": "Arka planda sınırlı",
     "fpsWaiting": "İlk kareler bekleniyor…",
     "fpsStats": "Ort. {avg} · en düşük {min}",
@@ -5063,12 +5063,12 @@
       },
       "stutter": {
         "title": "Kısa takılmalar",
-        "text": "Kare hızı tekrar tekrar bir anlığına düşüyor. Görüş mesafesini azalt veya Cubiq optimizasyonunu kullan – Java belleği neredeyse doluysa örneğe daha fazla bellek ver."
+        "text": "Kare hızı tekrar tekrar bir anlığına düşüyor. Görüş mesafesini azalt veya LightX optimizasyonunu kullan – Java belleği neredeyse doluysa örneğe daha fazla bellek ver."
       },
       "lowFps": {
         "title": "Düşük kare hızı",
-        "text": "Görüntü ayarlarında görüş mesafesini azalt veya oyunda FPS artışını kullan: Cubiq menüsü (Sağ Shift) → Performans.",
-        "boostOff": "Bu örnek için Cubiq optimizasyonu kapalı. Aç – Sodium ve diğer performans modları genellikle çok daha fazla FPS sağlar."
+        "text": "Görüntü ayarlarında görüş mesafesini azalt veya oyunda FPS artışını kullan: LightX menüsü (Sağ Shift) → Performans.",
+        "boostOff": "Bu örnek için LightX optimizasyonu kapalı. Aç – Sodium ve diğer performans modları genellikle çok daha fazla FPS sağlar."
       },
       "cpu": {
         "title": "İşlemci sınırda",
@@ -5534,7 +5534,7 @@
       "address": "Sunucu adresi",
       "name": "Etiket (isteğe bağlı)",
       "namePlaceholder": "ör. Survival",
-      "hint": "Cubiq sunucusu, sunucunun simgesini ve oyuncu sayısını kendisi kontrol eder – arkadaşlarının IP adresleri ondan gizli kalır.",
+      "hint": "LightX sunucusu, sunucunun simgesini ve oyuncu sayısını kendisi kontrol eder – arkadaşlarının IP adresleri ondan gizli kalır.",
       "invalidAddress": "Lütfen geçerli bir sunucu adresi gir (ana bilgisayar adı veya IPv4, isteğe bağlı olarak :port ile).",
       "failed": "Davet gönderilemedi.",
       "send": "Davet gönder",
@@ -5576,7 +5576,7 @@
       "alreadyStarting": "{instance} zaten başlıyor.",
       "starting": "{instance} başlatılıyor ve “{world}” dünyasına katılınıyor …",
       "handedOver": "Oyun “{world}” dünyasına katılıyor.",
-      "clientTooOld": "Bu kurulumun Cubiq Client sürümü paylaşılan dünyalar için çok eski. Güncellenmesi için bir kez normal başlat, sonra tekrar katıl.",
+      "clientTooOld": "Bu kurulumun LightX Client sürümü paylaşılan dünyalar için çok eski. Güncellenmesi için bir kez normal başlat, sonra tekrar katıl.",
       "notPickedUp": "Oyun dünyayı zamanında almadı. Lütfen tekrar katıl.",
       "inviteTitle": "{name} seni dünyasına davet ediyor",
       "accepted": "{host} seni içeri aldı – oyun başlıyor …",
@@ -5586,9 +5586,9 @@
       "banned": "{world} dünyasından yasaklandın.",
       "chooseTitle": "Hangi kurulumla katılınsın?",
       "chooseText": "“{world}” Minecraft {version} ile çalışıyor. Kurulum başlar ve doğrudan dünyaya katılır.",
-      "noMatch": "Kurulumlarının hiçbiri Cubiq Client ile {version} çalıştırmıyor. Bir tane oluştur – hemen olur.",
+      "noMatch": "Kurulumlarının hiçbiri LightX Client ile {version} çalıştırmıyor. Bir tane oluştur – hemen olur.",
       "createInstance": "Yeni kurulum",
-      "withClient": "Cubiq Client ile",
+      "withClient": "LightX Client ile",
       "createAndJoin": "Oluştur ve katıl",
       "friendsWorlds": "Arkadaşların dünyaları",
       "refresh": "Yenile",
@@ -5606,7 +5606,7 @@
         "spectator": "İzleyici"
       },
       "emptyTitle": "Açık dünya yok",
-      "emptyText": "Bir arkadaşın tek oyunculu dünyasını Cubiq Client içinde açtığında burada canlı görünür.",
+      "emptyText": "Bir arkadaşın tek oyunculu dünyasını LightX Client içinde açtığında burada canlı görünür.",
       "joinWithCode": "Kodla katıl",
       "codeHint": "K7Q-M2X gibi bir kodun mu var? İçeri girip girmeyeceğine ev sahibi karar verir.",
       "players": "Oyuncular",
@@ -5617,14 +5617,14 @@
       },
       "manageInGame": "Oyuncuları davet etme, içeri alma ve atma oyunda yapılır: duraklatma menüsü → Dünyayı paylaş.",
       "howTitle": "Birlikte oyna",
-      "howHost": "Ev sahipliği için dünyanı Cubiq Client içinde aç: duraklatma menüsü → Dünyayı paylaş. Davet ettiğin arkadaşlar hemen girer, diğerleri kodunla istek gönderir.",
-      "privacyNote": "Doğrudan bağlantıda sen ve diğer oyuncular birbirinizin IP adresini görürsünüz. Bu çalışmazsa oyun verileri Cubiq aktarıcısı üzerinden geçer.",
+      "howHost": "Ev sahipliği için dünyanı LightX Client içinde aç: duraklatma menüsü → Dünyayı paylaş. Davet ettiğin arkadaşlar hemen girer, diğerleri kodunla istek gönderir.",
+      "privacyNote": "Doğrudan bağlantıda sen ve diğer oyuncular birbirinizin IP adresini görürsünüz. Bu çalışmazsa oyun verileri LightX aktarıcısı üzerinden geçer.",
       "mods": {
         "title": "\"{world}\" dünyasına katıl",
         "intro": "{host}, {version} için {count} mod paylaşıyor ({required} zorunlu). Nasıl katılmak istediğini seç.",
         "loading": "Mod listesi yükleniyor…",
         "modeNew": "Yeni kurulum oluştur",
-        "modeNewHint": "Cubiq Client ve bu dünyanın modlarıyla {version}.",
+        "modeNewHint": "LightX Client ve bu dünyanın modlarıyla {version}.",
         "modeCopy": "Mevcut kurulumu tamamla (kopya olarak, orijinal kalır)",
         "modeCopyHint": "Kurulumu kopyalar ve yalnızca eksik modları ekler.",
         "modeNone": "Modsuz katıl",
@@ -5712,7 +5712,7 @@
         "share": "Paylaşılan resmi bildir",
         "pack": "Modpack’i bildir"
       },
-      "intro": "Şikâyet edilen: {name}. Cubiq ekibi her şikâyeti inceler.",
+      "intro": "Şikâyet edilen: {name}. LightX ekibi her şikâyeti inceler.",
       "reason": "Sebep",
       "reasons": {
         "insult_hate": "Hakaret / nefret",
@@ -5800,7 +5800,7 @@
       "social_ban": "Arkadaşlık isteği, yeni grup, davet, dünya kartı veya pelerin teklifi yok. Mevcut arkadaşların ve sohbetlerin kalır.",
       "upload_ban": "Pelerin veya kozmetik yükleyemezsin. Mevcut yüklemeler kalır.",
       "hosting_ban": "Arkadaşlarla dünya açamaz veya dünyalara katılamazsın.",
-      "account_ban": "Cubiq’nin tüm çevrim içi özellikleri engellendi: sohbet, arkadaşlar, pelerinler, rozet ve dünyalar."
+      "account_ban": "LightX’nin tüm çevrim içi özellikleri engellendi: sohbet, arkadaşlar, pelerinler, rozet ve dünyalar."
     },
     "reasons": {
       "spam": "Spam",
@@ -5832,7 +5832,7 @@
       "social_ban": "Sosyal özellikler senin için engellendi",
       "upload_ban": "Yüklemeler senin için engellendi",
       "hosting_ban": "Dünya barındırma senin için engellendi",
-      "account_ban": "Hesabın Cubiq hizmetlerinden yasaklandı",
+      "account_ban": "Hesabın LightX hizmetlerinden yasaklandı",
       "reason": "Gerekçe: {reason}"
     },
     "banner": {
@@ -5843,12 +5843,12 @@
     },
     "dialog": {
       "title": "Cezalarım",
-      "subtitle": "Cubiq hesabı {name}",
+      "subtitle": "LightX hesabı {name}",
       "active": "Etkin",
       "past": "Geçmiş",
       "noneActive": "Etkin cezan yok.",
       "nonePast": "Geçmiş ceza yok.",
-      "noneHint": "Her şey yolunda – Cubiq topluluğunu dostça tuttuğun için teşekkürler.",
+      "noneHint": "Her şey yolunda – LightX topluluğunu dostça tuttuğun için teşekkürler.",
       "reason": "Gerekçe",
       "since": "Başlangıç",
       "footer": "Biten cezalar bitişlerinden iki yıl sonra silinir. Her etkin cezaya bir kez itiraz edebilirsin – ekip burada yanıtlar."
@@ -5888,8 +5888,8 @@
   },
   "team": {
     "title": "Moderasyon",
-    "subtitle": "Cubiq hizmetlerinin ekip alanı",
-    "notStaff": "Bu alan yalnızca Cubiq ekibi içindir.",
+    "subtitle": "LightX hizmetlerinin ekip alanı",
+    "notStaff": "Bu alan yalnızca LightX ekibi içindir.",
     "roles": {
       "admin": "Admin",
       "moderator": "Moderatör",
@@ -6019,7 +6019,7 @@
       "until": "{date} tarihine kadar",
       "confirmLead": "{name} cezalandırılmadan önce her şeyi kontrol et:",
       "playerSees": "Oyuncu bitiş ve açık gerekçeyle “{kind}” bildirimi alır – iç notu ve adını asla görmez – ve bir kez itiraz edebilir.",
-      "banWarning": "Hesap yasağı tüm oturumları hemen bitirir ve Cubiq’nin tüm çevrim içi özelliklerini engeller.",
+      "banWarning": "Hesap yasağı tüm oturumları hemen bitirir ve LightX’nin tüm çevrim içi özelliklerini engeller.",
       "review": "Kontrol et",
       "submit": "Ceza ver",
       "created": "Ceza verildi.",
@@ -6173,7 +6173,7 @@
       "title": "Oyuncu dosyası",
       "back": "Tüm oyuncular",
       "unknown": "Bilinmeyen oyuncu",
-      "unknownHint": "Bu oyuncu Cubiq hizmetlerini hiç kullanmadı. Yine de önceden ceza verebilirsin.",
+      "unknownHint": "Bu oyuncu LightX hizmetlerini hiç kullanmadı. Yine de önceden ceza verebilirsin.",
       "newSanction": "Yeni ceza",
       "banned": "Yasaklı",
       "firstLogin": "İlk giriş",
@@ -6326,8 +6326,8 @@
       "blog_publish": "Blog yazılarını yayınlama, zamanlama ve yayından kaldırma",
       "events_manage": "Etkinlikleri yönet",
       "featured_manage": "Öne çıkan mod paketlerini yönet",
-      "serverrules_bypass": "Sunucunun engellediği Cubiq Client özelliklerini yine de kullan (oyunda onaydan sonra)",
-      "previews_access": "Önizleme sürümleri: Başlatıcının ve Cubiq Client'ın önizleme sürümlerini Partner içerik üreticileri gibi indir"
+      "serverrules_bypass": "Sunucunun engellediği LightX Client özelliklerini yine de kullan (oyunda onaydan sonra)",
+      "previews_access": "Önizleme sürümleri: Başlatıcının ve LightX Client'ın önizleme sürümlerini Partner içerik üreticileri gibi indir"
     },
     "creators": {
       "pets": {
@@ -6379,8 +6379,8 @@
       "generated": "Durum: {time}",
       "definitions": "Nasıl sayıyoruz",
       "defFans": "Yeni hayranlar: o gün (UTC) başlayan destekler. Toplam hayran: mevcut destekçiler.",
-      "defNewPlayers": "Yeni oyuncular: Cubiq hesabı, bu içerik üreticinin bir kodunu ilk kullanmalarından en fazla {hours} saat önce açılmış hayranlar.",
-      "defActivity": "Çevrimiçi: Cubiq Launcher açık veya oyun çalışıyor; Oynadı: oyunda. Son 7 veya 30 günde etkin olan mevcut hayranlar sayılır.",
+      "defNewPlayers": "Yeni oyuncular: LightX hesabı, bu içerik üreticinin bir kodunu ilk kullanmalarından en fazla {hours} saat önce açılmış hayranlar.",
+      "defActivity": "Çevrimiçi: LightX Launcher açık veya oyun çalışıyor; Oynadı: oyunda. Son 7 veya 30 günde etkin olan mevcut hayranlar sayılır.",
       "activitySince": "Günlük etkinlik {date} tarihinden beri kaydediliyor – önceki günler boş kalır.",
       "activityNever": "Günlük etkinlik henüz kaydedilmiyor.",
       "noPet": "Henüz kendi evcil hayvanı yok.",
@@ -6426,37 +6426,37 @@
     }
   },
   "cubiqChoice": {
-    "title": "Cubiq Client",
-    "with": "Cubiq Client ile",
+    "title": "LightX Client",
+    "with": "LightX Client ile",
     "withHint": "Oyunda HUD, yakınlaştırma, mini harita, pelerinler ve arkadaşlar.",
-    "without": "Cubiq Client olmadan",
+    "without": "LightX Client olmadan",
     "withoutHint": "Paket, yazarının oluşturduğu gibi kalır.",
     "recommended": "Önerilen",
     "later": "Bunu istediğin zaman örnek ayarlarından değiştirebilirsin.",
     "checking": "Paket kontrol ediliyor …",
     "previewFailed": "Paket önceden kontrol edilemedi – yine de seçebilirsin.",
-    "unsupported": "{loader} {version} için Cubiq Client yok – örnek onsuz başlar.",
-    "conflicts": "{list} içeriyor – Cubiq Client ile çakışıyor (başka bir istemci, kendi mini haritası veya HUD). Bu yüzden “olmadan” önceden seçili.",
-    "zoom": "{list} kendi yakınlaştırmasını getiriyor – Cubiq yakınlaştırmasını oyunda kapatabilirsin.",
+    "unsupported": "{loader} {version} için LightX Client yok – örnek onsuz başlar.",
+    "conflicts": "{list} içeriyor – LightX Client ile çakışıyor (başka bir istemci, kendi mini haritası veya HUD). Bu yüzden “olmadan” önceden seçili.",
+    "zoom": "{list} kendi yakınlaştırmasını getiriyor – LightX yakınlaştırmasını oyunda kapatabilirsin.",
     "install": {
       "title": "Modpack yükle",
       "details": "Minecraft {version} · {loader}"
     },
     "import": {
-      "title": "Modlu örneklerde Cubiq Client",
+      "title": "Modlu örneklerde LightX Client",
       "intro": "Aşağıdaki her içe aktarma için geçerli – örnek başına istisna yapılabilir.",
-      "exceptWithout": "Bunu Cubiq Client olmadan içe aktar",
-      "exceptWith": "Bunu Cubiq Client ile içe aktar",
+      "exceptWithout": "Bunu LightX Client olmadan içe aktar",
+      "exceptWith": "Bunu LightX Client ile içe aktar",
       "found": "{list} bulundu",
-      "unsupported": "{loader} {version} için Cubiq Client yok",
+      "unsupported": "{loader} {version} için LightX Client yok",
       "pack": "“{name}” içe aktar"
     },
     "settings": {
-      "label": "Modpacklerde Cubiq Client",
+      "label": "Modpacklerde LightX Client",
       "hint": "Bir modpack veya modlu bir örnek yüklenirken ya da içe aktarılırken. Paketsiz yeni örnekler etkilenmez.",
       "ask": "Her zaman sor",
-      "always": "Her zaman Cubiq Client ile",
-      "never": "Her zaman Cubiq Client olmadan"
+      "always": "Her zaman LightX Client ile",
+      "never": "Her zaman LightX Client olmadan"
     }
   },
   "shareLink": {
@@ -6464,7 +6464,7 @@
     "shareTitle": "Bu ekran görüntüsünü yükler ve herkese açık bir bağlantı kopyalar (30 gün geçerli)",
     "sharing": "Paylaşılıyor …",
     "myShares": "Paylaştığım resimler",
-    "needConsent": "Bağlantı paylaşmak Cubiq hizmetlerini gerektirir – kapalılar.",
+    "needConsent": "Bağlantı paylaşmak LightX hizmetlerini gerektirir – kapalılar.",
     "turnOn": "Aç",
     "needAccount": "Bağlantı paylaşmak için önce Minecraft hesabınla giriş yap.",
     "open": "Aç",
@@ -6487,14 +6487,14 @@
     },
     "deleteDialog": {
       "title": "Bağlantı silinsin mi?",
-      "text": "Resim Cubiq sunucusundan kaldırılır ve bağlantı çalışmaz. Bu bilgisayardaki ekran görüntün kalır."
+      "text": "Resim LightX sunucusundan kaldırılır ve bağlantı çalışmaz. Bu bilgisayardaki ekran görüntün kalır."
     }
   },
   "websiteLogin": {
     "title": "Web sitesi",
-    "description": "{host} üzerinde Cubiq Launcher (kodu burada onaylayarak) veya Microsoft ile oturum açarsın – ekip başvuruları ve ekip üyeleri için tam ekip alanı için.",
+    "description": "{host} üzerinde LightX Launcher (kodu burada onaylayarak) veya Microsoft ile oturum açarsın – ekip başvuruları ve ekip üyeleri için tam ekip alanı için.",
     "button": "Web sitesinde oturum aç",
-    "hint": "Web sitesinde “Cubiq Launcher”ı seç ve kodu burada onayla.",
+    "hint": "Web sitesinde “LightX Launcher”ı seç ve kodu burada onayla.",
     "open": "Web sitesini aç"
   },
   "applications": {
@@ -6529,7 +6529,7 @@
     },
     "dialog": {
       "title": "Başvurularım",
-      "subtitle": "Cubiq ekibine başvurular, durum ve yanıtla",
+      "subtitle": "LightX ekibine başvurular, durum ve yanıtla",
       "none": "Henüz başvurmadın.",
       "noneHint": "Açık pozisyonlar ve başvuru formu web sitesinde.",
       "sent": "{date} gönderildi",
@@ -6548,7 +6548,7 @@
     }
   },
   "packs": {
-    "needsCubiq": "Modpack paylaşmak için Cubiq hizmetleri gerekir – Ayarlar → Gizlilik bölümünden aç.",
+    "needsCubiq": "Modpack paylaşmak için LightX hizmetleri gerekir – Ayarlar → Gizlilik bölümünden aç.",
     "expiry": {
       "never": "Süresi dolmaz",
       "until": "{date} tarihine kadar geçerli"
@@ -6578,7 +6578,7 @@
     },
     "send": {
       "title": "Arkadaşlara gönder",
-      "noFriends": "Henüz Cubiq arkadaşın yok.",
+      "noFriends": "Henüz LightX arkadaşın yok.",
       "search": "Arkadaş ara",
       "sent": "Gönderildi",
       "sending": "Gönderiliyor …",
@@ -6617,7 +6617,7 @@
       "modeUpdateHint": "Kod aynı kalır – yükleyen herkes güncelleme alır.",
       "modeNew": "Yeni paket olarak paylaş (yeni kod)",
       "included": "Dahil (mod listesi ve ayarlar)",
-      "hint": "Modrinth’te olan modlar sadece liste olarak eklenir; geri kalanı kopyalanır ({size}). Dünyalar, günlükler ve Cubiq Client dosyaların asla eklenmez. En fazla 1 GB.",
+      "hint": "Modrinth’te olan modlar sadece liste olarak eklenir; geri kalanı kopyalanır ({size}). Dünyalar, günlükler ve LightX Client dosyaların asla eklenmez. En fazla 1 GB.",
       "ownJarsIntro": "Bu dosya Modrinth’te yok ve pakete kopyalanacak: | Bu dosyalar Modrinth’te yok ve pakete kopyalanacak:",
       "ownJarsHint": "Sadece dağıtmana izin verilen modları paylaş. Paketi yükleyen herkes bir uyarı görür.",
       "ownJarsConfirm": "Bu dosyalarla paylaş",
@@ -6669,20 +6669,20 @@
       "fixed": "{version} sürümünde düzeltildi",
       "teamComment": "Ekipten {name} yanıt verdi",
       "teamCommentText": "{name} (ekip): {text}",
-      "team": "Cubiq ekibi",
+      "team": "LightX ekibi",
       "merged": "#{number} {title} ile birleştirildi",
       "view": "Görüntüle"
     }
   },
   "webLogin": {
     "title": "Web sitesinde oturum aç",
-    "needsServices": "Web sitesinde oturum açmak Cubiq hizmetlerini kullanır. Önce bunları aç – iznin olmadan launcher Cubiq sunucusuna hiçbir şey göndermez.",
-    "enableServices": "Cubiq hizmetlerini aç",
-    "codeIntro": "{host} üzerinde “Cubiq Launcher”ı seç – site bir kod gösterir. Kodu buraya yaz:",
+    "needsServices": "Web sitesinde oturum açmak LightX hizmetlerini kullanır. Önce bunları aç – iznin olmadan launcher LightX sunucusuna hiçbir şey göndermez.",
+    "enableServices": "LightX hizmetlerini aç",
+    "codeIntro": "{host} üzerinde “LightX Launcher”ı seç – site bir kod gösterir. Kodu buraya yaz:",
     "codeLabel": "Siteden gelen kod",
     "invalidCode": "Sitedeki 6 karakterlik kodu gir (ör. K7Q-2MX).",
     "openWebsite": "{host} adresini tarayıcıda aç",
-    "question": "Biri Cubiq hesabınla {site} üzerinde oturum açmak istiyor.",
+    "question": "Biri LightX hesabınla {site} üzerinde oturum açmak istiyor.",
     "codeHeading": "Kod",
     "compare": "Tarayıcın tam olarak bu kodu mu gösteriyor?",
     "site": "Web sitesi",
@@ -6692,8 +6692,8 @@
     "expires": "{time} içinde sona erer",
     "account": "Şu hesapla oturum aç",
     "activeAccount": "etkin",
-    "otherAccounts": "Yalnızca Cubiq hizmetlerinde oturumu açık hesaplar listelenir.",
-    "warning": "Yalnızca az önce {site} üzerinde “Cubiq Launcher ile oturum aç”ı kendin seçtiysen ve orada aynı kod görünüyorsa onayla. Birinin sana gönderdiği bir kodu asla onaylama.",
+    "otherAccounts": "Yalnızca LightX hizmetlerinde oturumu açık hesaplar listelenir.",
+    "warning": "Yalnızca az önce {site} üzerinde “LightX Launcher ile oturum aç”ı kendin seçtiysen ve orada aynı kod görünüyorsa onayla. Birinin sana gönderdiği bir kodu asla onaylama.",
     "done": "Onaylandı – {name} artık web sitesinde oturum açtı.",
     "doneToast": "{site} üzerinde oturum açıldı",
     "doneHint": "Tarayıcına geri dönebilirsin.",
@@ -6755,7 +6755,7 @@
       "emote": "Ödül: “{name}” ifadesi",
       "wearNow": "Şimdi giy",
       "whereEmote": "Nerede?",
-      "emoteHint": "“{name}”, Cubiq Client içindeki ifade çarkında (varsayılan tuş G)."
+      "emoteHint": "“{name}”, LightX Client içindeki ifade çarkında (varsayılan tuş G)."
     },
     "toast": {
       "title": "Başarım açıldı!",
@@ -6767,7 +6767,7 @@
       "title": "{name} adlı oyuncunun başarımları",
       "subtitle": "Arkadaşının açtıkları – gizli başarımlar sen de açana kadar gizli kalır.",
       "back": "Arkadaşlara dön",
-      "unavailable": "Başarımları yalnızca arkadaşlar görebilir – ya da Cubiq sunucusuna şu an ulaşılamıyor.",
+      "unavailable": "Başarımları yalnızca arkadaşlar görebilir – ya da LightX sunucusuna şu an ulaşılamıyor.",
       "unlockedCount": "{n} başarım | {n} başarım",
       "none": "{name} henüz hiç başarım açmadı.",
       "viewAll": "Tüm başarımları göster",
@@ -6784,7 +6784,7 @@
   },
   "docs": {
     "open": "Yardım ve belgeler",
-    "paletteSubtitle": "Başlatıcı ve Cubiq Client rehberleri vikide",
+    "paletteSubtitle": "Başlatıcı ve LightX Client rehberleri vikide",
     "moreHelp": "Daha fazla yardım",
     "logs": "Günlükler hakkında yardım",
     "java": "Java rehberi",
@@ -6895,7 +6895,7 @@
     "start": {
       "title": "Suçlu modu bul",
       "intro": "Başlatıcı {name} içinde sorununun arkasındaki modu arar:",
-      "stepHalf": "Her turda şüpheli modların yaklaşık yarısı kapatılır. Modlar ve ihtiyaç duydukları kütüphaneler birlikte kalır; Cubiq Client ve yükleyici kütüphanelerine hiç dokunulmaz.",
+      "stepHalf": "Her turda şüpheli modların yaklaşık yarısı kapatılır. Modlar ve ihtiyaç duydukları kütüphaneler birlikte kalır; LightX Client ve yükleyici kütüphanelerine hiç dokunulmaz.",
       "stepAsk": "Oyunu başlatır ve sorunun hâlâ olup olmadığını söylersin. Çökme otomatik algılanır.",
       "stepKeep": "Birkaç turdan sonra tek bir mod kalır – onu kapatabilir veya aramaya devam edebilirsin.",
       "stepRestore": "Sonunda veya iptal edince tüm modlar tam olarak eski haline getirilir – başlatıcı arada kapansa bile.",
@@ -6953,8 +6953,8 @@
     "friends": {
       "title": "Çevrimiçi arkadaşlar",
       "offline": "{count} arkadaş çevrimdışı | {count} arkadaş çevrimdışı",
-      "offTitle": "Cubiq hizmetleri kapalı",
-      "offText": "Arkadaşlarını burada görmek için normal görünümde Cubiq hizmetlerini aç.",
+      "offTitle": "LightX hizmetleri kapalı",
+      "offText": "Arkadaşlarını burada görmek için normal görünümde LightX hizmetlerini aç.",
       "noneOnline": "Şu anda hiçbir arkadaşın çevrimiçi değil.",
       "joinNamed": "{name} ile {server} sunucusuna katıl"
     },
@@ -6996,7 +6996,7 @@
     "pickFirst": "Önce bir klasör seç.",
     "currentFolder": "Geçerli klasör",
     "newFolder": "Yeni klasör",
-    "newFolderPlaceholder": "ör. D:\\Oyunlar\\Cubiq-Launcher",
+    "newFolderPlaceholder": "ör. D:\\Oyunlar\\LightX-Launcher",
     "browse": "Gözat…",
     "emptyHint": "Boş ya da yeni bir klasör seç. İçinde zaten dosyalar varsa, içine bir alt klasör oluşturulur.",
     "size": "Boyut",
@@ -7054,7 +7054,7 @@
     "analyzing": "Hangi modların sunucuya ait olduğu kontrol ediliyor …",
     "unsupported": "Minecraft {version} için resmi bir sunucu yok.",
     "offline": "Modrinth ve CurseForge'a ulaşılamadı – modlar yalnızca kendi dosyalarındaki bilgilere göre sınıflandırıldı. Dışa aktarmadan önce listeyi kontrol et.",
-    "defaultMotd": "{name} – bir Cubiq Launcher sunucusu",
+    "defaultMotd": "{name} – bir LightX Launcher sunucusu",
     "mods": {
       "title": "Modlar",
       "summary": "Sunucuda {on} · dışarıda {off}",
@@ -7064,7 +7064,7 @@
       "server": "Sunucuda ({count})",
       "leftOut": "Dışarıda bırakılan ({count})",
       "empty": "Yok",
-      "cubiqLocked": "Cubiq Client yalnızca oyunda çalışır ve asla sunucuya konmaz.",
+      "cubiqLocked": "LightX Client yalnızca oyunda çalışır ve asla sunucuya konmaz.",
       "unknownHint": "{count} mod nerede çalıştığını belirtmiyor (\"?\" ile işaretli). Güvenlik için dahil edildiler – sunucu başlamazsa bunları çıkar."
     },
     "side": {
@@ -7121,15 +7121,15 @@
     "localCreated": "\"{name}\" sunucusu kuruldu.",
     "openConsole": "Konsolu aç",
     "serverRules": {
-      "label": "Cubiq Server Rules (sunucuda Cubiq Client modüllerini kilitle)",
-      "info": "Cubiq sunucu eklentisini sunucuya ekler. Böylece oyuncuların sunucunda hangi Cubiq Client özelliklerini (ör. mini harita, yakınlaştırma, fullbright) kullanabileceğine sen karar verirsin – herkes için ya da dünya bazında. Yapılandırma ilk başlatmada config/cubiq-server-rules.yml konumunda oluşturulur.",
+      "label": "LightX Server Rules (sunucuda LightX Client modüllerini kilitle)",
+      "info": "LightX sunucu eklentisini sunucuya ekler. Böylece oyuncuların sunucunda hangi LightX Client özelliklerini (ör. mini harita, yakınlaştırma, fullbright) kullanabileceğine sen karar verirsin – herkes için ya da dünya bazında. Yapılandırma ilk başlatmada config/cubiq-server-rules.yml konumunda oluşturulur.",
       "link": "Daha fazla bilgi",
       "version": "Sürüm {version}",
-      "teamNote": "Açıkça belgelenmiştir: Cubiq ekibi üyeleri bir kilidi onay sonrasında kendi istemcilerinde kaldırabilir.",
+      "teamNote": "Açıkça belgelenmiştir: LightX ekibi üyeleri bir kilidi onay sonrasında kendi istemcilerinde kaldırabilir.",
       "unavailable": {
         "vanilla": "Yalnızca Fabric, Quilt, Forge veya NeoForge sunucuları için – vanilla sunucu mod yükleyemez.",
-        "version": "Cubiq Server Rules, {loader} ile Minecraft {version} için (henüz) mevcut değil.",
-        "offline": "Cubiq Server Rules indirmesine şu an ulaşılamadı – pencereyi daha sonra yeniden aç."
+        "version": "LightX Server Rules, {loader} ile Minecraft {version} için (henüz) mevcut değil.",
+        "offline": "LightX Server Rules indirmesine şu an ulaşılamadı – pencereyi daha sonra yeniden aç."
       },
       "fabricApiIncluded": "Sunucuda Fabric API gerekir – seçili.",
       "fabricApiMissing": "Sunucuda Fabric API gerekir – bu kurulumda yok. Dışa aktardıktan sonra Fabric API'yi sunucunun mods klasörüne koy.",
@@ -7188,11 +7188,11 @@
         "unreachable": "Dışarıdan erişilemiyor – port yönlendirme eksik mi?",
         "failed": "Test edilemedi"
       },
-      "portHint": "Genel adres yalnızca port yönlendirme ile çalışır: Modemde {port} (TCP) portunu bu bilgisayara yönlendir. Port yönlendirme olmadan: Cubiq Relay veya e4mc.",
-      "relayTitle": "Cubiq Relay üzerinden (port yönlendirmesiz)",
-      "relayText": "Yalnızca davet ettiğin Cubiq arkadaşların katılabilir. Onların Cubiq Launcher’ı uygun sürümü Cubiq Client ile başlatır ve Cubiq Relay üzerinden bağlanır. Aynı anda tek sunucu.",
+      "portHint": "Genel adres yalnızca port yönlendirme ile çalışır: Modemde {port} (TCP) portunu bu bilgisayara yönlendir. Port yönlendirme olmadan: LightX Relay veya e4mc.",
+      "relayTitle": "LightX Relay üzerinden (port yönlendirmesiz)",
+      "relayText": "Yalnızca davet ettiğin LightX arkadaşların katılabilir. Onların LightX Launcher’ı uygun sürümü LightX Client ile başlatır ve LightX Relay üzerinden bağlanır. Aynı anda tek sunucu.",
       "e4mcTitle": "Herkese açık bağlantı (e4mc)",
-      "e4mcText": "isim.e4mc.link gibi, herkesin – Cubiq olmadan da – katılabileceği bir adres. Harici e4mc hizmeti üzerinden çalışır.",
+      "e4mcText": "isim.e4mc.link gibi, herkesin – LightX olmadan da – katılabileceği bir adres. Harici e4mc hizmeti üzerinden çalışır.",
       "e4mcActive": "Bağlantıya sahip herkes katılabilir.",
       "state": {
         "connecting": "Bağlanıyor …",
@@ -7207,9 +7207,9 @@
       "error": {
         "room_closed": "Relay odası kapatıldı.",
         "replaced": "Artık başka bir cihaz veya oyun hesabınla barındırıyor.",
-        "hosting_unavailable": "Cubiq Relay şu anda kullanılamıyor.",
-        "relay_unreachable": "Cubiq Relay’e ulaşılamıyor.",
-        "relay_timeout": "Cubiq Relay yanıt vermiyor.",
+        "hosting_unavailable": "LightX Relay şu anda kullanılamıyor.",
+        "relay_unreachable": "LightX Relay’e ulaşılamıyor.",
+        "relay_timeout": "LightX Relay yanıt vermiyor.",
         "broker": "e4mc’ye şu anda ulaşılamıyor.",
         "unreachable": "e4mc sunucusuna ulaşılamıyor.",
         "timeout": "Zaman aşımı.",
@@ -7222,13 +7222,13 @@
       "title": "Arkadaşları “{name}” sunucusuna davet et",
       "how": "Nasıl?",
       "method": {
-        "relay": "Cubiq Relay üzerinden (önerilen)",
+        "relay": "LightX Relay üzerinden (önerilen)",
         "e4mc": "e4mc bağlantısı {address}",
         "public": "Genel adres {address}"
       },
       "relayHint": "Arkadaşların “Katıl” düğmeli bir davet alır: Launcher’ları uygun sürümü başlatır (ya da oluşturur) ve relay üzerinden bağlanır – port yönlendirmesiz. Bunun için relay açılır.",
       "cardHint": "Arkadaşların sohbette bu adresi içeren bir sunucu kartı alır.",
-      "noFriends": "Henüz Cubiq arkadaşın yok.",
+      "noFriends": "Henüz LightX arkadaşın yok.",
       "search": "Arkadaş ara",
       "sent": "Davet edildi",
       "sending": "Davet ediliyor …",
@@ -7264,7 +7264,7 @@
       "redstone": "Redstone",
       "pvpHint": "Büyük saldırı ve kullan düğmeleri, sabitlenen koşma, dokununca vurur.",
       "buildHint": "Dokunmak koyar, basılı tutmak kırar, yukarı/aşağı uçuş, blok seçme.",
-      "redstoneHint": "Eğilerek koyma, F3 kısayolları ve Cubiq sinyal katmanı (F6/F8)."
+      "redstoneHint": "Eğilerek koyma, F3 kısayolları ve LightX sinyal katmanı (F6/F8)."
     },
     "keys": {
       "space": "Boşluk",
@@ -7292,7 +7292,7 @@
     "special": {
       "keyboard": "Klavye",
       "menu": "Duraklatma menüsü",
-      "cubiqMenu": "Cubiq menüsü",
+      "cubiqMenu": "LightX menüsü",
       "emoteWheel": "Emote çarkı",
       "chat": "Sohbet",
       "hotbarSwipe": "Hızlı erişim çubuğu (dokun/kaydır)",
@@ -7313,7 +7313,7 @@
     },
     "page": {
       "title": "Dokunmatik kontroller",
-      "subtitle": "Cubiq mobil uygulaması için düğme düzenleri – burada veya oyunda düzenle",
+      "subtitle": "LightX mobil uygulaması için düğme düzenleri – burada veya oyunda düzenle",
       "importCode": "Kod yapıştır",
       "importFile": "Dosya içe aktar",
       "edit": "Düzenle",
@@ -7393,8 +7393,8 @@
   "remote": {
     "settings": {
       "title": "Telefondan uzaktan kumanda",
-      "intro": "Bu bilgisayarda oyun başlat, neyin çalıştığını gör ve kodla modpack kur – telefonundaki Cubiq Launcher ile. İki cihaz da aynı Cubiq hesabını kullanmalı. Burada açmadığın sürece hiçbir şey olmaz.",
-      "needsCubiq": "Uzaktan kumanda Cubiq hizmetlerini kullanır. Önce onları aç.",
+      "intro": "Bu bilgisayarda oyun başlat, neyin çalıştığını gör ve kodla modpack kur – telefonundaki LightX Launcher ile. İki cihaz da aynı LightX hesabını kullanmalı. Burada açmadığın sürece hiçbir şey olmaz.",
+      "needsCubiq": "Uzaktan kumanda LightX hizmetlerini kullanır. Önce onları aç.",
       "enabled": "Uzaktan kumandaya izin ver",
       "enabledHint": "Varsayılan olarak kapalı. Açıkken bu bilgisayar örneklerini ve süren görevlerini eşleştirilmiş telefonlarına bildirir.",
       "allowLaunch": "Oyunları başlat ve kapat",
@@ -7402,7 +7402,7 @@
       "allowInstall": "Kodla modpack kur",
       "allowInstallHint": "Telefonun paylaşılan bir modpack (CBQ-XXXX-XXXX) kurabilir. Kendi mod dosyalarını getiren paketler yine de burada onayını gerektirir.",
       "pairTitle": "Telefon eşleştir",
-      "pairSteps": "Telefonunda Cubiq Launcher → “PC” bölümünü aç ve bu QR kodunu tara ya da kodu yaz.",
+      "pairSteps": "Telefonunda LightX Launcher → “PC” bölümünü aç ve bu QR kodunu tara ya da kodu yaz.",
       "expiresIn": "{time} daha geçerli",
       "expired": "Kodun süresi doldu.",
       "newCode": "Yeni kod",
@@ -7419,7 +7419,7 @@
     },
     "pc": {
       "title": "PC",
-      "subtitle": "Bilgisayarındaki Cubiq Launcher’ı kontrol et",
+      "subtitle": "Bilgisayarındaki LightX Launcher’ı kontrol et",
       "pairAnother": "Başka bir bilgisayar eşleştir",
       "pairTitle": "Bilgisayar eşleştir",
       "pairIntro": "Bilgisayarında Ayarlar → Uzaktan kumanda bölümünü aç ve “Telefon eşleştir”i seç. Sonra QR kodunu tara ya da kodu yaz.",
@@ -7428,11 +7428,11 @@
       "codeLabel": "Bilgisayardaki kod",
       "pairing": "Eşleştiriliyor…",
       "pair": "Eşleştir",
-      "sameAccount": "Telefon ve bilgisayar aynı Cubiq hesabıyla oturum açmış olmalı.",
+      "sameAccount": "Telefon ve bilgisayar aynı LightX hesabıyla oturum açmış olmalı.",
       "invalidCode": "Bilgisayardaki 6 karakterlik kodu gir (ör. K7Q-2MX).",
       "paired": "{name} ile eşleştirildi",
       "cameraDenied": "Kamera erişimi yok – telefonun ayarlarından izin ver ya da kodu yaz.",
-      "notAPairCode": "Bu QR kodu bir Cubiq Launcher eşleştirme kodu değil.",
+      "notAPairCode": "Bu QR kodu bir LightX Launcher eşleştirme kodu değil.",
       "scanFailed": "Tarama işe yaramadı – kodu elle yaz.",
       "launchSent": "{name}, {pc} üzerinde başlatılıyor…",
       "stopSent": "{name}, {pc} üzerinde kapatılıyor…",
@@ -7482,7 +7482,7 @@
     "none": "Artık tüm modlar uyumlu.",
     "or": " veya ",
     "anyVersion": "herhangi bir sürüm",
-    "inCubiqClient": "{name} (Cubiq Client ile gelir)",
+    "inCubiqClient": "{name} (LightX Client ile gelir)",
     "inBundle": "{name} ({bundle} içinde)",
     "text": {
       "game": "{name} {version}, Minecraft {present} sürümünü desteklemiyor ({required} gerekiyor).",
@@ -7519,7 +7519,7 @@
   },
   "featured": {
     "title": "Öne çıkan mod paketleri",
-    "hint": "Cubiq ekibi tarafından seçildi",
+    "hint": "LightX ekibi tarafından seçildi",
     "more": "Daha fazla mod paketi",
     "slideOf": "{n} / {total}",
     "previous": "Önceki mod paketi",

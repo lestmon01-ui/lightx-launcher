@@ -1,6 +1,8 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
-    <style name="Theme.cubiq_launcher" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <!-- Customize your theme here. -->
+    <style name="Theme.lightx_launcher" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/lightx_obsidian</item>
+        <item name="android:statusBarColor">@color/lightx_obsidian</item>
+        <item name="android:navigationBarColor">@color/lightx_obsidian</item>
     </style>
 </resources>

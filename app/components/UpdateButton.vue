@@ -86,7 +86,7 @@ function openRelease() {
     <Transition name="fade">
       <div v-if="updater.phase === 'installing'" class="update-splash" role="status" aria-live="polite">
         <img src="/logo.png" alt="" width="80" height="80" />
-        <p class="display text-lg text-base-50">Cubiq <span class="text-primary-300">Launcher</span> <span class="font-medium text-base-400">{{ updater.version }}</span></p>
+        <p class="display text-lg text-base-50">LightX <span class="text-primary-300">Launcher</span> <span class="font-medium text-base-400">{{ updater.version }}</span></p>
         <p class="text-xs text-base-400">{{ t('updater.splash') }}</p>
         <div class="update-bar"><span /></div>
       </div>

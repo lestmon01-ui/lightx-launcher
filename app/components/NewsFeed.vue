@@ -34,7 +34,7 @@ function sourceLabel(source: NewsSource): string {
     case 'modrinth':
       return 'Modrinth'
     case 'launcher':
-      return 'Cubiq Launcher'
+      return 'LightX Launcher'
     case 'cubiq':
       return t('news.sourceCubiq')
   }

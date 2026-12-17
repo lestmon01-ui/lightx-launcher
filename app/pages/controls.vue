@@ -181,7 +181,7 @@ async function assign(instanceId: string, profile: string) {
         <div class="px-4 pt-3 pb-1">
           <p class="flex flex-wrap items-center gap-1.5">
             <span class="truncate font-medium text-base-50">{{ layoutName(s) }}</span>
-            <span v-if="s.builtin" class="badge bg-base-800 text-base-400">Cubiq</span>
+            <span v-if="s.builtin" class="badge bg-base-800 text-base-400">LightX</span>
             <span v-if="s.modified" class="badge bg-caution-400/15 text-caution-400">{{ t('controls.page.modified') }}</span>
             <span class="text-xs text-base-600">{{ t('controls.page.buttons', s.layout.buttons.length) }}</span>
           </p>

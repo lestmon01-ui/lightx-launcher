@@ -197,7 +197,7 @@ describe('Release-Automatik', () => {
     expect(next).not.toContain('title:')
     const entry = changelogFor(parseChangelog(next), '0.2.0')!
     expect(entry.title).toEqual({ en: 'Classic maps', de: 'Klassische Karten' })
-    expect(releaseTitle(entry, '0.2.0')).toBe('Cubiq Launcher 0.2.0 – Classic maps')
+    expect(releaseTitle(entry, '0.2.0')).toBe('LightX Launcher 0.2.0 – Classic maps')
     expect(entry.shots.map((s) => s.src)).toEqual(['/news/0.2.0/a.png'])
     // Ohne Namen bleibt die Überschrift schlicht.
     const plain = prepareChangelog(`${intro}\n${released}`, '0.2.0', '2026-11-02', [], [parseChangeNote('### English\n- **X.** Y.\n')!])!
@@ -278,7 +278,7 @@ describe('Release-Automatik', () => {
 
   it('benennt das GitHub-Release nach Version und Update-Namen', () => {
     const entries = parseChangelog(`${intro}\n${released}`)
-    expect(releaseTitle(changelogFor(entries, '0.1.0'), 'v0.1.0')).toBe('Cubiq Launcher 0.1.0 – Hello, Cubiq')
-    expect(releaseTitle(null, '0.2.0')).toBe('Cubiq Launcher 0.2.0')
+    expect(releaseTitle(changelogFor(entries, '0.1.0'), 'v0.1.0')).toBe('LightX Launcher 0.1.0 – Hello, Cubiq')
+    expect(releaseTitle(null, '0.2.0')).toBe('LightX Launcher 0.2.0')
   })
 })

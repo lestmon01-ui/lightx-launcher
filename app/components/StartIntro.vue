@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Start-Animation: das Cubiq-Logo blendet über dem startenden Launcher ein, ein weicher grüner Schein
+// Start-Animation: das LightX-Logo blendet über dem startenden Launcher ein, ein weicher cyan-violetter Schein
 // zieht auf, dann gibt die Fläche den Launcher frei (rund 1,6 s). Ein Klick oder eine Taste überspringt.
 // Aus bei ausgeschalteter Einstellung und bei „Animationen: reduziert“; „Jetzt abspielen“ in den
 // Einstellungen spielt sie erneut.
@@ -59,7 +59,7 @@ watch(introReplay, () => play())
     <div class="start-intro-glow" aria-hidden="true" />
     <div class="start-intro-mark">
       <img src="/logo.png" alt="" width="132" height="132" draggable="false" />
-      <p class="start-intro-name display">Cubiq <span>Launcher</span></p>
+      <p class="start-intro-name display">LightX <span>Launcher</span></p>
     </div>
     <span class="start-intro-skip" aria-hidden="true">{{ t('startIntro.skip') }}</span>
   </div>
@@ -84,7 +84,7 @@ watch(introReplay, () => play())
   width: 46rem;
   height: 46rem;
   border-radius: 50%;
-  background: radial-gradient(closest-side, color-mix(in srgb, var(--color-primary-500) 30%, transparent), transparent 72%);
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--color-primary-500) 28%, transparent), transparent 72%);
   opacity: 0;
   animation: intro-glow 1.2s ease-out 0.1s forwards;
 }
@@ -110,7 +110,10 @@ watch(introReplay, () => play())
   animation: intro-name 0.45s ease-out 0.32s forwards;
 }
 .start-intro-name span {
-  color: var(--color-primary-300);
+  background: var(--gradient-spectrum);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 .start-intro-skip {
   position: absolute;

@@ -1,10 +1,9 @@
 <script setup lang="ts">
-import { bannerSeed, cubePath, rng } from '~/utils/banner'
+import { bannerSeed, rng } from '~/utils/banner'
 
-// Hintergrund im Cubiq-Stil: ruhiger Verlauf, ein feines isometrisches Würfel-Raster (wie die Kanten im
-// Logo) und ein paar Würfel-Umrisse, die langsam schweben. Ein weicher Schein in der Akzentfarbe sitzt
-// hinter dem Spielen-Knopf (`anchor`): beim Start wächst er mit dem Fortschritt, läuft das Spiel,
-// leuchtet er hell. Nur CSS – kein Canvas, nichts, was im Hintergrund Rechenzeit braucht.
+// LightX background: calm obsidian gradient, a fine diagonal light lattice and a few slowly drifting
+// prism-beam X marks. A soft cyan/violet glow sits behind the play button (`anchor`): it grows with
+// launch progress and brightens while the game is running. Pure CSS/SVG – no canvas or idle work.
 const props = withDefaults(
   defineProps<{
     mode?: 'idle' | 'starting' | 'running'
@@ -72,7 +71,8 @@ const cubes = computed(() => {
       delay: -random() * 18,
       duration: 16 + random() * 10,
       opacity: 0.1 + random() * 0.14,
-      path: cubePath(50, 50, 44),
+      // Prism-X outline (two crossing beams) in a 100×100 box.
+      path: 'M24 22 76 80 M76 22 24 80 M50 34 59 50 50 68 41 50Z',
     }
   })
 })
@@ -92,7 +92,7 @@ const charge = computed(() => (props.mode === 'starting' ? Math.min(100, Math.ma
     <div class="scene-base" />
     <div class="scene-grid" />
     <svg v-for="c in cubes" :key="c.key" class="scene-cube" viewBox="0 0 100 100" :style="{ left: `${c.left}%`, top: `${c.top}%`, width: `${c.size}px`, height: `${c.size}px`, opacity: c.opacity, animationDelay: `${c.delay}s`, animationDuration: `${c.duration}s` }">
-      <path :d="c.path" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+      <path :d="c.path" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
     </svg>
     <!-- Schleier für lesbaren Text: liegt über dem Grund, aber unter dem Schein. -->
     <slot />
@@ -114,18 +114,19 @@ const charge = computed(() => (props.mode === 'starting' ? Math.min(100, Math.ma
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(90% 120% at 100% 0%, color-mix(in srgb, var(--color-primary-500) 12%, transparent), transparent 60%),
+    radial-gradient(70% 95% at 100% 0%, color-mix(in srgb, var(--color-accent-violet) 16%, transparent), transparent 62%),
+    radial-gradient(80% 110% at 0% 0%, color-mix(in srgb, var(--color-primary-500) 11%, transparent), transparent 58%),
     linear-gradient(180deg, var(--color-base-900), var(--color-base-950));
 }
-/* Isometrisches Raster: zwei Linienscharen unter ±30°, links zum Text hin ausgeblendet. */
+/* Diagonal light lattice: two crossed line sets at ±45°, faded out towards the text on the left. */
 .scene-grid {
   position: absolute;
   inset: 0;
-  opacity: 0.55;
+  opacity: 0.5;
   background-image:
-    linear-gradient(30deg, color-mix(in srgb, var(--color-primary-500) 11%, transparent) 1px, transparent 1px),
-    linear-gradient(150deg, color-mix(in srgb, var(--color-primary-500) 11%, transparent) 1px, transparent 1px);
-  background-size: 52px 30px;
+    linear-gradient(45deg, color-mix(in srgb, var(--color-primary-500) 9%, transparent) 1px, transparent 1px),
+    linear-gradient(-45deg, color-mix(in srgb, var(--color-accent-violet) 9%, transparent) 1px, transparent 1px);
+  background-size: 46px 46px;
   -webkit-mask-image: radial-gradient(70% 90% at var(--fx) var(--fy), #000 10%, transparent 75%);
   mask-image: radial-gradient(70% 90% at var(--fx) var(--fy), #000 10%, transparent 75%);
 }

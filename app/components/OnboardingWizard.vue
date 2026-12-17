@@ -381,7 +381,7 @@ onBeforeUnmount(() => {
 
         <!-- 2 · Willkommen -->
         <div v-else-if="step === 'welcome'" key="welcome">
-          <h1 id="onboarding-title" class="display text-6xl leading-tight text-base-50 mobile:text-5xl">Cubiq Launcher</h1>
+          <h1 id="onboarding-title" class="display text-6xl leading-tight text-base-50 mobile:text-5xl">LightX Launcher</h1>
           <p class="mt-3 max-w-lg text-base-200">{{ t('onboarding.welcome.text') }}</p>
           <div class="mt-8 flex gap-3">
             <button data-primary class="btn btn-primary h-11 px-6 text-base" @click="next">{{ t('onboarding.welcome.start') }}</button>

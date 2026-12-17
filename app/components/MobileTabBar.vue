@@ -107,6 +107,7 @@ function isOn(item: MobileNavItem) {
 }
 .tabbar-pill {
   @apply rounded-[1.375rem] border border-line bg-base-900 p-1;
+  background-image: var(--glass-sheen);
   box-shadow: var(--edge-light), var(--elev-2);
 }
 @supports (corner-shape: squircle) {
@@ -121,10 +122,11 @@ function isOn(item: MobileNavItem) {
 .tabbar-on {
   @apply text-base-50;
 }
-/* Aktiver Tab: eine grüne Fläche hinter dem Symbol, wie die Auswahl im Dock am Desktop. */
+/* Active tab: a spectrum glass flare behind the icon, matching the dock selection on desktop. */
 .tab-signal {
   @apply pointer-events-none absolute inset-0 rounded-xl bg-primary-500;
-  box-shadow: 0 6px 16px -8px var(--glow-primary);
+  background-image: var(--gradient-spectrum);
+  box-shadow: 0 6px 18px -8px var(--glow-primary), 0 6px 20px -10px var(--glow-violet);
 }
 .tabbar-on svg {
   color: var(--color-on-primary);

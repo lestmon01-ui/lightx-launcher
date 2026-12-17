@@ -196,19 +196,22 @@ button.play:active {
   outline-offset: 3px;
 }
 .play-idle {
-  background: var(--color-primary-500);
+  background-color: var(--color-primary-500);
+  background-image: var(--gradient-spectrum);
   color: var(--color-on-primary);
   box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.24),
-    inset 0 -2px 0 rgb(0 0 0 / 0.14),
-    0 12px 30px -12px var(--glow-primary);
+    inset 0 1px 0 rgb(255 255 255 / 0.38),
+    inset 0 -2px 0 rgb(0 0 0 / 0.16),
+    0 12px 30px -12px var(--glow-primary),
+    0 12px 34px -14px var(--glow-violet);
 }
 .play-idle:hover {
-  background: var(--color-primary-400);
+  filter: brightness(1.08);
   box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.28),
-    inset 0 -2px 0 rgb(0 0 0 / 0.14),
-    0 16px 38px -10px var(--glow-primary);
+    inset 0 1px 0 rgb(255 255 255 / 0.45),
+    inset 0 -2px 0 rgb(0 0 0 / 0.16),
+    0 16px 40px -10px var(--glow-primary),
+    0 16px 42px -12px var(--glow-violet);
 }
 /* Das Dreieck sitzt in einem kleinen dunklen Kreis – wie ein Knopf im Knopf. */
 .play-glyph {
@@ -229,10 +232,10 @@ button.play:active {
   position: absolute;
   inset-block: 0;
   left: 0;
-  background: linear-gradient(90deg, color-mix(in srgb, var(--color-primary-600) 55%, transparent), color-mix(in srgb, var(--color-primary-400) 45%, transparent));
+  background: linear-gradient(90deg, color-mix(in srgb, #27d9ff 42%, transparent), color-mix(in srgb, #9465ff 46%, transparent));
   transition: width 0.3s ease;
 }
-/* Läuft: helles Lime, ein Klick stoppt. */
+/* Läuft: bright cyan, click to stop. */
 .play-running {
   color: var(--color-live-300);
   background: var(--color-live-900);

@@ -307,7 +307,7 @@ export function releaseNotes(entry: ChangelogEntry, { ref }: { ref?: string } = 
 
 /** Titel des GitHub-Release: „Cubiq Launcher 0.4.4“, mit Update-Namen „Cubiq Launcher 0.5.0 – The Clip Update“. */
 export function releaseTitle(entry: Pick<ChangelogEntry, 'title'> | null, version: string): string {
-  const name = `Cubiq Launcher ${version.replace(/^v/, '')}`
+  const name = `LightX Launcher ${version.replace(/^v/, '')}`
   return entry?.title ? `${name} – ${entry.title.en}` : name
 }
 
