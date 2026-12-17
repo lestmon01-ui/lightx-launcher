@@ -1,0 +1,107 @@
+name: LightX Android Debug APK
+
+# Baut die LightX-Debug-APK (arm64-v8a) in derselben Toolchain wie der Android-Job der bisherigen CI:
+# JDK 21, Android SDK, NDK 28.2 (NDK_HOME) + NDK 27.3 (Spiel-Engine), Rust mit aarch64-linux-android.
+on:
+  push:
+    branches: [lightx, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lightx-android-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  android-debug:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      NDK_VERSION: 28.2.13676358
+      ENGINE_NDK_VERSION: 27.3.13750724
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
+
+      - name: Android NDK
+        run: |
+          set -euo pipefail
+          sdkmanager --install "ndk;$NDK_VERSION" "ndk;$ENGINE_NDK_VERSION" > /dev/null
+          ndk="$ANDROID_HOME/ndk/$NDK_VERSION"
+          bin="$ndk/toolchains/llvm/prebuilt/linux-x86_64/bin"
+          {
+            echo "NDK_HOME=$ndk"
+            echo "CC_aarch64_linux_android=$bin/aarch64-linux-android26-clang"
+            echo "AR_aarch64_linux_android=$bin/llvm-ar"
+            echo "CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER=$bin/aarch64-linux-android26-clang"
+          } >> "$GITHUB_ENV"
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+          shared-key: lightx-android
+          cache-on-failure: true
+
+      # Gleicher Debug-Keystore über alle Builds: neue APK installiert über die alte (gleiche Signatur).
+      - name: Cache debug keystore
+        uses: actions/cache@v4
+        with:
+          path: ~/.android/debug.keystore
+          key: lightx-android-debug-keystore-v1
+
+      - name: Cache Gradle
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/wrapper
+            ~/.gradle/caches/modules-2
+            ~/.gradle/caches/cubiq-engine-prebuilt
+          key: lightx-gradle-${{ runner.os }}-${{ hashFiles('src-tauri/gen/android/**/*.gradle*', 'src-tauri/gen/android/gradle/wrapper/gradle-wrapper.properties', 'src-tauri/plugins/tauri-plugin-cubiq-game/android/build.gradle.kts', 'src-tauri/plugins/tauri-plugin-cubiq-game/android/prebuilt.lock') }}
+
+      - run: pnpm install --frozen-lockfile
+
+      # generate_context! braucht ein gebautes Frontend.
+      - name: Frontend build
+        run: pnpm generate
+
+      - name: Debug APK (arm64)
+        run: pnpm tauri android build --apk --debug --target aarch64 --ci -c '{"build":{"beforeBuildCommand":""}}'
+
+      - name: Locate APK
+        id: apk
+        run: |
+          set -euo pipefail
+          apk=$(find src-tauri/gen/android/app/build/outputs/apk -name '*.apk' | sort | head -1)
+          test -n "$apk"
+          echo "path=$apk" >> "$GITHUB_OUTPUT"
+          ls -la "$apk"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lightx-debug-apk
+          path: ${{ steps.apk.outputs.path }}
+          if-no-files-found: error
+          retention-days: 14
