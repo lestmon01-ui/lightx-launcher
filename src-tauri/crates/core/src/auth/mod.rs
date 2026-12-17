@@ -188,7 +188,7 @@ impl AccountStore {
         };
         file.accounts.retain(|a| a.id != stored.id);
         file.accounts.push(stored);
-        file.active = Some(id);
+        file.active = Some(id.clone());
         self.write(&file).await?;
         Ok(Account {
             id,
