@@ -199,7 +199,7 @@ function play(instance: Instance) {
             <!-- Noch keine Instanz: Willkommen mit den Wegen zur ersten. -->
             <div v-else class="flex flex-wrap items-end gap-x-8 gap-y-5">
               <div class="min-w-0 flex-1">
-                <p class="eyebrow flex items-center gap-2 text-primary-300"><CubeMark :size="13" />Cubiq Launcher</p>
+                <p class="eyebrow flex items-center gap-2 text-primary-300"><CubeMark :size="13" />LightX Launcher</p>
                 <h1 class="display mt-2 text-5xl leading-[1.08] text-base-50 mobile:text-4xl">{{ t('home.empty.title') }}</h1>
                 <p class="mt-3 max-w-md text-sm text-base-300">{{ t('home.empty.text') }}</p>
               </div>

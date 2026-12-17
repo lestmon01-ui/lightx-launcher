@@ -36,6 +36,23 @@ const codeCopied = ref(false)
 const loggingIn = ref(false)
 const loginError = ref<string | null>(null)
 const notApproved = ref(false)
+const offlineName = ref('')
+const offlineError = ref<string | null>(null)
+const creatingOffline = ref(false)
+
+async function createOffline() {
+  if (creatingOffline.value) return
+  offlineError.value = null
+  creatingOffline.value = true
+  try {
+    await accounts.addOffline(offlineName.value)
+    offlineName.value = ''
+  } catch (e) {
+    offlineError.value = errorMessage(e)
+  } finally {
+    creatingOffline.value = false
+  }
+}
 
 async function login() {
   loginError.value = null
@@ -437,6 +454,31 @@ onBeforeUnmount(() => {
               <button data-primary class="btn btn-primary h-11 px-6 text-base" @click="login">{{ t('accounts.login.signInMicrosoft') }}</button>
               <button class="btn btn-ghost h-11 px-5" @click="next">{{ t('common.actions.later') }}</button>
             </template>
+          </div>
+
+          <!-- Offline account: no Microsoft login, works without internet. -->
+          <div v-if="!accounts.active && !loggingIn" class="card mt-6 p-4">
+            <p class="text-sm font-medium text-base-50">{{ t('accounts.offline.title') }}</p>
+            <p class="mt-1 text-xs text-base-400">{{ t('accounts.offline.hint') }}</p>
+            <form class="mt-3 flex flex-col gap-2 sm:flex-row" data-testid="onboarding-offline-form" @submit.prevent="createOffline">
+              <label for="onboarding-offline-name" class="sr-only">{{ t('accounts.offline.label') }}</label>
+              <input
+                id="onboarding-offline-name"
+                v-model="offlineName"
+                class="field min-w-0 flex-1"
+                type="text"
+                maxlength="16"
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+                :placeholder="t('accounts.offline.placeholder')"
+                :disabled="creatingOffline"
+                data-testid="onboarding-offline-name"
+                required
+              />
+              <button type="submit" class="btn btn-ghost h-11 shrink-0 px-5" :disabled="creatingOffline">{{ t('accounts.offline.create') }}</button>
+            </form>
+            <p v-if="offlineError" role="alert" class="mt-2 text-xs text-danger-300">{{ offlineError }}</p>
           </div>
         </div>
 

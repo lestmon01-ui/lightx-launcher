@@ -125,6 +125,10 @@ onBeforeUnmount(() => {
         <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg>
         {{ t('accountMenu.add') }}
       </button>
+      <button v-if="!messeRestricted" class="menu-item" role="menuitem" data-testid="account-add-offline" @click="go('/accounts', { offline: '1' })">
+        <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4" /></svg>
+        {{ t('accounts.offline.use') }}
+      </button>
       <button v-if="accounts.active" class="menu-item" role="menuitem" data-testid="account-achievements" @click="go('/achievements')">
         <SocialIcon name="trophy" class="size-4" />
         {{ t('nav.achievements') }}

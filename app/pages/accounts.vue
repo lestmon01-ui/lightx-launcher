@@ -10,6 +10,10 @@ const error = ref<string | null>(null)
 const notApproved = ref(false)
 const copied = ref(false)
 const toRemove = ref<Account | null>(null)
+const offlineOpen = ref(false)
+const offlineName = ref('')
+const offlineError = ref<string | null>(null)
+const creatingOffline = ref(false)
 
 const route = useRoute()
 const router = useRouter()
@@ -19,6 +23,38 @@ const mobile = mobileUi
 const primaryMode = computed<LoginMode>(() => (mobile.value ? 'code' : defaultLoginMode))
 
 onMounted(() => accounts.load().catch((e) => (error.value = errorMessage(e))))
+
+// „Offline account“ aus dem Kontomenü öffnet den Dialog direkt.
+watch(
+  () => route.query.offline,
+  (v) => {
+    if (!v) return
+    router.replace({ query: {} })
+    openOffline()
+  },
+  { immediate: true },
+)
+
+function openOffline() {
+  offlineName.value = ''
+  offlineError.value = null
+  offlineOpen.value = true
+}
+
+async function createOffline() {
+  if (creatingOffline.value) return
+  offlineError.value = null
+  creatingOffline.value = true
+  try {
+    await accounts.addOffline(offlineName.value)
+    offlineOpen.value = false
+    offlineName.value = ''
+  } catch (e) {
+    offlineError.value = errorMessage(e)
+  } finally {
+    creatingOffline.value = false
+  }
+}
 
 // „Account hinzufügen“ aus dem Konto-Menü der Titelleiste startet die Anmeldung direkt.
 watch(
@@ -97,9 +133,16 @@ async function confirmRemove() {
           <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14" /></svg>
           {{ t('accounts.signInWithCode') }}
         </button>
+        <button v-if="!messeRestricted" class="btn btn-ghost mt-2 w-full" data-testid="accounts-offline" @click="openOffline">
+          <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8" /></svg>
+          {{ t('accounts.offline.use') }}
+        </button>
       </template>
       <template v-else>
         <button v-if="!messeRestricted" class="btn btn-ghost" :disabled="!!login" @click="start('code')">{{ t('accounts.signInWithCode') }}</button>
+        <button v-if="!messeRestricted" class="btn btn-ghost" data-testid="accounts-offline" @click="openOffline">
+          {{ t('accounts.offline.use') }}
+        </button>
         <button v-if="!messeRestricted" class="btn btn-primary" :disabled="!!login" @click="start('browser')">
           <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14" /></svg>
           {{ t('accounts.add') }}
@@ -117,7 +160,7 @@ async function confirmRemove() {
         <SkinHead :skin-url="a.skinUrl" :name="a.name" :size="40" />
         <div class="min-w-0 flex-1">
           <p class="truncate font-medium">{{ a.name }}</p>
-          <p class="text-xs text-base-400">{{ a.active ? t('accounts.activeHint') : t('accounts.microsoftAccount') }}</p>
+          <p class="text-xs text-base-400">{{ a.active ? t('accounts.activeHint') : a.offline ? t('accounts.offline.title') : t('accounts.microsoftAccount') }}</p>
         </div>
         <button v-if="!a.active" class="btn btn-ghost" @click="run(() => accounts.setActive(a.id))">{{ t('accounts.use') }}</button>
         <span v-else class="rounded-full bg-primary-900 px-2.5 py-1 text-xs font-medium text-primary-300">{{ t('common.status.active') }}</span>
@@ -136,6 +179,7 @@ async function confirmRemove() {
       :text="t('accounts.empty.text')"
     >
       <button v-if="!messeRestricted" class="btn btn-primary" :disabled="!!login" @click="start(primaryMode)">{{ t('accounts.login.signInMicrosoft') }}</button>
+      <button v-if="!messeRestricted" class="btn btn-ghost" data-testid="accounts-offline-empty" @click="openOffline">{{ t('accounts.offline.use') }}</button>
     </EmptyState>
 
     <!-- Handy: Browser-Anmeldung nur als Ausweg (der Rückruf an localhost klappt dort nicht immer). -->
@@ -174,6 +218,32 @@ async function confirmRemove() {
       </p>
       <template #actions>
         <button class="btn btn-ghost" @click="cancel">{{ t('common.actions.cancel') }}</button>
+      </template>
+    </BaseDialog>
+
+    <BaseDialog v-if="offlineOpen" :title="t('accounts.offline.title')" @close="offlineOpen = false">
+      <form id="offline-form" data-testid="offline-form" @submit.prevent="createOffline">
+        <p class="text-sm text-base-200">{{ t('accounts.offline.hint') }}</p>
+        <label for="offline-name" class="mt-4 block text-xs font-medium text-base-400">{{ t('accounts.offline.label') }}</label>
+        <input
+          id="offline-name"
+          v-model="offlineName"
+          class="field mt-1.5 w-full"
+          type="text"
+          maxlength="16"
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          :placeholder="t('accounts.offline.placeholder')"
+          :disabled="creatingOffline"
+          data-testid="offline-name"
+          required
+        />
+        <p v-if="offlineError" role="alert" class="mt-2 text-xs text-danger-300" data-testid="offline-error">{{ offlineError }}</p>
+      </form>
+      <template #actions>
+        <button type="button" class="btn btn-ghost" :disabled="creatingOffline" @click="offlineOpen = false">{{ t('common.actions.cancel') }}</button>
+        <button type="submit" form="offline-form" class="btn btn-primary" :disabled="creatingOffline">{{ t('accounts.offline.create') }}</button>
       </template>
     </BaseDialog>
 

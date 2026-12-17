@@ -377,7 +377,8 @@
       "xboxFailed": "No se ha podido iniciar sesión en Xbox Live.",
       "xboxNoProfile": "Esta cuenta de Microsoft aún no tiene perfil de Xbox. Inicia sesión una vez en xbox.com y crea uno.",
       "xboxRegionBlocked": "Xbox Live no está disponible en tu país.",
-      "notConfigured": "El inicio de sesión de Microsoft no está configurado en esta versión (falta CUBIQ_MSA_CLIENT_ID)."
+      "notConfigured": "El inicio de sesión de Microsoft no está configurado en esta versión (falta CUBIQ_MSA_CLIENT_ID).",
+      "offlineNameInvalid": "Usa de 3 a 16 caracteres: letras, números o guion bajo."
     },
     "clientModUpdate": {
       "invalidVersion": "Versión de LightX Client no válida",
@@ -480,7 +481,7 @@
       "javaVersionUnavailable": "Esta versión de Java no está disponible para instalar.",
       "logUploadDisabled": "La subida de registros está desactivada en los ajustes de privacidad.",
       "noLogToShare": "Todavía no hay ningún registro para compartir.",
-      "signInFirst": "Primero inicia sesión con tu cuenta de Microsoft en «Cuentas».",
+      "signInFirst": "Primero inicia sesión en «Cuentas»: con una cuenta de Microsoft o una cuenta offline.",
       "stopAllGamesFirst": "Cierra primero todos los juegos en ejecución.",
       "syncAfterExitFailed": "No se han podido sincronizar los ajustes con las demás instancias.",
       "dependenciesAdded": "Dependencias que faltaban añadidas: {list} (las necesita {mods}).",
@@ -2950,7 +2951,7 @@
   },
   "accounts": {
     "title": "Cuentas",
-    "subtitle": "Varias cuentas de Microsoft: cambia con un clic.",
+    "subtitle": "Cuentas Microsoft y offline: cambia con un clic.",
     "signInWithCode": "Iniciar sesión con código",
     "add": "Añadir cuenta",
     "activeHint": "Activa: se usa al iniciar el juego",
@@ -2975,6 +2976,14 @@
     "remove": {
       "title": "¿Cerrar sesión de la cuenta?",
       "text": "{name} se quitará del launcher. Los mundos y las instancias se conservan."
+    },
+    "offline": {
+      "title": "Cuenta offline",
+      "hint": "No hace falta cuenta de Microsoft. El nombre y el UUID se quedan en este dispositivo: ideal para la privacidad y para jugar sin internet.",
+      "label": "Nombre de jugador",
+      "placeholder": "Steve",
+      "create": "Crear cuenta offline",
+      "use": "Jugar sin conexión"
     }
   },
   "skins": {

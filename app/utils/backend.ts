@@ -506,6 +506,8 @@ export const backend = {
   loginDeviceCode: (onCode: (code: DeviceCode) => void) =>
     call<Account>('login_device_code', { onCode: channel(onCode) }),
   cancelLogin: () => call<void>('cancel_login'),
+  /** Local offline account: no Microsoft login, nothing leaves the device. */
+  addOfflineAccount: (name: string) => call<Account>('add_offline_account', { name }),
   setActiveAccount: (id: string) => call<void>('set_active_account', { id }),
   removeAccount: (id: string) => call<void>('remove_account', { id }),
 

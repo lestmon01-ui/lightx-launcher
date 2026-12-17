@@ -352,7 +352,8 @@
       "xboxFailed": "Xbox Live girişi başarısız.",
       "xboxNoProfile": "Bu Microsoft hesabının henüz bir Xbox profili yok. xbox.com'da bir kez giriş yap ve bir profil oluştur.",
       "xboxRegionBlocked": "Xbox Live ülkende kullanılamıyor.",
-      "notConfigured": "Bu sürümde Microsoft ile giriş ayarlanmamış (CUBIQ_MSA_CLIENT_ID eksik)."
+      "notConfigured": "Bu sürümde Microsoft ile giriş ayarlanmamış (CUBIQ_MSA_CLIENT_ID eksik).",
+      "offlineNameInvalid": "3–16 karakter kullan: harf, rakam veya alt çizgi."
     },
     "clientModUpdate": {
       "invalidVersion": "Geçersiz LightX Client sürümü",
@@ -455,7 +456,7 @@
       "javaVersionUnavailable": "Bu Java sürümü kurulum için mevcut değil.",
       "logUploadDisabled": "Günlük yüklemeleri gizlilik ayarlarında kapalı.",
       "noLogToShare": "Henüz paylaşılacak bir günlük yok.",
-      "signInFirst": "Lütfen önce “Hesaplar” bölümünden Microsoft hesabınla giriş yap.",
+      "signInFirst": "Lütfen önce “Hesaplar” bölümünden giriş yap – Microsoft hesabıyla ya da çevrimdışı hesapla.",
       "stopAllGamesFirst": "Lütfen önce çalışan tüm oyunları kapat.",
       "syncAfterExitFailed": "Ayarlar diğer kurulumlarla eşitlenemedi.",
       "dependenciesAdded": "Eksik bağımlılıklar eklendi: {list} ({mods} için gerekli).",
@@ -2907,7 +2908,7 @@
   },
   "accounts": {
     "title": "Hesaplar",
-    "subtitle": "Birden fazla Microsoft hesabı – tek tıkla geçiş yap.",
+    "subtitle": "Microsoft ve çevrimdışı hesaplar – tek tıkla geçiş yap.",
     "signInWithCode": "Kodla giriş yap",
     "add": "Hesap ekle",
     "activeHint": "Etkin – oyun başlatılırken kullanılır",
@@ -2932,6 +2933,14 @@
     "remove": {
       "title": "Hesaptan çıkış yapılsın mı?",
       "text": "{name} launcher'dan kaldırılacak. Dünyalar ve kurulumlar korunur."
+    },
+    "offline": {
+      "title": "Çevrimdışı hesap",
+      "hint": "Microsoft hesabı gerekmez. Ad ve UUID bu cihazda kalır – gizlilik ve internetsiz oynamak için ideal.",
+      "label": "Oyuncu adı",
+      "placeholder": "Steve",
+      "create": "Çevrimdışı hesap oluştur",
+      "use": "Çevrimdışı oyna"
     }
   },
   "skins": {

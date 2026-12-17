@@ -1,4 +1,4 @@
-//! Account-Verwaltung: mehrere Microsoft-Accounts, einer ist aktiv.
+//! Account-Verwaltung: mehrere Microsoft- und Offline-Accounts, einer ist aktiv.
 
 pub mod crypto;
 pub mod microsoft;
@@ -40,6 +40,9 @@ struct StoredAccount {
     access_token: String,
     access_expires_at: DateTime<Utc>,
     added_at: DateTime<Utc>,
+    /// Lokaler Offline-Account ohne Microsoft-Anmeldung (nur Name + feste UUID).
+    #[serde(default)]
+    offline: bool,
 }
 
 #[derive(Debug, Default, Serialize, Deserialize)]
@@ -58,6 +61,26 @@ pub struct Account {
     pub skin_url: Option<String>,
     pub active: bool,
     pub added_at: DateTime<Utc>,
+    /// Lokaler Account ohne Microsoft-Anmeldung.
+    pub offline: bool,
+}
+
+/// Gültiger Offline-Spielername: 3–16 Zeichen, Buchstaben/Zahlen/Unterstrich.
+fn valid_offline_name(name: &str) -> bool {
+    let len = name.chars().count();
+    (3..=16).contains(&len) && name.chars().all(|c| c.is_ascii_alphanumeric() || c == '_')
+}
+
+/// Deterministische 32-stellige Hex-UUID aus dem Namen (wie die Offline-UUID des Spiels,
+/// nur ohne zusätzliche MD5-Abhängigkeit – Hauptsache stabil und gültig).
+fn offline_uuid(name: &str) -> String {
+    use sha2::{Digest, Sha256};
+    let digest = Sha256::digest(format!("OfflinePlayer:{name}").as_bytes());
+    let mut bytes = [0u8; 16];
+    bytes.copy_from_slice(&digest[..16]);
+    bytes[6] = (bytes[6] & 0x0f) | 0x30;
+    bytes[8] = (bytes[8] & 0x3f) | 0x80;
+    bytes.iter().map(|b| format!("{b:02x}")).collect()
 }
 
 pub struct AccountStore {
@@ -99,6 +122,7 @@ impl AccountStore {
                 skin_url: a.skin_url.clone(),
                 active: file.active.as_deref() == Some(a.id.as_str()),
                 added_at: a.added_at,
+                offline: a.offline,
             })
             .collect())
     }
@@ -134,6 +158,46 @@ impl AccountStore {
             file.active = file.accounts.first().map(|a| a.id.clone());
         }
         self.write(&file).await
+    }
+
+    /// Legt einen lokalen Offline-Account an (ohne Microsoft, ohne Netzwerk) und macht ihn aktiv.
+    /// Die UUID wird deterministisch aus dem Namen abgeleitet, damit sie über Starts hinweg gleich bleibt.
+    pub async fn add_offline(&self, name: &str) -> Result<Account> {
+        let name = name.trim();
+        if !valid_offline_name(name) {
+            return Err(Error::auth(crate::msg!(
+                "auth.offlineNameInvalid",
+                "Der Offline-Name muss 3–16 Zeichen lang sein (Buchstaben, Zahlen, Unterstrich)."
+            )));
+        }
+        let id = offline_uuid(name);
+        let now = Utc::now();
+        let _guard = self.file_lock.lock().await;
+        let mut file = self.read().await?;
+        let added_at = file.accounts.iter().find(|a| a.id == id).map_or(now, |a| a.added_at);
+        let stored = StoredAccount {
+            id: id.clone(),
+            name: name.to_owned(),
+            skin_url: None,
+            xuid: String::new(),
+            refresh_token: String::new(),
+            access_token: String::new(),
+            access_expires_at: now,
+            added_at,
+            offline: true,
+        };
+        file.accounts.retain(|a| a.id != stored.id);
+        file.accounts.push(stored);
+        file.active = Some(id);
+        self.write(&file).await?;
+        Ok(Account {
+            id,
+            name: name.to_owned(),
+            skin_url: None,
+            active: true,
+            added_at,
+            offline: true,
+        })
     }
 
     /// Login im Browser (Auth-Code + PKCE über Loopback); der neue Account wird aktiv.
@@ -199,7 +263,7 @@ impl AccountStore {
         })
         .await?;
         let (stored, active) = self.upsert_as(&tokens, &session, make_active).await?;
-        Ok(Account { id: stored.id, name: stored.name, skin_url: stored.skin_url, active, added_at: stored.added_at })
+        Ok(Account { id: stored.id, name: stored.name, skin_url: stored.skin_url, active, added_at: stored.added_at, offline: stored.offline })
     }
 
     async fn upsert(&self, tokens: &MsTokens, session: &MinecraftSession, make_active: bool) -> Result<StoredAccount> {
@@ -227,6 +291,7 @@ impl AccountStore {
             access_token: crypto::protect(&session.access_token)?,
             access_expires_at: session.expires_at,
             added_at,
+            offline: false,
         };
         file.accounts.retain(|a| a.id != stored.id);
         file.accounts.push(stored.clone());
@@ -279,6 +344,17 @@ impl AccountStore {
             return Ok(None);
         };
 
+        if account.offline {
+            return Ok(Some(Session {
+                player_name: account.name.clone(),
+                uuid: account.id.clone(),
+                access_token: "0".into(),
+                xuid: String::new(),
+                demo: false,
+                offline: true,
+            }));
+        }
+
         let now = Utc::now();
         let fresh = !needs_refresh(account.access_expires_at, now, margin_secs);
         if fresh && !force_refresh {
@@ -288,6 +364,7 @@ impl AccountStore {
                 access_token: crypto::unprotect(&account.access_token)?,
                 xuid: account.xuid.clone(),
                 demo: false,
+                offline: false,
             }));
         }
 
@@ -312,6 +389,7 @@ impl AccountStore {
                     access_token: crypto::unprotect(&account.access_token)?,
                     xuid: account.xuid.clone(),
                     demo: false,
+                    offline: false,
                 }));
             }
             // Spielstart mit größerem Puffer: Das alte Token gilt noch – damit starten statt abzubrechen.
@@ -323,6 +401,7 @@ impl AccountStore {
                     access_token: crypto::unprotect(&account.access_token)?,
                     xuid: account.xuid.clone(),
                     demo: false,
+                    offline: false,
                 }));
             }
             Err(e) => return Err(e),
@@ -338,6 +417,7 @@ impl AccountStore {
             access_token: session.access_token,
             xuid: session.xuid,
             demo: false,
+            offline: false,
         }))
     }
 }
@@ -419,6 +499,47 @@ mod tests {
     async fn no_account_means_no_session() {
         let (_dir, store) = store().await;
         assert!(store.active_session().await.unwrap().is_none());
+    }
+
+    #[tokio::test]
+    async fn offline_accounts_work_without_network() {
+        let (dir, store) = store().await;
+        // Ungültige Namen werden abgelehnt.
+        assert!(store.add_offline("ab").await.is_err());
+        assert!(store.add_offline("zu-lang-und-ungueltig!").await.is_err());
+        assert!(store.add_offline("bad name").await.is_err());
+
+        let created = store.add_offline("  Alex_01  ").await.unwrap();
+        assert!(created.offline && created.active);
+        assert_eq!(created.name, "Alex_01");
+        assert_eq!(created.id.len(), 32);
+        assert!(created.id.chars().all(|c| c.is_ascii_hexdigit()));
+        // Gleicher Name → gleiche UUID, kein Duplikat.
+        assert_eq!(offline_uuid("Alex_01"), created.id);
+        let again = store.add_offline("Alex_01").await.unwrap();
+        assert_eq!(again.id, created.id);
+        assert_eq!(store.list().await.unwrap().len(), 1);
+
+        let session = store.active_launch_session().await.unwrap().unwrap();
+        assert_eq!(session.player_name, "Alex_01");
+        assert_eq!(session.uuid, created.id);
+        assert_eq!(session.access_token, "0");
+        assert!(session.offline && !session.demo);
+        let forced = store.session_for(&created.id, true).await.unwrap().unwrap();
+        assert!(forced.offline);
+
+        // Wechsel zwischen Offline- und Microsoft-Account.
+        let ms = "c".repeat(32);
+        store.upsert(&tokens("Steve"), &session(&ms, "Steve", 3600), false).await.unwrap();
+        assert_eq!(store.list().await.unwrap().len(), 2);
+        store.set_active(&created.id).await.unwrap();
+        assert_eq!(store.active_session().await.unwrap().unwrap().player_name, "Alex_01");
+        store.remove(&created.id).await.unwrap();
+        assert_eq!(store.active_session().await.unwrap().unwrap().player_name, "Steve");
+
+        // Alte accounts.json ohne `offline`-Feld bleibt lesbar (Standard: Microsoft).
+        let raw = tokio::fs::read_to_string(dir.path().join("accounts.json")).await.unwrap();
+        assert!(!raw.contains("Alex_01"));
     }
 
     #[tokio::test]

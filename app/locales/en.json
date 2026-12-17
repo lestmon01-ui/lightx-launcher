@@ -377,7 +377,8 @@
       "xboxFailed": "Signing in to Xbox Live failed.",
       "xboxNoProfile": "This Microsoft account doesn't have an Xbox profile yet. Sign in once on xbox.com and create one.",
       "xboxRegionBlocked": "Xbox Live isn't available in your country.",
-      "notConfigured": "Microsoft sign-in isn't set up in this build (CUBIQ_MSA_CLIENT_ID is missing)."
+      "notConfigured": "Microsoft sign-in isn't set up in this build (CUBIQ_MSA_CLIENT_ID is missing).",
+      "offlineNameInvalid": "Use 3–16 characters: letters, numbers or underscore."
     },
     "clientModUpdate": {
       "invalidVersion": "Invalid LightX Client version",
@@ -480,7 +481,7 @@
       "javaVersionUnavailable": "This Java version isn't available to install.",
       "logUploadDisabled": "Log uploads are turned off in the privacy settings.",
       "noLogToShare": "There's no log to share yet.",
-      "signInFirst": "Please sign in with your Microsoft account under “Accounts” first.",
+      "signInFirst": "Please sign in under “Accounts” first – with a Microsoft account or an offline account.",
       "stopAllGamesFirst": "Please close all running games first.",
       "syncAfterExitFailed": "The settings couldn't be synced with the other instances.",
       "dependenciesAdded": "Added missing dependencies: {list} (needed by {mods}).",
@@ -2950,7 +2951,7 @@
   },
   "accounts": {
     "title": "Accounts",
-    "subtitle": "Multiple Microsoft accounts – switch with one click.",
+    "subtitle": "Microsoft and offline accounts – switch with one click.",
     "signInWithCode": "Sign in with code",
     "add": "Add account",
     "activeHint": "Active – used when launching the game",
@@ -2975,6 +2976,14 @@
     "remove": {
       "title": "Sign out account?",
       "text": "{name} will be removed from the launcher. Worlds and instances are kept."
+    },
+    "offline": {
+      "title": "Offline account",
+      "hint": "No Microsoft account needed. The name and UUID stay on this device – ideal for privacy and playing without internet.",
+      "label": "Player name",
+      "placeholder": "Steve",
+      "create": "Create offline account",
+      "use": "Play offline"
     }
   },
   "skins": {

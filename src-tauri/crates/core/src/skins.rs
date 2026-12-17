@@ -629,6 +629,21 @@ impl Launcher {
     /// Profil des aktiven Accounts inklusive Skin- und Umhang-Texturen.
     pub async fn skin_profile(&self) -> Result<Profile> {
         let session = self.skin_session().await?;
+        // Offline-Accounts haben kein Mojang-Profil: lokalen Standard-Skin zeigen, nichts abfragen.
+        if session.offline {
+            let assigned = crate::default_skin::for_account(self.paths(), &session.uuid).await;
+            return Ok(Profile {
+                name: session.player_name,
+                uuid: session.uuid,
+                variant: SkinVariant::Classic,
+                skin: None,
+                default_skin: assigned.png.as_deref().map(data_url),
+                default_variant: assigned.variant,
+                default_skin_name: assigned.name,
+                default_skin_version: assigned.version,
+                capes: Vec::new(),
+            });
+        }
         let profile = get_profile(self.http(), API, &session.access_token).await?;
         self.to_profile(profile).await
     }

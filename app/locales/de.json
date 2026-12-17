@@ -377,7 +377,8 @@
       "xboxFailed": "Die Anmeldung bei Xbox Live ist fehlgeschlagen.",
       "xboxNoProfile": "Zu diesem Microsoft-Konto gibt es noch kein Xbox-Profil. Bitte einmal auf xbox.com anmelden und eines anlegen.",
       "xboxRegionBlocked": "Xbox Live ist in deinem Land nicht verfügbar.",
-      "notConfigured": "Die Microsoft-Anmeldung ist in diesem Build nicht eingerichtet (CUBIQ_MSA_CLIENT_ID fehlt)."
+      "notConfigured": "Die Microsoft-Anmeldung ist in diesem Build nicht eingerichtet (CUBIQ_MSA_CLIENT_ID fehlt).",
+      "offlineNameInvalid": "Bitte 3–16 Zeichen verwenden: Buchstaben, Zahlen oder Unterstrich."
     },
     "clientModUpdate": {
       "invalidVersion": "Ungültige LightX-Client-Version",
@@ -480,7 +481,7 @@
       "javaVersionUnavailable": "Diese Java-Version gibt es nicht zum Installieren.",
       "logUploadDisabled": "Log-Upload ist in den Datenschutz-Einstellungen ausgeschaltet.",
       "noLogToShare": "Es gibt noch keinen Log zum Teilen.",
-      "signInFirst": "Bitte melde dich zuerst unter „Accounts“ mit deinem Microsoft-Konto an.",
+      "signInFirst": "Bitte melde dich zuerst unter „Accounts“ an – mit einem Microsoft- oder Offline-Konto.",
       "stopAllGamesFirst": "Bitte erst alle laufenden Spiele beenden.",
       "syncAfterExitFailed": "Die Einstellungen konnten nicht mit den anderen Instanzen synchronisiert werden.",
       "dependenciesAdded": "Fehlende Abhängigkeiten ergänzt: {list} (gebraucht von {mods}).",
@@ -2950,7 +2951,7 @@
   },
   "accounts": {
     "title": "Accounts",
-    "subtitle": "Mehrere Microsoft-Konten – mit einem Klick wechseln.",
+    "subtitle": "Microsoft- und Offline-Konten – mit einem Klick wechseln.",
     "signInWithCode": "Mit Code anmelden",
     "add": "Account hinzufügen",
     "activeHint": "Aktiv – wird beim Spielstart verwendet",
@@ -2975,6 +2976,14 @@
     "remove": {
       "title": "Account abmelden?",
       "text": "{name} wird aus dem Launcher entfernt. Welten und Instanzen bleiben erhalten."
+    },
+    "offline": {
+      "title": "Offline-Konto",
+      "hint": "Kein Microsoft-Konto nötig. Name und UUID bleiben nur auf diesem Gerät – ideal für Datenschutz und Spielen ohne Internet.",
+      "label": "Spielername",
+      "placeholder": "Steve",
+      "create": "Offline-Konto anlegen",
+      "use": "Offline spielen"
     }
   },
   "skins": {

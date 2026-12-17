@@ -352,7 +352,8 @@
       "xboxFailed": "La connexion à Xbox Live a échoué.",
       "xboxNoProfile": "Ce compte Microsoft n'a pas encore de profil Xbox. Connecte-toi une fois sur xbox.com et crées-en un.",
       "xboxRegionBlocked": "Xbox Live n'est pas disponible dans ton pays.",
-      "notConfigured": "La connexion Microsoft n'est pas configurée dans cette version (CUBIQ_MSA_CLIENT_ID manquant)."
+      "notConfigured": "La connexion Microsoft n'est pas configurée dans cette version (CUBIQ_MSA_CLIENT_ID manquant).",
+      "offlineNameInvalid": "Utilise 3 à 16 caractères : lettres, chiffres ou tiret bas."
     },
     "clientModUpdate": {
       "invalidVersion": "Version du LightX Client invalide",
@@ -455,7 +456,7 @@
       "javaVersionUnavailable": "Cette version de Java n'est pas disponible à l'installation.",
       "logUploadDisabled": "L'envoi des journaux est désactivé dans les paramètres de confidentialité.",
       "noLogToShare": "Il n'y a pas encore de journal à partager.",
-      "signInFirst": "Connecte-toi d'abord avec ton compte Microsoft dans « Comptes ».",
+      "signInFirst": "Connecte-toi d'abord dans « Comptes » : avec un compte Microsoft ou un compte hors ligne.",
       "stopAllGamesFirst": "Ferme d'abord tous les jeux en cours.",
       "syncAfterExitFailed": "Impossible de synchroniser les paramètres avec les autres instances.",
       "dependenciesAdded": "Dépendances manquantes ajoutées : {list} (requises par {mods}).",
@@ -2907,7 +2908,7 @@
   },
   "accounts": {
     "title": "Comptes",
-    "subtitle": "Plusieurs comptes Microsoft – change en un clic.",
+    "subtitle": "Comptes Microsoft et hors ligne – change en un clic.",
     "signInWithCode": "Se connecter avec un code",
     "add": "Ajouter un compte",
     "activeHint": "Actif – utilisé au lancement du jeu",
@@ -2932,6 +2933,14 @@
     "remove": {
       "title": "Déconnecter le compte ?",
       "text": "{name} sera retiré du launcher. Les mondes et instances sont conservés."
+    },
+    "offline": {
+      "title": "Compte hors ligne",
+      "hint": "Aucun compte Microsoft nécessaire. Le nom et l’UUID restent sur cet appareil – idéal pour la confidentialité et pour jouer sans internet.",
+      "label": "Nom de joueur",
+      "placeholder": "Steve",
+      "create": "Créer un compte hors ligne",
+      "use": "Jouer hors ligne"
     }
   },
   "skins": {

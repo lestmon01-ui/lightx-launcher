@@ -352,7 +352,8 @@
       "xboxFailed": "Inloggen bij Xbox Live is mislukt.",
       "xboxNoProfile": "Dit Microsoft-account heeft nog geen Xbox-profiel. Log één keer in op xbox.com en maak er een aan.",
       "xboxRegionBlocked": "Xbox Live is niet beschikbaar in jouw land.",
-      "notConfigured": "Inloggen met Microsoft is in deze build niet ingesteld (CUBIQ_MSA_CLIENT_ID ontbreekt)."
+      "notConfigured": "Inloggen met Microsoft is in deze build niet ingesteld (CUBIQ_MSA_CLIENT_ID ontbreekt).",
+      "offlineNameInvalid": "Gebruik 3–16 tekens: letters, cijfers of liggend streepje."
     },
     "clientModUpdate": {
       "invalidVersion": "Ongeldige LightX Client-versie",
@@ -455,7 +456,7 @@
       "javaVersionUnavailable": "Deze Java-versie is niet beschikbaar om te installeren.",
       "logUploadDisabled": "Log-uploads zijn uitgeschakeld in de privacy-instellingen.",
       "noLogToShare": "Er is nog geen log om te delen.",
-      "signInFirst": "Log eerst in met je Microsoft-account onder “Accounts”.",
+      "signInFirst": "Log eerst in onder “Accounts” – met een Microsoft-account of een offline-account.",
       "stopAllGamesFirst": "Sluit eerst alle actieve games.",
       "syncAfterExitFailed": "De instellingen konden niet worden gesynchroniseerd met de andere instanties.",
       "dependenciesAdded": "Ontbrekende afhankelijkheden toegevoegd: {list} (nodig voor {mods}).",
@@ -2907,7 +2908,7 @@
   },
   "accounts": {
     "title": "Accounts",
-    "subtitle": "Meerdere Microsoft-accounts – wissel met één klik.",
+    "subtitle": "Microsoft- en offline-accounts – wissel met één klik.",
     "signInWithCode": "Inloggen met code",
     "add": "Account toevoegen",
     "activeHint": "Actief – wordt gebruikt bij het starten van het spel",
@@ -2932,6 +2933,14 @@
     "remove": {
       "title": "Account uitloggen?",
       "text": "{name} wordt uit de launcher verwijderd. Werelden en instanties blijven behouden."
+    },
+    "offline": {
+      "title": "Offline-account",
+      "hint": "Geen Microsoft-account nodig. De naam en UUID blijven op dit apparaat – ideaal voor privacy en spelen zonder internet.",
+      "label": "Spelersnaam",
+      "placeholder": "Steve",
+      "create": "Offline-account aanmaken",
+      "use": "Offline spelen"
     }
   },
   "skins": {

@@ -1606,9 +1606,10 @@ fn demo_session() -> Result<Session> {
             access_token: "0".into(),
             xuid: String::new(),
             demo: true,
+            offline: false,
         })
     } else {
-        Err(Error::auth(crate::msg!("launcher.signInFirst", "Bitte melde dich zuerst unter „Accounts“ mit deinem Microsoft-Konto an.")))
+        Err(Error::auth(crate::msg!("launcher.signInFirst", "Bitte melde dich zuerst unter „Accounts“ an – mit einem Microsoft- oder Offline-Konto.")))
     }
 }
 

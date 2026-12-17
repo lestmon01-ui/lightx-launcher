@@ -552,6 +552,8 @@ export interface Account {
   skinUrl: string | null
   active: boolean
   addedAt: string
+  /** Local account without a Microsoft login (works offline). */
+  offline?: boolean
 }
 
 export interface DeviceCode {

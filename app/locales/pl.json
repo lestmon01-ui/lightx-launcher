@@ -352,7 +352,8 @@
       "xboxFailed": "Logowanie do Xbox Live nie powiodło się.",
       "xboxNoProfile": "To konto Microsoft nie ma jeszcze profilu Xbox. Zaloguj się raz na xbox.com i utwórz profil.",
       "xboxRegionBlocked": "Xbox Live nie jest dostępny w twoim kraju.",
-      "notConfigured": "Logowanie przez Microsoft nie jest skonfigurowane w tej wersji (brak CUBIQ_MSA_CLIENT_ID)."
+      "notConfigured": "Logowanie przez Microsoft nie jest skonfigurowane w tej wersji (brak CUBIQ_MSA_CLIENT_ID).",
+      "offlineNameInvalid": "Użyj 3–16 znaków: liter, cyfr lub podkreślenia."
     },
     "clientModUpdate": {
       "invalidVersion": "Nieprawidłowa wersja LightX Client",
@@ -455,7 +456,7 @@
       "javaVersionUnavailable": "Ta wersja Javy nie jest dostępna do instalacji.",
       "logUploadDisabled": "Przesyłanie logów jest wyłączone w ustawieniach prywatności.",
       "noLogToShare": "Nie ma jeszcze logu do udostępnienia.",
-      "signInFirst": "Najpierw zaloguj się kontem Microsoft w sekcji „Konta”.",
+      "signInFirst": "Najpierw zaloguj się w sekcji „Konta” – kontem Microsoft lub kontem offline.",
       "stopAllGamesFirst": "Najpierw zamknij wszystkie uruchomione gry.",
       "syncAfterExitFailed": "Nie udało się zsynchronizować ustawień z innymi instancjami.",
       "dependenciesAdded": "Dodano brakujące zależności: {list} (potrzebne dla {mods}).",
@@ -2907,7 +2908,7 @@
   },
   "accounts": {
     "title": "Konta",
-    "subtitle": "Wiele kont Microsoft – przełączaj jednym kliknięciem.",
+    "subtitle": "Konta Microsoft i offline – przełączaj jednym kliknięciem.",
     "signInWithCode": "Zaloguj się kodem",
     "add": "Dodaj konto",
     "activeHint": "Aktywne – używane przy uruchamianiu gry",
@@ -2932,6 +2933,14 @@
     "remove": {
       "title": "Wylogować konto?",
       "text": "{name} zostanie usunięte z launchera. Światy i instancje zostaną zachowane."
+    },
+    "offline": {
+      "title": "Konto offline",
+      "hint": "Konto Microsoft nie jest potrzebne. Nazwa i UUID zostają na tym urządzeniu – idealne dla prywatności i gry bez internetu.",
+      "label": "Nazwa gracza",
+      "placeholder": "Steve",
+      "create": "Utwórz konto offline",
+      "use": "Graj offline"
     }
   },
   "skins": {

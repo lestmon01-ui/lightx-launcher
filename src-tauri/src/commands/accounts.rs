@@ -47,6 +47,12 @@ pub async fn login_device_code(
     Ok(account)
 }
 
+/// Lokaler Offline-Account (nur Name, keine Microsoft-Anmeldung, kein Netzwerk).
+#[tauri::command]
+pub async fn add_offline_account(launcher: State<'_, LauncherState>, name: String) -> CommandResult<Account> {
+    Ok(launcher.accounts().add_offline(&name).await?)
+}
+
 #[tauri::command]
 pub async fn cancel_login(launcher: State<'_, LauncherState>) -> CommandResult<()> {
     launcher.accounts().cancel_login().await;

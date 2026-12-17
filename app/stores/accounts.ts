@@ -21,6 +21,11 @@ export const useAccountsStore = defineStore('accounts', () => {
     await load()
   }
 
+  async function addOffline(name: string) {
+    await backend.addOfflineAccount(name)
+    await load()
+  }
+
   async function setActive(id: string) {
     await backend.setActiveAccount(id)
     await load()
@@ -31,5 +36,5 @@ export const useAccountsStore = defineStore('accounts', () => {
     await load()
   }
 
-  return { items, loaded, active, load, loginBrowser, loginDeviceCode, setActive, remove }
+  return { items, loaded, active, load, loginBrowser, loginDeviceCode, addOffline, setActive, remove }
 })

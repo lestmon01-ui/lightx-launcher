@@ -463,6 +463,7 @@ pub fn run() {
             commands::accounts::list_accounts,
             commands::accounts::login_browser,
             commands::accounts::login_device_code,
+            commands::accounts::add_offline_account,
             commands::accounts::cancel_login,
             commands::accounts::set_active_account,
             commands::accounts::remove_account,
